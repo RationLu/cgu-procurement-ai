@@ -1,0 +1,714 @@
+{
+  "schemaVersion": 2,
+  "id": "11",
+  "title": "燃料、潤滑油脂",
+  "source": "11kd.md",
+  "codePrefixes": [
+    "11"
+  ],
+  "routeKeywords": [
+    "固體燃料",
+    "燃料煤(冶金煤,噴吹煤)",
+    "相思木炭",
+    "木條炭",
+    "成型炭素",
+    "液體燃料原油輕油",
+    "燃料油助劑",
+    "工業用氣體燃料",
+    "潤滑油",
+    "潤滑脂",
+    "噴霧式液(粉)狀潤滑油劑",
+    "金工切削、淬火油",
+    "防銹清潔溶劑油",
+    "膠狀潤滑油劑",
+    "油類及其他添加劑",
+    "皮帶臘",
+    "紡織用臘製品"
+  ],
+  "sectionCount": 17,
+  "sections": [
+    {
+      "code": "1101",
+      "title": "固體燃料",
+      "pages": [
+        3
+      ],
+      "unit": "MT、KG",
+      "text": "# 1101 固體燃料\n\n單位: MT、KG\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 類別 | 1=無煙煤塊 3=石油焦 5=焦碳 7=廢棄物衍生燃料(RDF)  2=無煙煤粉 4= 6=焦粉 8=生質燃料  9=固體再生燃料(SRF) |\n| 一.一般燃料 | | |\n| 7─ 8 | 硫磺份 | 以其含量百分率之0.1%為個位直接列作編號。 如: 12=1.2% |\n| 9─10 | 含磷份 | 以其含量百分率之0.01%為個位直接列作編號。如: 02=0.02% |\n| 11─12 | 固定碳素 | 以其含量百分率，直接列作編號。 如: 88=88% |\n| 13─15 | 粒度 | 1.粒(塊)狀者(要求之最大粒度):以1mm為個位直接列作編號。  如: 020=20mm  2.粉狀者(要求之最大MESH數):直接列作編號。如: 080=80MESH |\n| 16─17 | 灰份 | 以其含量百分率，直接列作編號。 如: 15=15% |\n| 18─20 | 揮發份 | 以其含量百分率之0.1%為個位直接列作編號。 如: 115=11.5% |\n| 二.再生燃料 | | |\n| 7 | 淨熱值 | 1.3,589kcal/KG 以上 2.2,392kcal/KG 以上 |\n| 8 | 氯含量 | 1.低於1%以下 2.低於3%以下 |\n| 三、生質燃料 | | |\n| 7-8 | 灰分 | 以其含量百分率，直接列作編號。 如：12=12% |\n| 9-10 | 氯含量 | 以其含量百分率之0.01%為個位直接列作編號。如: 02=0.02% |\n| 11-12 | 水分 | 以其含量百分率，直接列作編號。 如：10=10% |\n| 13-14 | 發熱量 | 表示發熱量下限：以100KCAL/KG為個位直接編列。 |\n\n<範例> 規格代號: 1101-322018802005115 品名規格: 高純度石油焦 硫磺份2.2%以下 含磷份0.01%以下 固定碳素88%以上 粒度5-20mm佔90%以上 灰份5%以下 揮發份11.5%以下\n\n材料規格代號編號原則 ─ 3 ─ 2022年 11 月 21 日修訂",
+      "keywords": [
+        "固體燃料",
+        "<範例>",
+        "規格代號",
+        "1101-322018802005115",
+        "品名規格",
+        "高純度石油焦",
+        "硫磺份2.2%以下",
+        "含磷份0.01%以下",
+        "固定碳素88%以上",
+        "粒度5-20mm佔90%以上",
+        "灰份5%以下",
+        "揮發份11.5%以下"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1102",
+      "title": "燃料煤(冶金煤,噴吹煤)",
+      "pages": [
+        4
+      ],
+      "unit": "MT",
+      "text": "# 1102 燃料煤(冶金煤,噴吹煤)\n\n單位: MT\n\n|  |  |  |\n| --- | --- | --- |\n| 一. 以規格表示： | | |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─ 7 | 揮發份 | 以其含量百分率，直接列作編號。 如：29=29% |\n| 8─ 9 | 硫磺份 | 以其含量百分率之0.1%為個位直接編列。如：20=2.0% |\n| 10─11 | 灰份 | 以其含量百分率，直接列作編號。 如：12=12% |\n| 12─13 | 水份 | 以其含量百分率，直接列作編號。 如：10=10% |\n| 14─17 | 發熱量 | 1. 第14-15位表示發熱量下限：以100KCAL/KG為個位直接編列。 2. 第16-17位表示發熱量上限：以100KCAL/KG為個位直接編列。   如：6268=6200KCAL/KG～6800KCAL/KG |\n| 18─20 | 其他 | 為”冶金煤,噴吹煤”者，以”規範號”編列。 |\n| 二.以”詳規範”方式表示： | | |\n| 6－17 | 燃料煤 | 以”010101010001”編列，品名須註明”詳規範”。 |\n\n<範例>\n\n規格代號: 1102-292001106268\n\n品名規格: 燃料媒 揮發份29%以下 硫磺份2.0%以下 灰份1.2%以下 水份10%以下\n\n發熱量6200-6800KCAL/KG\n\n─ 4 ─　　　　　　　2020年 07月 06 日修訂",
+      "keywords": [
+        "燃料煤",
+        "冶金煤",
+        "噴吹煤",
+        "6－17",
+        "以”010101010001”編列",
+        "品名須註明”詳規範”",
+        "品名規格",
+        "燃料媒",
+        "揮發份29%以下",
+        "硫磺份2.0%以下",
+        "灰份1.2%以下",
+        "水份10%以下"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1103",
+      "title": "相思木炭",
+      "pages": [
+        5
+      ],
+      "unit": "KG",
+      "text": "# 1103 相思木炭\n\n單位: KG\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─ 7 | 固定炭素 | 以其含量百分率，直接列作編號。 如：75=75% |\n| 8─ 9 | 灰份 | 以其含量百分率之0.1%為個位直接編列。如：20=2.0% |\n| 10 | 水份 | 以其含量百分率，直接列作編號。 如：9=9% |\n| 11─12 | 直徑 | \"mm\"，直接列作編號。 如：38=38mm |\n| 13─14 | 長度 | \"mm\"，直接列作編號。 如：75=75mm |\n\n<範例>\n\n規格代號: 1103-625074070\n\n品名規格: 相思木炭 固定炭素62%以上 灰份5.0%以下 水份7%以下 40mmx 70mm\n\n─ 5 ─",
+      "keywords": [
+        "相思木炭",
+        "品名規格",
+        "固定炭素62%以上",
+        "灰份5.0%以下",
+        "水份7%以下",
+        "40mmx",
+        "70mm"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1104",
+      "title": "木條炭",
+      "pages": [
+        6
+      ],
+      "unit": "KG",
+      "text": "# 1104 木條炭\n\n單位: KG\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─ 7 | 灰份(乾基) | 以其含量百分率之0.1為個位直接編列。 如：16=1.6% |\n| 8─ 9 | 抗壓強度 | \"Kg/\"，直接列作編號。 如：45=45Kg/ |\n| 10─12 | 長度 | \"mm\"，直接列作編號。 如：150=150mm |\n\n<範例>\n\n規格代號: 1104-1650150\n\n品名規格: 木條炭 灰份(乾基)1.6%以下 抗壓強度50Kg/cm以上 150±50mm\n\n─ 6 ─",
+      "keywords": [
+        "木條炭",
+        "品名規格",
+        "灰份",
+        "乾基",
+        "1.6%以下",
+        "抗壓強度50Kg",
+        "cm以上",
+        "150±50mm"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1105",
+      "title": "成型炭素",
+      "pages": [
+        7
+      ],
+      "unit": "KG",
+      "text": "# 1105 成型炭素\n\n單位: KG\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=成型炭素 2=混合成型炭素 |\n| 7─ 9 | 固定炭素 | 以其含量之0.1%為個位直接編列。 如：945=94.5% |\n| 10─11 | 灰份 | 以其含量之0.1%為個位直接編列。 如：25=2.5% |\n| 12─13 | 抗壓強度 | \"Kg/\"，直接列作編號。 如：45=45Kg/ |\n| 14─15 | 直徑 | \"mm\"，直接列作編號。 如：60=15～60mm |\n| 16─17 | 長度 | \"mm\"，直接列作編號。 如：65=65mm |\n\n<範例>\n\n規格代號: 1105-194525456065\n\n品名規格: 成型炭素 固定炭素94.5%以上 灰份2.5%以下 揮發份3%以下 抗壓強度45Kg/\n\n粒度15-60mm x 65±5mm\n\n─ 7 ─",
+      "keywords": [
+        "成型炭素",
+        "種類",
+        "混合成型炭素",
+        "品名規格",
+        "固定炭素94.5%以上",
+        "灰份2.5%以下",
+        "揮發份3%以下",
+        "抗壓強度45Kg"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1110",
+      "title": "液體燃料原油輕油",
+      "pages": [
+        8
+      ],
+      "unit": "KL、LT、MT、DM、KG",
+      "text": "# 1110 液體燃料原油輕油\n\n單位: KL、LT、MT、DM、KG\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─ 7 | 種類 | 01=普通汽油 16=去戊烷油 31=重質烴油  02=高級汽油 17=輕質油 ~~32=格外油~~  03=92無鉛汽油 18=四碳萃餘油 ~~33=真空重油~~  04=95無鉛汽油 19=五碳烴C5 ~~34=真空製氣油~~  05=普通柴油 20=九碳C9 35=生質柴油(脂肪酸甲酯)  06=高級柴油 21=裂解燃油 36=熔爐燃料油  07=煤油 ~~22=粗裂解油~~ 37=煤焦油  08=鍋爐燃料油 23=98無鉛汽油 38=蠟油  09=船舶燃料油 24=半精煉石油(重組油) 39=生質輕油  10=船舶用Diesel油 ~~25=烷化油~~ 40=生質循環輕油  ~~11=二行程燃料油~~ 26=去丁烷油 41=循環輕油  12=輕油(NAPHTHA) 27=輕循環油 42=未加工生質油(UCO)  13=原油 28=輕質烴  14=芳香 ~~29=中質烴~~  ~~15=回收輕油~~ 30=重組油 |\n| 8 | 級別 | 0=不須表示 5=油摺 A= F=中質(輕油)  1=A級 6=試劑用 B=OPEN SPEC(輕油) ~~G=重質~~  2=B級 7=D級 C=FULL RANGE(輕油) H=0號  3=C級 8= D=低流動點(原油) J=-10號  4=油票 9= E=高流動點(原油) |\n| 9 | 含硫份 | 0=不須表示 1=低硫份 2=高硫份 3= |\n| 10─12 | 成份 | \"%\"直接列作編號(不須表示者免編列) |\n\n<範例>\n\n規格代號: 1110-0831\n\n品名規格: 鍋爐燃料油 C級 低硫份\n\n規格代號: 1110-13D1\n\n品名規格: 原油 低硫低流動點\n\n材料規格代號編號原則 ─ 8 ─ 2024年12月17日修訂",
+      "keywords": [
+        "液體燃料原油輕油",
+        "6─",
+        "種類",
+        "01",
+        "普通汽油",
+        "16",
+        "去戊烷油",
+        "31",
+        "重質烴油",
+        "02",
+        "高級汽油",
+        "17",
+        "輕質油",
+        "~~32",
+        "格外油~~",
+        "03",
+        "92無鉛汽油",
+        "18",
+        "四碳萃餘油",
+        "~~33",
+        "真空重油~~",
+        "04",
+        "95無鉛汽油",
+        "19",
+        "五碳烴C5",
+        "~~34",
+        "真空製氣油~~",
+        "05",
+        "普通柴油",
+        "20",
+        "九碳C9",
+        "35",
+        "生質柴油",
+        "脂肪酸甲酯",
+        "06",
+        "高級柴油",
+        "21",
+        "裂解燃油",
+        "36",
+        "熔爐燃料油",
+        "07",
+        "煤油",
+        "~~22",
+        "粗裂解油~~",
+        "37",
+        "煤焦油",
+        "08",
+        "鍋爐燃料油"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1111",
+      "title": "燃料油助劑",
+      "pages": [
+        9
+      ],
+      "unit": "LT、KG",
+      "text": "# 1111 燃料油助劑\n\n單位: LT、KG\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=燃料油添加劑 3=柴油精  2=汽油精 4=燃煤鍋爐助劑 |\n| 7 | 計量單位 | 2=LT 5=KG |\n| 8─10 | 包裝量 | 以其包裝量直接編列。 如：200=200LT/TK |\n| 11─20 | 產品型號 | 以其型號直接編列。(品名須註明廠牌) 如：ZF405=ZIMMITE #ZF-405 |\n\n<範例>\n\n規格代號: 1111-12200ZF405\n\n品名規格: 燃料油添加劑 ZIMMITE #ZF-405 200LT/TK\n\n─ 9 ─",
+      "keywords": [
+        "燃料油助劑",
+        "種類",
+        "燃料油添加劑",
+        "柴油精",
+        "汽油精",
+        "燃煤鍋爐助劑",
+        "11─20",
+        "產品型號",
+        "以其型號直接編列",
+        "品名須註明廠牌",
+        "ZF405",
+        "ZIMMITE",
+        "ZF-405",
+        "品名規格",
+        "200LT",
+        "TK"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1115",
+      "title": "工業用氣體燃料",
+      "pages": [
+        10
+      ],
+      "unit": "有包裝量者建檔單位為PC，散裝者建檔單位為原計量單位",
+      "text": "# 1115 工業用氣體燃料\n\n單位: 有包裝量者建檔單位為PC，散裝者建檔單位為原計量單位\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=氫氣 5=液化石油氣 9=裂解石油氣  2=氧氣 6=混合丙丁烴 A=液化天然氣  3=乙炔 ~~7=蒸氣~~  4=氬氣 8=尾氣(OFF GAS) |\n| 7─ 8 | 充氣壓力 | \"Kg/\",直接列作編號。(不須表示者以\"00\"編列)  如：15=15Kg/cm |\n| 9─12 | 純度 | 以其純度之0.01%為個位直接編列。(不須表示者以\"0000\"編列)  如：9995=99.95% 999A=99.999% |\n| 13 | 計量單位 | ~~1=CC~~ 2=LT 4=~~Gr~~ GM 5=KG ~~7=LB~~ 9=M(以KL建檔) |\n| 14─15 | 包裝量 | 依附錄A表編列。(散裝者免編列) 如：06=6M/PC , 04=4KG/PC |\n| 16 | 包裝容器 | A=退瓶 B=自備瓶 C=連瓶 0=無需表示 |\n\n<範例>\n\n規格代號: 1115-10099809060\n\n品名規格: 氫氣 純度99.8%以上 6M/PC\n\n規格代號: 1115-31598005040\n\n品名規格: 乙炔 壓力15Kg/cm純度98%以上 4KG/PC\n\n規格代號: 1115-60000005\n\n品名規格: 混合丙丁烴 散裝\n\n材料規格代號編號原則 ─ 10 ─ 2021年07月 12日第 次修訂",
+      "keywords": [
+        "工業用氣體燃料",
+        "種類",
+        "氫氣",
+        "液化石油氣",
+        "裂解石油氣",
+        "氧氣",
+        "混合丙丁烴",
+        "液化天然氣",
+        "乙炔",
+        "~~7",
+        "蒸氣~~",
+        "氬氣",
+        "尾氣",
+        "OFF",
+        "GAS",
+        "品名規格",
+        "純度99.8%以上",
+        "6M",
+        "PC",
+        "壓力15Kg",
+        "cm純度98%以上",
+        "4KG",
+        "散裝"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        },
+        {
+          "file": "1-ap",
+          "id": "A"
+        }
+      ]
+    },
+    {
+      "code": "1121",
+      "title": "潤滑油",
+      "pages": [
+        1
+      ],
+      "unit": "如說明",
+      "text": "# 1121 潤滑油\n\n單位: 如說明\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─ 7 | 種類 | 01=循環機油 16=齒索油 31=冷凍機油 ~~46=基礎油~~  02=車用機油 ~~17=極壓齒索油~~ 32=發電機油 47=密封油  03=全能機油 18=傳動油 33=真空泵油 48=軸承循環油  04=通用機油 19=黑油 34=配線用潤滑油 49=油霧合成油  05=滑導機油 20=家庭用機油 35=透平油 50=柴油引擎機油  06=氣動機油 21=剎車油 36=鏈條油 51=熱媒油(熱傳導油)  07=海運機油 22=液壓油 ~~37=特弗龍油~~ 52=導電油  ~~08=航空機油~~ 23=汽缸油 38=渦輪機油  09=內燃機油 24=變速器油 ~~39=輕循環機油~~  10=二行程機油 25=變壓器絕緣油 40=空壓機油  11=極壓機油 26=錠子油 41=滑道潤滑油  12=極壓循環機油 27=溶水油 42=白礦油  13=矽油 28=橡膠軟化油 43=  14=合成潤滑油 29=高效齒輪油 44=防銹防氧化潤滑油  15=齒輪油 30=通用溶劑油 45=油霧系統用潤滑油 |\n| 8─ 9 | 廠牌 | 依1-4表(潤滑油脂類廠牌代號表；P.16)編列。 |\n| 10 | 計量單位 | 1=C.C 或ml 2=LT 3=GL 4=~~Gr~~ GM 5=KG 6=OZ 7=LB ~~9=M~~ |\n| 11─13 | 包裝量 | 以其包裝量直接編列。 如：800=800~~Gr~~ GM/CA |\n| 14─30 | 產品型號 | 以其型號直接編列。(品名須註明廠牌) 如：R78EP=國光R78EP |\n| 說          明 | 一.建檔單位填寫方式：  1.包裝計量單位為CC、ml、~~Gr~~ GM或OZ時，建檔單位為\"CA\"。  2.包裝計量單位為LT、GL、KG或LB時，建檔單位為\"TK\"。  3.屬定量包裝但欲以計量單位購買者，請洽公司總審核建檔。  二.車輛用油各級別區分, 編列於產品型號之後：  A=特重級 B=超重級 C=超優級 D=超複級  三.同型號再區分黏度者, 於產品型號後直接編列。 | |\n\n<範例>\n\n規格代號: 1121-01112020R78EP\n\n品名規格: 循環機油 國光牌 R78EP 20LT/TK\n\n材料規格代號編號原則 ─ 11 ─ 2021年07月12日修 訂",
+      "keywords": [
+        "潤滑油",
+        "6─",
+        "種類",
+        "01",
+        "循環機油",
+        "16",
+        "齒索油",
+        "31",
+        "冷凍機油",
+        "~~46",
+        "基礎油~~",
+        "02",
+        "車用機油",
+        "~~17",
+        "極壓齒索油~~",
+        "32",
+        "發電機油",
+        "47",
+        "密封油",
+        "03",
+        "全能機油",
+        "18",
+        "傳動油",
+        "33",
+        "真空泵油",
+        "48",
+        "軸承循環油",
+        "04",
+        "通用機油",
+        "19",
+        "黑油",
+        "34",
+        "配線用潤滑油",
+        "49",
+        "油霧合成油",
+        "05",
+        "滑導機油",
+        "20",
+        "家庭用機油",
+        "35",
+        "透平油",
+        "50",
+        "柴油引擎機油",
+        "06",
+        "氣動機油",
+        "21",
+        "剎車油",
+        "36"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1122",
+      "title": "潤滑脂",
+      "pages": [
+        12
+      ],
+      "unit": "如說明",
+      "text": "# 1122 潤滑脂\n\n單位: 如說明\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=杯脂 D=合成多效滑脂  2=多效滑脂 E=高溫極壓滑脂  3=車用多效滑脂 F=高溫複合滑脂  4=極壓滑脂 G=真空矽質滑脂  5=高溫滑脂 H=軸承滑脂  6=石墨脂 J=氟素滑脂  7=二硫化鉬滑脂 K=  8=矽油脂  ~~9=硫銅滑脂~~  A=高真空滑脂  ~~B=硫油脂~~  C=特殊滑脂 |\n| 7─ 8 | 廠牌 | 依1-4表(潤滑油脂類廠牌編號表；P.16)編列。 如：41=ESSO牌 |\n| 9 | 計量單位 | 1=C.C 或ml 2=LT 3=GL 4=~~Gr~~ GM 5=KG 6=OZ 7=LB ~~9=M~~ |\n| 10─12 | 包裝量 | 以其包裝量直接編列。 如：350=350ml/CA |\n| 13─30 | 產品型號 | 以其型號直接編列。(品名須註明廠牌) |\n| 說    明 | 建檔單位填寫方式：  一. 包裝計量單位為CC、ml、~~Gr~~ GM或OZ時，建檔單位為\"CA\"。  二. 包裝計量單位為LT、GL、KG或LB時，建檔單位為\"TK\"。  三. 屬定量包裝但欲以計量單位購買者，請洽公司總審核建檔。 | |\n\n<範例>\n\n規格代號: 1122-1737035GL2N\n\n品名規格: 杯脂 KULBER GL-2N 35LB/TK\n\n材料規格代號編號原則 ─ 12 ─ 2021年 07月12日修 訂",
+      "keywords": [
+        "潤滑脂",
+        "種類",
+        "杯脂",
+        "合成多效滑脂",
+        "多效滑脂",
+        "高溫極壓滑脂",
+        "車用多效滑脂",
+        "高溫複合滑脂",
+        "極壓滑脂",
+        "真空矽質滑脂",
+        "高溫滑脂",
+        "軸承滑脂",
+        "石墨脂",
+        "氟素滑脂",
+        "二硫化鉬滑脂",
+        "矽油脂",
+        "~~9",
+        "硫銅滑脂~~",
+        "高真空滑脂",
+        "~~B",
+        "硫油脂~~",
+        "特殊滑脂",
+        "13─30",
+        "產品型號",
+        "以其型號直接編列",
+        "品名須註明廠牌",
+        "品名規格",
+        "KULBER",
+        "GL-2N",
+        "35LB",
+        "TK"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1123",
+      "title": "噴霧式液(粉)狀潤滑油劑",
+      "pages": [
+        13
+      ],
+      "unit": "如說明",
+      "text": "# 1123 噴霧式液(粉)狀潤滑油劑\n\n單位: 如說明\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─ 7 | 種類 | 01=液狀潤滑油 21=聚胺清潔劑  02=液狀防銹油 22=清潔防污油  03=液狀潤滑防銹油 23=防卡劑  04=液狀皮帶保護油 24=氟素系潤滑劑  05=液狀除污油 25=SILICONE去黏劑  06=液狀強力滲透清潔油 26=離型潤滑劑  07=液狀潔美膠膜液 27=液狀切削油  08=粉狀防銹劑 28=電纜油污清潔劑  09=粉狀潤滑劑 29=噴霧式除塵劑  10=粉狀潤滑防銹劑 30=噴霧式剝離劑  11=粉狀皮帶保護劑 31=噴霧式化油器清潔劑  12=電氣除濕防銹劑 32=噴霧式助熔清洗劑  13=電氣保護劑 33=噴霧式橡塑膠保護劑  14=接點導電增強復活劑 34=噴霧式貼合劑  15=電氣接點清潔劑 35=噴霧式光觸媒潤滑劑  16=電氣絕緣密封劑 36=噴霧式光觸媒清潔劑  17=液狀矽質防粘劑 37=鐵氟龍系潤滑劑  18=絕錫劑 　 38=噴霧式鏈條潤滑油  19=急速冷劑  20=二硫化鉬潤滑劑 |\n| 8─ 9 | 廠牌 | 依1-4表(潤滑油脂類廠牌編號表；P.16)編列。 如：41=ESSO牌 |\n| 10 | 計量單位 | 1=C.C 或ml 2=LT 3=GL 4=~~Gr~~ GM 5=KG 6=OZ 7=LB |\n| 11─13 | 包裝量 | 以其包裝量直接編列。 如：600=600ml/CA |\n| 14─30 | 產品型號 | 以其型號直接編列。(品名須註明廠牌) 如：1072=Chen-Park #1072 |\n| 說    明 | 建檔單位填寫方式：  一. 包裝計量單位為CC、ml、GM或OZ時，建檔單位為\"CA\"。  二. 包裝計量單位為LT、GL、KG或LB時，建檔單位為\"TK\"。  三. 屬定量包裝但欲以計量單位購買者，請洽公司總審核建檔。 | |\n\n<範例>\n\n規格代號: 1123-055360121072\n\n品名規格: 噴霧式液狀除污油 CHEN-PARK #1072 12 oz/CA\n\n材料規格代號編號原則 ─ 13 ─ 2021年08月23日修訂",
+      "keywords": [
+        "噴霧式液",
+        "狀潤滑油劑",
+        "6─",
+        "種類",
+        "01",
+        "液狀潤滑油",
+        "21",
+        "聚胺清潔劑",
+        "02",
+        "液狀防銹油",
+        "22",
+        "清潔防污油",
+        "03",
+        "液狀潤滑防銹油",
+        "23",
+        "防卡劑",
+        "04",
+        "液狀皮帶保護油",
+        "24",
+        "氟素系潤滑劑",
+        "05",
+        "液狀除污油",
+        "25",
+        "SILICONE去黏劑",
+        "06",
+        "液狀強力滲透清潔油",
+        "26",
+        "離型潤滑劑",
+        "07",
+        "液狀潔美膠膜液",
+        "27",
+        "液狀切削油",
+        "08",
+        "粉狀防銹劑",
+        "28",
+        "電纜油污清潔劑",
+        "09",
+        "粉狀潤滑劑",
+        "29",
+        "噴霧式除塵劑",
+        "10",
+        "粉狀潤滑防銹劑",
+        "30",
+        "噴霧式剝離劑",
+        "11",
+        "粉狀皮帶保護劑",
+        "31",
+        "噴霧式化油器清潔劑"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1124",
+      "title": "金工切削、淬火油",
+      "pages": [
+        14
+      ],
+      "unit": "如說明",
+      "text": "# 1124 金工切削、淬火油\n\n單位: 如說明\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=切削油 3=熱處理油 5=塑性加工油 7=水溶性切削油  2=光輝淬火油 4=太古油 6=攻牙油 8=放電加工油 |\n| 7─ 8 | 廠牌 | 依1-4表(潤滑油脂類廠牌編號表；P.16)編列。 如：41=ESSO牌 |\n| 9 | 計量單位 | 1=C.C或ml 2=LT 3=GL 4=~~G~~ GM 5=KG 7=LB |\n| 10─12 | 包裝量 | 以其包裝量直接編列。 如：200=200LT/TK |\n| 13─30 | 產品型號 | 以其型號直接編列。(品名須註明廠牌) 如：46=Sovora 46 |\n| 說    明 | 建檔單位填寫方式：  一. 包裝計量單位為CC、ml、~~Gr~~ GM或OZ時，建檔單位為\"CA\"。  二. 包裝計量單位為LT、GL、KG或LB時，建檔單位為\"TK\"。  三. 屬定量包裝但欲以計量單位購買者，請洽公司總審核建檔。 | |\n\n<範例>\n\n規格代號: 1124-172220046\n\n品名規格: 切削油 B.P. SOVORA 46 200LT/TK\n\n材料規格代號編號原則 ─ 14 ─ 2021年07月12日修訂",
+      "keywords": [
+        "金工切削",
+        "淬火油",
+        "種類",
+        "切削油",
+        "熱處理油",
+        "塑性加工油",
+        "水溶性切削油",
+        "光輝淬火油",
+        "太古油",
+        "攻牙油",
+        "放電加工油",
+        "13─30",
+        "產品型號",
+        "以其型號直接編列",
+        "品名須註明廠牌",
+        "46",
+        "Sovora",
+        "品名規格",
+        "B.P.",
+        "SOVORA",
+        "200LT",
+        "TK"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1125",
+      "title": "防銹清潔溶劑油",
+      "pages": [
+        15
+      ],
+      "unit": "如說明",
+      "text": "# 1125 防銹清潔溶劑油\n\n單位: 如說明\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─7 | 種類 | 01=防銹油(劑) 16=乾洗油 31=模具清洗劑  02=防蝕劑 17=礦物白油  03=防乳化劑 18=去漬油  04=除臘劑 19=網版除脂劑  05=防霉劑 20=  06=除銹劑 21=研磨油  07=除污(粉)劑 22=水溶性鉬  08=除油防銹劑 23=油脂吸收劑  09= 24=拆胎潤滑劑  10=防卡劑 25=親油性修補劑  11=電氣除濕防銹劑 26=電路板用松香清潔劑  12=馬達清潔劑 27=不銹鋼清潔劑  13=強力滲透油 28=保護臘  14=打光腊 29=去漆,除膠劑  15=油洗淨劑 30=萬用清潔油 |\n| 8─ 9 | 廠牌 | 依1-4表(潤滑油脂類廠牌編號表；P.16)編列。 如：41=ESSO牌 |\n| 10 | 計量單位 | 1=C.C或ml 2=LT 3=GL 4=~~Gr~~ GM 5=KG 6=OZ 7=LB |\n| 11─13 | 包裝量 | 以其包裝量直接編列。 如：400=400Gr/CA |\n| 14─30 | 產品型號 | 以其型號直接編列。(品名須註明廠牌) 如：卡士多 1051=1051 |\n| 說    明 | 建檔單位填寫方式：   1. 包裝計量單位為CC、ml、~~Gr~~ GM或OZ時，建檔單位為\"CA\" 。   (包裝計量單位為~~Gr~~ GM時，建檔單位為\"CA或PC<塊狀>\")。  二. 包裝計量單位為LT、GL、KG或LB時，建檔單位為\"TK\"。  三. 屬定量包裝但欲以計量單位購買者，請洽公司總審核建檔。 | |\n\n<範例>\n\n規格代號: 1125-015360141051\n\n品名規格: 防銹油 美製 CHEM-PARK #1051 14 oz/CA\n\n材料規格代號編號原則 ─ 15 ─ 2021年07月12日 修 訂\n\n1-4 表 (潤滑油脂類廠牌編號表)\n\n|  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 |\n| 00  01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  1A  1B  1C  1D  1E  1F  1G  1H  1J  1K  1L  1M  1N  1P  1Q  1R  1S  1T  1U  1V  1W  1X  1Y  1Z | 台塑石化  塑化FORMOSA(  TT道達爾)  塑化FORMOSA(  OK歐科)  塑化FORMOSA(  KH國宏)  塑化FORMOSA(  ILV出光)  塑化FORMOSA(  LK 盧克)  PRO-LUBE  NCD  恐龍  國光  魔術靈  穩聖  國產  保漆  保滿  永森  恆美  龍福化工  易輝  穩好  康泰(KONTAKT)  康潔  皇冠  義仁  世紀  原德  芊達  皇品  九津  佳模(Kamor)  北杉  華陽恩賽  台吉化工  界面科學  旭挺  漢偉(JOBEELUBE)  銀晶  安治化工  光洋(SOLAR)  銀翼  益州(YICO) | 21  22  23  24  25  26  27  28  29  2A  2B  2C  2D  2E  2F  2G  2H  2J  2K  2L  2M  2N  2P  2Q  2R  2S  2T  2U  2V  2W  2X  2Y  2Z  30  31  32  33  34  35  36  37  38  39 | 日製  大協  出光興產~~Daphne~~  (IDEMITSU)  魔立克 Molykote  三菱  共同  住友  Jun Oil  丸善  3B(Three Bond)  住礦  Klin  Jomo  Chang Am(韓)  Nsk  Cosmo  Houghton(荷頓)  Mcquay  Nichias  Hitasol(日立)  Three  Hanyang(韓)  Multemp  Shibaura  Nok  NIPPECO(舊稱Nippon)  Noritake  Sugino  SUNICE  WAKO CHEMICAL  NICHIMOLY  SOFMET  taihokohzai(大和國際)  MARKTEC  東芝 Toshiba  日本石油  Sumico  信越SHINETSU  理光 Rico  Key Stone  Van Straten  Mashitex  協同  kontatatk | 3A  3B  3C  3D  3E  3F  3G  3H  3J  3K  3L  3M  3N  3P  3Q  3R  3S  3T  3U  3V  3W  3X  3Y  3Z  41  42  43  44  45  46  47  48  49  4A  4B  4C  4D  4E  4F  4G  4H  4J  4K  4L | Valvoline  Showa Denko  Klin Weld  Yamaichi  Ulvoil(Ulvac)  Barrierta(NOK)  Master  Chikyu  日本工才  Kyoeisha共榮社  Kawake  城北化學  Cosumo  Palace Chemical  HD(Harmonic)  Matsumura(松村)  THK  Showa(昭和)  Nox-rust  Neos  Buhmwoo(韓)  Japan Bar  Parker  FUJI  美製  ESSO(艾索)  Gulf(海灣)  Texaco或Caltex  Mobil(美孚)  Weynn(偉恩)  白達  Carrier 開利  Chen-Serch  Walf-Head  Selig  Jianyi  Upton  CMP  Kotem  Pulsalube  Aldrich  Trane  Edwards  Krytox  Husk-itt | 4M  4N  4P  4Q  4R  4S  4T  4U  4V  4W  4X  4Y  4Z  50  51  52  53  54  55  56  57  58  59  5A  5B  5C  5D  5E  5F  5G  5H  5J  5K  5L  5M  5N  5P  5Q  5R  5S  5T  5U  5V  5W  5X  5Y  5Z | Mosil  TaiLube  Lubemaster  Fes  Akzo Nobel  Nyecorr  Gross  Genken(金爵)  Brulin  Synco  Edti  EDP  Armite  Huskey  Ultra Chem  Molub-Alloy  Chem-Pak  Lame  Garlock  Zecor  Stokes  Dow Corning道康寧  Ore-Lube  Rotina  Permatex  ZIP  3M  Never-seez  Dodge  Rinier  Muitemp  Witco  Surefilm  Colub  Phillips  Tapmatic  Maxsolve  Eybold  Image  Recjitt & Colman  Anderol  Fomblin  Vitalub  Gartek  Savan  Gunk  Chemtronics | 60  61  62  63  64  65  66  67  68  69  6A  6B  6C  6D  6E  6F  6G  6H  6J  6K  6L  6M  6N  6P  6Q  6R  6S  6T  6U  6V  6W  6X  6Y  6Z  71  72  73  74  75  76  77  78  79 | 克靈  Vischem(名偉)  科耐  艾克森Exxon  Chen - Plex  Dura  Almagard亞瑪葵  Conoco  Lubriplate  Anti -Seize  Darmex  Dupont  Crown  Fel -pro  Bora  Lusin  DMG  Ideal  Alho  York  Falk  GE(奇異)  Kop-Flex(Koppor)  Huls  Petro-Canada  Cortec  Thomasa C.wilson    National electrical carbon  Royal Purple  Bafco  Sullair  CPI  East Coast  歐洲製  Shell(殼牌)  B.P.(英國石油)  Kluber(克魯伯)  E.L.F.(億而富)  Castrol 卡士多  Wagner  偉克 Vickers  Bayer(科耳)  Liquimoly |\n\n材料規格代號編號原則 ─ 16 ─ 2020年7月22日修 訂\n\n1-4 表 (潤滑油脂類廠牌編號表)\n\n|  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 |\n| 7A  7B  7C  7D  7E  7F  7G  7H  7J  7K  7L  7M  7N  7P  7Q  7R  7S  7T  7U  7V  7W  7X  7Y  7Z  80  81  82  83  84  85  86  87  88  89  8A  8B  8C  8D  8E  8F  8G  8H  8J  8K  8L  8M  8N | Chevron  T & B  Contact  Rusgon  Mesdan  Chesterton  CRC Chemical  ABL  Elkalub  Oks  Busch(德)  Derivery  Recaro(德)  Pactor(德)  Richard(英)  Westa(德)  Remog  Jet Lube  Slick  ALcatel  Apizon  Microlube  Weco  特威TOPWELL  Molsyn  I.C.I  Biral  TotalEnergies  (舊稱 Total)  Gleitmo  P.B.C  Lube - Shield  Varian Ceran  FINA  SKF  Aral  Reiner  3A(俄羅斯)  Petrofer  Opta(德)  Deutz  Tribol(翠柏)  Ingersoll-rand  Pfeiffer  MR. MCKENIC  Opecl(英)  Abro  Wurth福士 | 8P  8Q  8R  8S  8T  8U  8V  8W  8X  8Y  8Z  91  92  93  94  95  96  97  98  99  9A  9B  9C  A0  A1  A2  A3  A4  A5  A6  A7  A8  A9  AA  AB  AC  AD  AE  AF  AG  AH  AJ  AK  AL  AM | Orapi  Lubcon  Free Wear  Fuchs福斯  Century  FOCHEM  RIETSCHLE  ETP  ATLAS阿特拉斯  MAUS  WEICON  澳洲製  Omega(亞米加)  Sun - Son  Energol  NFO  Rotal  Neva-Lok  Drew  Ever - Sed  ARI  Balsocut  Schlafhorst  Rust Veto  Rocol  Osborn  Monolec  Leybold  Reniso  Electrolube  Haake  得必可Tacbecon  Summit  John Zink  Miller  Techlub  Iko  Sunvis  OSAKA VACUUM  Kyodo  Techoil  ELCO  Capitol(美) | B0  B1  B2  B3  B4  B5  B6  B7  B8  B9  BA  BB  BC  BD  BE  BF  BG  BH  BJ  BK  BL  BM  BN  BP  BQ  BR  BS  BT  BU  BV  BW  BX  BY  C1  C2  C3  C4  C5  C6  C7  C8  C9  CA  CB  CC  CD  CE  CF | Perma  Sil Vertex  Bomar  Loctite樂泰  Optimol  Beslux  Wacker  Sprodco  Buehler(美)  ARL  Kester(美)  Nikal  Suniso  Hotvac  Chemsearch(美)  Cameo(美)  Lubritech  PETRON  CORIUM高力能(歐)  DRELUBE(美)  DEACON(美)  CORONA  WD-40  Inland  大陸  蘇東  長城  華陽恩賽  武漢  上海鍵慶(JAKEN)  安治CERTIFIED  超能  康利達  盤達  神力  華煉  中國重汽機油  CNHTC  泉利達  光明  宏裕 | CG  CH  CJ  CK  CL  CM  CN  CP  CQ  CR  CS  CT  CU  CV  CW  D0  D1  D2  D3  D4  D5  D6  D7  D8  D9  DA  DB  DC  DD  DE  DF  DG  DH  DJ  DK  DL  DM  DN  DP  DQ  DR  DS  DT  DU  DV  DW  DX  DY | 在邦(ZBWM)  沃特美（VT)  ~~Prolude~~  PROLUBWELL  FREEDOM(美)  FULL BORE(美)  HELLER  TECCEM  NANLUB  BELL(美)  TORAY SILICONE  MASONEILAN  DAISHIN  SUPER LUBE  ADDINOL德國龍(德)  BRUGAROLAS(西班牙)  LEEWAN  FRANKLIN(美)  CERAC(韓)  ZIPPO(美)  CONOCOPHILLIPS66(美)  TECTYLR(美)  HENKEL(德)  倍力(加)  RIKA SHOKAI(新加坡)  FASTORQ(美)  FLAMETREE  KLUBTECH  肯美特  CHEM-MAT(美)  CHEMTOOL(美)  EASY LUBE(台)  COLE-PARMER(美)  KEMA(歐)  JELT(歐)  LPS(美)  SPRAYON(美)  COGNIS(英) | E0  E1  E2  E3  E4  E5  E6  E7  E8  E9  EA  EB  EC  ED  EE  EF  EG  EH  EJ  EK  EL  EM  ~~EN~~  EP  EQ  ER  ES  ET  EU  EV  EW  EX  EY  EZ  F2  F3  F4 | MORESCO(日)  泰聯  歐瑞康萊寶  Oerlikon(德)  CRC(美)  昇隆ENDL(美)  SLIPKOTE(美)  加得寶JIA DE BAO  鷹達SINO FALCON  予成  泰利德TECTYL(大陸)  淮記C.F(台)  緯登YAMABALA(日)  艾波比(德)  倍可BECHEM(德)  大得成GROUTAK(台)  辛瑞SING-RAY(台)  德諾DENOO(德)  戈潤勃GORUBER(美)  SMC(日)  NANO(歐)  PROVEN普洛芬(法)  MERO美樂(德)  ~~IDEMITSU(日)~~  德古COMTOLL(大陸)  埃涅阿斯AENEAS(美)  MSL(韓)  特普朗TOPOLIA(德)  神氟MAGIC FUSSO(台)  凱密CHEMISEAL(日)  南京(大陸)  崴帝WEALD  海保KAIHO GIKEN(日)  金加潤JENKARY  嘉速久CASOKU  台朔汽車用,塑化FORMOSA(TT道達爾)  台朔汽車用,塑化FORMOSA(OK歐科)  台朔汽車用,塑化FORMOSA(KH國宏) |\n\n材料規格代號編號原則 ─ 16-1 ─ 2024年 06月 18日修 訂\n\n1-4 表 (潤滑油脂類廠牌編號表)\n\n|  |  |  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 | 編號 | 廠 牌 |\n| FA  FB  FC  FD  FE  FF  FG  FH  FJ  FK  FL  FM  FN  FP  FQ  FR  FS  FT  FU  FV  FW  FX  FY  G0  G1  G2  G3  G4  G5  G6  G7  G8  G9  GA  GB  GC  GD  GE  GF  GG  GH  GJ  GK  GL  GM  GN  GP  GQ  GR | S-OIL  SK  TASETO (日本油脂)  VAPPRO  康代CAMTEK  可邦KINGBOND  奎克QUAKER  優立盛UNIVERSAL  AUTOL(德)  JAMA加美(加)  PETROMARK  飛天  BNBTHEC  鐵福  瑞登ZREADEN  摩德化工VOLTRONIC  維克VICJLUBE  GO GOMMA  FORCH  陸波LUPO  安美AMER  美督MEDOS  衛普WEPP  FAG  邁圖MOMENTIVE  埃沃ACEOVO  三環SAN HWA  KCC  FLUID FILM  MAGNALUBE  全能OMNI  科隆KROON  KRYLON開朗  凱斯CASE  陸霸RUPEDL  PROCARE  亞記YA CHI  諾維達NOVITAS  三和化成SAMIC  佳丹JIADAN  3S  信商SINCERE  優瑞卡EUREKA  崔氟Tri-Flow  尼納斯Nynas  昆侖kunlun  松本Matsumoto  普特Profi-Tech  多加Dorcas Mega | GS  GT  GU  GV  GW  GX  GY  H0  H1  H2  H3  H4  H5  H6  H7  H8  H9  HA  HB  HC  HD  HE  HF  HG  HH  HJ  HK  HL  HM  HN  HP  HQ  HR  HS  HT  HU  HV  HW  HX  HY  J0  J1  J2  J3 | 頂崴Dingwei  特跑力TURPOLINE  復盛FUSHENG  NANO PROTECH  歐立能ORION  鵬挺BONTIM  馬索MAXOL  第一Aone-GP  REACH  賽克龍CYCLO  美國化學科技ACT  環球石油  Alpha Pacific  越南石油Petro Vietnam (PV)  艾可威IKV  優耐頓UNITON  摩特MOTUL  勇峻YONG JUN  高科磁技  HIMAG MAGNETIC  菲若特Ferrite  漢鍾HANBELL  汎創FAN CHUANG  CLIMAN  優潤URLUBE  大同油脂DIAROLL  摩可潤MOKLU  博亞BOOYA  邦承CARSINUS  阿爾文  ALVIN PRODUCTS  安捷倫AGILENT  台脂TAIGREASE  神戶KOBELCO  齊銓CI CYUAN  易力聯測Allied  斯巴克SparkleWash  凱頓CAIDON  統克TOMKER  魯布LUBE  巴索BLASER  特潤DRY LUBE  東洋TOYO  福洛特FLUORTEK  NATOR  REMA  英可ENCORE | J4  J5  J6  J7  J8  J9  JA  JB  JC  JD  JE  JF  JG  JH  JJ  JK  JL  JM  JN  JP  JQ  JR  JS  JT  JU  JV  JW  JX  JY  JZ  K0  K1  K2  K3  K4  K5  K6  K7  K8  K9  L0  L1  L2  L3 | ASADA  QUITELUBE  FOU TAI  麥林MYLINET  新美科CIMCOOL  EUROL  鑫友利  Phillips66  DAIFLOIL  AEON  ZF Friedrichshafen AG(采埃孚)  RAVENOL(漢諾威)  POWER TEAM  全永順(Harbor)  Hercules  (大力士)  LE(Lubrication Engineers)  磨而生  (More’s)  柏林(BERLIN)  壹石膜  LEOPARD  EMKARATE  Holy lube  MYSTIK  WIROP  SFL  SWAGELOK  朗盛(LANXESS)  YXLON  小松 KOMATSU  多益得  DEPAC NAWOO[原文件圖片略]EKO  向航  TECHSPRAY  迪克森(DICKSON)  PACE  YAMATE  ROLOIL  Zeller+Gmelin  JXTG  Power Bon  Kaneda  BRB | L4  L5  L6  L7  L8  L9  M1  M2  M3  M4  M5  M6  M7  M8  M9  N1  N2  N3  N4  N5  N6  N7  N8  N9  P0  P1  P2  P3  P4  P5  P6  P7  P8  P9  Q1  Q2  Q3  Q4  Q5  Q6  Q7  Q8  Q9  R1  R2 | Accurate愛可萊特  CROSS OIL  固特威(Korper Besonders)  Q8 Oils  Yushiro  CASMOLY  奎克好富頓(Quaker Houghton)  ProLubwell  埃克森美孚(Exxon Mobil)  CONDAT  英飛凌(Infineum)  上海信裕(SUNY0R)  MOLYSLIP  MIDEL  KURE  ENEOS  TALENT  DEGRYP-OIL  易大化工  adixen  日本黑鉛  美弗威霸  BECKER  LUNTAI  光展  KERRY  優利康(Unicornpro)  ROBINAIR  森帝SYNNEX  DOW(陶氏化學)  INTERSPARE  United Erie  DACOAT  FOSTER  NASHUA  AKASEL  BRIO  AMP  SUNLUBE  VAM  AVIA  SUPERCHEM  Kanden  柏恆(BHT) | R3  R4  R5  R6  R7  R8  R9  S1  S2  S3  S4  S5  S6  S7  S8  S9  T1  T2  T3 | QUINCY  MEIWA  TMC  Interflon  DeltaValve  RENK  HALOCARBON  隆特潤(VETEK)  DINITROL  NORMFEST  Dr Clean  籌春(CHOU CHUN)  VD  特浦朗克T&L  YRC  NIHON KOUSAKU-YU  蔚森(wisun)  新德晟 |\n\n材料規格代號編號原則 ─ 16-2 ─ 2026年 07月07日修 訂",
+      "keywords": [
+        "防銹清潔溶劑油",
+        "6─7",
+        "種類",
+        "01",
+        "防銹油",
+        "16",
+        "乾洗油",
+        "31",
+        "模具清洗劑",
+        "02",
+        "防蝕劑",
+        "17",
+        "礦物白油",
+        "03",
+        "防乳化劑",
+        "18",
+        "去漬油",
+        "04",
+        "除臘劑",
+        "19",
+        "網版除脂劑",
+        "05",
+        "防霉劑",
+        "20",
+        "06",
+        "除銹劑",
+        "21",
+        "研磨油",
+        "07",
+        "除污",
+        "22",
+        "水溶性鉬",
+        "08",
+        "除油防銹劑",
+        "23",
+        "油脂吸收劑",
+        "09",
+        "24",
+        "拆胎潤滑劑",
+        "10",
+        "防卡劑",
+        "25",
+        "親油性修補劑",
+        "11",
+        "電氣除濕防銹劑",
+        "26",
+        "電路板用松香清潔劑",
+        "12"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1126",
+      "title": "膠狀潤滑油劑",
+      "pages": [
+        18
+      ],
+      "unit": "如說明",
+      "text": "# 1126 膠狀潤滑油劑\n\n單位: 如說明\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=膠狀潤滑防銹油 2=膠狀保護劑 3= |\n| 7 | 計量單位 | 1=C.C或ml 2=LT 3=GL 4=~~Gr~~ GM 5=KG 6=OZ 7=LB |\n| 8─10 | 包裝量 | 以其包裝量直接編列。 如：014=14 OZ/CA |\n| 11─20 | 產品型號 | 以其型號直接編列。(品名須註明廠牌) |\n| 說    明 | 建檔單位填寫方式：  一. 包裝計量單位為CC、ml、~~Gr~~ GM或OZ時，建檔單位為\"CA\"。  二. 包裝計量單位為LT、GL、KG或LB時，建檔單位為\"TK\"。  三. 屬定量包裝但欲以計量單位購買者，請洽公司總審核建檔。 | |\n\n<範例>\n\n規格代號: 1126-26013\n\n品名規格: 膠狀皮帶保護劑 日製 13 oz/CA\n\n材料規格代號編號原則 ─ 17 ─ 2021年07月12日修訂",
+      "keywords": [
+        "膠狀潤滑油劑",
+        "種類",
+        "膠狀潤滑防銹油",
+        "膠狀保護劑",
+        "11─20",
+        "產品型號",
+        "以其型號直接編列",
+        "品名須註明廠牌",
+        "品名規格",
+        "膠狀皮帶保護劑",
+        "日製",
+        "13",
+        "oz",
+        "CA"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1127",
+      "title": "油類及其他添加劑",
+      "pages": [
+        20
+      ],
+      "unit": "如說明",
+      "text": "# 1127 油類及其他添加劑\n\n單位: 如說明\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=機油精 6=油類清淨劑  2=油類加強劑 7=航空燃油抗靜電劑  3=水箱添加劑 8=柴油潤滑劑  4=蓄電池添加劑 9=潤滑油添加劑  5=代鉛劑 A=冷媒測添加劑 |\n| 7 | 計量單位 | 1=C.C或ml 2=LT 3=GL 4=~~Gr~~ GM 5=KG 6=OZ 7=LB |\n| 8─10 | 包裝量 | 以其包裝量直接編列。 如：020=20LT/CA |\n| 11─20 | 產品型號 | 以其型號直接編列。(品名須註明廠牌) 如：904=Omega #904 |\n| 說    明 | 建檔單位填寫方式：  一. 包裝計量單位為CC、ml、~~Gr~~ GM或OZ時，建檔單位為\"CA\"。  二. 包裝計量單位為LT、GL、KG或LB時，建檔單位為\"TK\"。  三. 屬定量包裝但欲以計量單位購買者，請洽公司總審核建檔。 | |\n\n<範例>\n\n規格代號: 1127-22020904\n\n品名規格: 油類加強劑 20LT/CA 澳洲製 Omega #904\n\n材料規格代號編號原則 ─ 18 ─ 2023年05月26日修訂",
+      "keywords": [
+        "油類及其他添加劑",
+        "種類",
+        "機油精",
+        "油類清淨劑",
+        "油類加強劑",
+        "航空燃油抗靜電劑",
+        "水箱添加劑",
+        "柴油潤滑劑",
+        "蓄電池添加劑",
+        "潤滑油添加劑",
+        "代鉛劑",
+        "冷媒測添加劑",
+        "11─20",
+        "產品型號",
+        "以其型號直接編列",
+        "品名須註明廠牌",
+        "904",
+        "Omega",
+        "品名規格",
+        "20LT",
+        "CA",
+        "澳洲製"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1128",
+      "title": "皮帶臘",
+      "pages": [
+        21
+      ],
+      "unit": "PC",
+      "text": "# 1128 皮帶臘\n\n單位: PC\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─ 7 | 厚度 | \"mm\"，直接列作編號。 如：06=6mm |\n| 8─ 9 | 寬度 | \"mm\"，直接列作編號。 如：15=15mm |\n| 10─12 | 長度 | \"mm\"，直接列作編號。 如：250=250mm |\n\n<範例>\n\n規格代號: 1128-0615250\n\n品名規格: 皮帶臘 6mm x 15mm x 250mm\n\n─ 19 ─",
+      "keywords": [
+        "皮帶臘",
+        "品名規格",
+        "6mm",
+        "15mm",
+        "250mm"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "1129",
+      "title": "紡織用臘製品",
+      "pages": [
+        22
+      ],
+      "unit": "KG",
+      "text": "# 1129 紡織用臘製品\n\n單位: KG\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=石臘塊 2=石臘環 3=石臘粉 4=內方孔石臘環 |\n| 一. 石臘塊： | | |\n| 7─ 8 | 厚度 | \"mm\"，直接列作編號。 如：38=38mm |\n| 9─11 | 寬度 | \"mm\"，直接列作編號。 如：300=300mm |\n| 12─14 | 長度 | \"mm\"，直接列作編號。 如：500=500mm |\n| 15 | 特性註記 | 0=不須表示者 1=30%/70%(台化用) |\n| 二. 石臘環： | | |\n| 7─ 8 | 高度 | \"mm\"，直接列作編號。 如：45=45mm |\n| 9─11 | 內徑 | \"mm\"，直接列作編號。 如：015=15mmID |\n| 12─14 | 外徑 | \"mm\"，直接列作編號。 如：038=38mmOD |\n| 15 | 特性註記 | 0=不須表示者 1=30%/70%(台化用) 2=硬度88以上 3=化纖棉SLUB YARN  4=天然棉SLUB YARN 5=上臘用 |\n| 三. 石臘粉： | | |\n| 7 | 特性註記 | 0=不須表示者 1=30%/70%(台化用) |\n| 四. 內方孔石臘環： | | |\n| 7─ 8 | 高度 | \"mm\"，直接列作編號。 如：38=38mm |\n| 9─10 | 內方孔邊長 | \"mm\"，直接列作編號。 如：13=13mm |\n| 11─12 | 內方孔邊寬 | \"mm\"，直接列作編號。 如：08=8mm |\n| 13─15 | 外徑 | \"mm\"，直接列作編號。 如：045=45mm |\n| 16 | 特性註記 | 0=不須表示者 1=30%/70%(台化用) |\n\n<範例>\n\n規格代號: 1129-1383005000\n\n品名規格: 石臘塊 38mm x 300mm x 500mm\n\n規格代號: 1129-2450150381\n\n品名規格: 石臘環 45mm x 15mmID x 38mmOD x 30%/70%(台化用)\n\n規格代號: 1129-30\n\n品名規格: 石臘粉 100LB/CA\n\n材料規格代號編號原則 ─ 20 ─ 102年 月 日第 次修訂",
+      "keywords": [
+        "紡織用臘製品",
+        "種類",
+        "石臘塊",
+        "石臘環",
+        "石臘粉",
+        "內方孔石臘環",
+        "品名規格",
+        "38mm",
+        "300mm",
+        "500mm",
+        "45mm",
+        "15mmID",
+        "38mmOD",
+        "30%",
+        "70%",
+        "台化用",
+        "100LB",
+        "CA"
+      ],
+      "references": [
+        {
+          "file": "1-id",
+          "id": "general"
+        }
+      ]
+    }
+  ]
+}

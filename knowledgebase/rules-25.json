@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 2,
+  "id": "25",
+  "title": "軸承類",
+  "source": "25kd.md",
+  "codePrefixes": [
+    "25"
+  ],
+  "routeKeywords": [
+    "軸承(以數字為首)",
+    "軸承(以英文字母為首)",
+    "連座軸承",
+    "軸承座",
+    "一般軸承襯套",
+    "滾針軸承襯套及油封",
+    "特殊軸承襯套",
+    "軸承附件"
+  ],
+  "sectionCount": 8,
+  "sections": [
+    {
+      "code": "2501",
+      "title": "軸承(以數字為首)",
+      "pages": [
+        3
+      ],
+      "unit": "PC(組合:ST)",
+      "text": "# 2501 軸承(以數字為首) 單位:PC(組合:ST)\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 | |\n| 6 | 種類 | 1=軸承 4=軸承附間隔環 7=桿端軸承  2=不銹鋼軸承 5=陶瓷軸承 8=止推軸承  3=塑膠軸承(耐隆) 6=直線軸承(含滑軌，詳如說明) 9=特殊軸承(以圖號請購)  E=滾珠螺桿軸承 H=樞軸承 | |\n| 一. 以軸承編號編列: | | | |\n| 7─12 | 軸承編號 | 直接列作編號。  例:000695=695 051105=51105  006206=6206 351624=351624 | |\n| 13─17 | 結構別編號 | 以軸承結構別編號直接列作編號(若無結構別編號則,以”0”編列)。  例:0320401=32040-1 | |\n| 輔助編號 | 依2-10表(軸承輔助編號表)編列。  (輔助編號三位數於第14位數起編列,若無輔助編號亦,以”000”編列)。  例:0320401Z34=32040-1 ZZ 0062060R03=6206-2RS | |\n| 廠牌 | 指定廠牌者,以其代號列作編號,無指定廠牌者,以”0”編列。  F=FAG A=INA 　R=STAR　 B=NACHI L=SEALMASTER Q= NB  S=SKF H=THK T=NTN　　C=MRC P=ASAHI W=WINKEL  N=NSK J=IKO G=GMN E=AEG ~~U=TORRINGTON~~ I=GENERAL  K=KOYO (JTEKT) M=TIMKEN Y=FYH D=FAFNIR V=TSUBAKI X=MCGILL  Z=其它 | |\n| 二. 以軸承內外徑編號編列: | | | |\n| 7─20 | 內外徑編號 | 以軸承內徑/外徑編號,直接列作編號。  例:19221988=1922/1988 528841795087=528841/795087 | |\n| 輔助編號 | 依2-10表(軸承輔助編號表)編列。  (輔助編號三位數,接於內外徑編號後編列,若無輔助編號,以”000”編列)。  例:19221988B27=1922/1988-BGC3 | |\n| 廠牌 | 指定廠牌者,以其代號列作編號,無指定廠牌者,以”0”編列。  (若無輔助編號,則直接於內外徑編號後編列。)  F=FAG A=INA 　R=STAR　 B=NACHI L=SEALMASTER Q= NB  S=SKF H=THK T=NTN　　C=MRC P=ASAHI W=WINKEL  N=NSK J=IKO G=GMN E=AEG ~~U=TORRINGTON~~ I=GENERAL  K=~~KOYO~~ (JTEKT) M=TIMKEN Y=FYH D=FAFNIR V=TSUBAKI X=MCGILL  Z=其它 | |\n|  以各公司自繪圖號編列：第7位數：D (特殊軸承才能用圖號編列) | | | |\n| 7 | 詳附圖 | | 以”D”直接列作編號 |\n| 8─9 | 依公司~~及事業部~~代號~~(或部門代號第一碼)~~直接編列。 |\n| 10─20 | 以圖號直接列作編號。 |\n| 說  明 | 1.以內外徑編號編列要求特殊規格者,請購時須附規範或圖面。  2.直線軸承含導軌者, 導軌長度以\"mm\"為單位, 直接編號於廠牌編號後，建檔單位為ST。 | | |\n\n<範例>\n\n規格代號：2501-10022040R03S\n\n品名規格: 軸承\n\n2204-2RS (SKF)\n\n規格代號: 2501-49312793825C76M\n\n品名規格: 軸承附間隔環\n\n93127/93825CD/SPCR (TIMKEN)\n\n材料規格代號編號原則 ─ 128 ─ 2026年3月 26 日修訂",
+      "keywords": [
+        "軸承",
+        "以數字為首",
+        "種類",
+        "軸承附間隔環",
+        "桿端軸承",
+        "不銹鋼軸承",
+        "陶瓷軸承",
+        "止推軸承",
+        "塑膠軸承",
+        "耐隆",
+        "直線軸承",
+        "含滑軌",
+        "詳如說明",
+        "特殊軸承",
+        "以圖號請購",
+        "滾珠螺桿軸承",
+        "樞軸承",
+        "品名規格"
+      ],
+      "references": [
+        {
+          "file": "2-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "2502",
+      "title": "軸承(以英文字母為首)",
+      "pages": [
+        4
+      ],
+      "unit": "PC(~~組合:~~ST)",
+      "text": "# 2502 軸承(以英文字母為首) 單位:PC(~~組合:~~ST)\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=滾筒軸承 4=桿端軸承 7=凸輪軸承(公制) A=止推軸承  2=滾珠軸承 5=單向軸承 8=凸輪軸承(英制) B=球面軸承  3=滾針軸承 6=直線軸承(含滑軌，詳如說明)9=圓錐滾子軸承C=十字軸承  D=全陶瓷軸承 E=滾珠螺桿軸承 F=法蘭軸承 G=圓環滾子軸承 |\n| 一. 以軸承編號編列: | | |\n| 7─20 | 軸承編號 | 直接列作編號。(編號內徑以英吋表示時, 換算\"mm\"整數直接代入)  例:NU2206=NU2206 　　　　LJ50=LJ2\"  FT13=FT1/2\" 　　　　BW13214=BW13214 |\n| 結構別編號 | 以軸承結構別編號直接列作編號(若無結構別編號則,以”0”編列)。  例:CF101=CF10-1 CF302=CF30-2 |\n| 輔助編號 | 依2-10表(軸承輔助編號表)編列。  (輔助編號三位數,若無輔助編號,以”000”編列)。  例:NU22060C06=NU2206C3 　　　　CF3020U01=CF302-2UU |\n| 廠牌 | 指定廠牌者,以其代號列作編號,無指定廠牌者,以”0”編列。  F=FAG A=INA 　R=STAR　 B=NACHI L=SEALMASTER Q= NB  S=SKF H=THK T=NTN　　C=MRC P=ASAHI W=WINKEL  N=NSK J=IKO G=GMN E=AEG ~~U=TORRINGTON~~ I=GENERAL  K=~~KOYO~~ (JTEKT) M=TIMKEN Y=FYH D=FAFNIR V=TSUBAKI X=MCGILL  Z=其它 |\n| 二. 以軸承內外徑編號編列: | | |\n| 7─20 | 內外徑編號 | 以軸承內徑編號全部及外徑編號不相同部份,直接列作編號。  例:LM2971048=LM29710/29748  HH81451047=HH814510/HH814547  JCM81301049=JCM813010CUP/JCM813049COME |\n|\n|\n|\n| 輔助編號 | 依2-10表(軸承輔助編號表)編列。  (輔助編號三位數,接於內外徑編號後編列,若無輔助編號,以”000”編列)。  例:LM45131049C76=LM451310/LM451349CD |\n|\n|\n|\n| 廠牌 | 指定廠牌者,以其代號列作編號,無指定廠牌者,以”0”編列。(若無輔助編  號,則直接於內外徑編後編列。)  F=FAG A=INA 　R=STAR　 B=NACHI L=SEALMASTER Q= NB  S=SKF H=THK T=NTN　　C=MRC P=ASAHI W=WINKEL  N=NSK J=IKO G=GMN E=AEG ~~U=TORRINGTON~~ I=GENERAL  K=KOYO M=TIMKEN Y=FYH D=FAFNIR V=TSUBAKI X=MCGILL  Z=其它 |\n|\n|\n|\n|\n|\n| 說  明 | 1.以內外徑編號編列要求特殊規格者,請購時須附規範或圖面。  2.直線軸承含導軌者, 導軌長度以\"mm\"為單位, 直接編號於廠牌編號後，建檔單位為ST。 | |\n\n<範例>\n\n規格代號: 2502-7CF300U01F\n\n品名規格: 凸輪軸承(公制)\n\nCF30-2UU (FAG)\n\n規格代號: 2502-1LM45131049C76M\n\n品名規格: 滾筒軸承附間隔環\n\nLM451310/LM451349CD/SPCR(TIMKEN)\n\n材料規格代號編號原則 ─ 129 ─ 2022年 10月 26日修訂\n\n2501,2502- 軸 承 簡 圖\n\n|  |  |  |\n| --- | --- | --- |\n| [原文件圖片略] | [原文件圖片略] | [原文件圖片略] |\n| [原文件圖片略] | [原文件圖片略] | [原文件圖片略] |\n| [原文件圖片略] | [原文件圖片略] | [原文件圖片略] |\n| [原文件圖片略] | [原文件圖片略] | [原文件圖片略] |\n| [原文件圖片略] |  |  |\n\n材料規格代號編號原則 ─ 130 ─ 年 月 日第 次修訂\n\n# 2-10表 (1)軸承輔助編號表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 A | 編號 | 輔 助 編 號 A | 編號 | 輔 助 編 號 A | 編號 | 輔 助 編 號 A |\n| A01 | A | A38 | AUUOP | A75 | 7021ACD/P4ADBA |  |  |\n| A02 | A/C3 | A39 | AS.M.SP | A76 | ATN9 NR |  |  |\n| A03 | A/DF | A40 | AH02 | A77 | A5TYNSULP4 |  |  |\n| A04 | A/HAIC845 | A41 | AL2 | A78 | ALK4PN1 |  |  |\n| A05 | A2VVC3ERP5PS21 | A42 | ADT | A79 | A-2ZTN9/MT33 |  |  |\n| A06 | A4 | A43 | A-AB | A80 | ADB 2LSV |  |  |\n| A07 | A8 | A44 | A-CA | A81 | A/2Z |  |  |\n| A08 | A5 | A45 | ARGK | A82 | AZZ1\\*MC3E |  |  |\n| A09 | AADZ | A46 | ATN9C3 | A83 | A.2ZR |  |  |\n| A10 | AC2N | A47 | AK11 | A84 | A.2RSR |  |  |\n| A11 | ADA2LSV | A48 | AL | A85 | ADBC3 |  |  |\n| A12 | ADB | A49 | AHB | A86 | ATYNDFMP5 |  |  |\n| A13 | ADF | A50 | ARJ | A87 | A/XL |  |  |\n| A14 | AH03 | A51 | AM1C3P6 | A88 | ADA-2LSV/C3 |  |  |\n| A15 | AI | A52 | ~~ATDBC3+KL10A~~ | A89 | A2RS1C3/MT33 |  |  |\n| A16 | AJ | A53 | A15 | A90 | 6001AEG4+LC3 |  |  |\n| A17 | AKMAC3F80 | A54 | ADA | A91 | ACAME4C3P53U22 |  |  |\n| A18 | AKMAC4F80 | A55 | ASA3 | A92 | AME2C3P53U22 |  |  |\n| A19 | AMAC3F80 | A56 | AV2S5 | A93 | AAB |  |  |\n| A20 | AMAC4F80 | A57 | AB | A94 | ACDGA/P4A |  |  |\n| A21 | AMBC4 | A58 | AF | A95 | A.MB |  |  |\n| A22 | AP | A59 | AHX | A96 | ANR |  |  |\n| A23 | AS | A60 | ACD | A97 | A-2RS1 C3 |  |  |\n| A24 | ASKMAC3F80 | A61 | ATYDBC7P4 | A98 | AZZ1/1K |  |  |\n| A25 | ASKMAC4F80 | A62 | ATYDBP5 | A99 | ACD/P4ADBB |  |  |\n| A26 | ASKMSP | A63 | AIF | AA0 | A5TYNSUMP4 |  |  |\n| A27 | ASMAC3F80 | A64 | ADBC7P5 | AA1 | ACD/P4A |  |  |\n| A28 | ASMAC4F80 | A65 | ATDBC3 | AA2 | ACAaME4C4 |  |  |\n| A29 | ASRI | A66 | ADBCP4 |  |  |  |  |\n| A30 | AT | A67 | AZC3 |  |  |  |  |\n| A31 | AVVC3ERP5PS2L | A68 | ACDG4/P4A |  |  |  |  |\n| A32 | AZZ | A69 | AN |  |  |  |  |\n| A33 | AB32 | A70 | AB1999 |  |  |  |  |\n| A34 | AZ | A71 | ~~ATYDBP5+KL10AC3~~ |  |  |  |  |\n| A35 | AW | A72 | ~~ATDB+KL10CA75~~ |  |  |  |  |\n| A36 | A-2RS1 | A73 | AFADFC2P5A |  |  |  |  |\n| A37 | ATN9 | A74 | AC |  |  |  |  |\n\n材料規格代號編號原則 ─ 131 ─ 2026年 4月 29日修訂\n\n2 -10 表 -(1) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 B | 編號 | 輔 助 編 號 B | 編號 | 輔 助 編 號 B | 編號 | 輔 助 編 號 B |\n| B01 | B | B38 | BKD1C3L1W33 | B75 | BUA | BB2 | BUAC3 |\n| B02 | B(S)K30 | B39 | ~~BKD1C4+AH~~ | B76 | BUO | BB3 | BECBJ |\n| B03 | B(S)K30C3 | B40 | BKD1C4L1W33 | B77 | BUOZB | BB4 | BDB |\n| B04 | B-G8 | B41 | BKD1L1W33 | B78 | BV-WC | BB5 | BC02J |\n| B05 | B/SP | B42 | ~~BKM+AH~~ | B79 | BW33C3 | BB6 | BEC869 |\n| B06 | B/W33 | B43 | BKMB | B80 | BWDB+KL22C4 | BB7 | BTNGC3 |\n| B07 | ~~B/W33+AH~~ | B44 | BKMB+H | B81 | BW | BB8 | BECM |\n| B08 | BC3 | B45 | BKMBC3 | B82 | BC | BB9 | BM1C3P6 |\n| B09 | BC4 | B46 | BKMBC4 | B83 | BE | BC0 | BC03J3 |\n| B10 | ~~BC4+TS2~~ | B47 | BL-1C4 | B84 | BTVPP5U6 | BC1 | BWDB |\n| B11 | BCBM | B48 | BL1 | B85 | BP6 | BC2 | BALR |\n| B12 | BDBC2P5 | B49 | BL1C3W33 | B86 | BTVP | BC3 | ~~B+AVG~~ |\n| B13 | BD1 | B50 | BL1C4W33 | B87 | BMPUA | BC4 | B/SPW33C3 |\n| B14 | BD1C3 | B51 | BL1W33 | B88 | B.2LS.V | BC5 | BEGAP |\n| B15 | BD1C3L1W33 | B52 | BM | B89 | B.TVPUA | BC6 | ~~BDED+AVG~~ |\n| B16 | BD1C3W33 | B53 | BMB | B90 | BL/GD2/GNP5 | BC7 | BTVPU0 |\n| B17 | BD1C4 | B54 | BMBC3 | B91 | BECB | BC8 | BEM |\n| B18 | BDKL-10 | B55 | BMPUO | B92 | B.TVP.UA95 | BC9 | BZZM01C |\n| B19 | BDT | B56 | BN | B93 | BUU | BD0 | BDFP6 |\n| B20 | BEAY | B57 | BNB | B94 | BUUR | BD1 | BDFD |\n| B21 | BECBM | B58 | BNR | B95 | BZZ | BD2 | BL10FP6 |\n| B22 | BECBP | B59 | BNRC2 | B96 | BV | BD3 | BF3D1 |\n| B23 | BEGAF | B60 | BP5 | B97 | BNC2 | BD4 | B.TVH |\n| B24 | BEGP | B61 | ~~BR+H~~ | B98 | B.2RSR | BD5 | BCBF |\n| B25 | BEP | B62 | BS | B99 | BEGB | BD6 | BEGAM/C3 |\n| B26 | BG | B63 | BSC3 | BA0 | BEGBM | BD7 | BN10FTDTP2 |\n| B27 | BGC3 | B64 | BSC4 | BA1 | BTDBD | BD8 | BTVHC3 |\n| B28 | BGM | B65 | BSKMB | BA2 | BYG1 | BD9 | BPDF |\n| B29 | BGP5 | B66 | BSKMBC3 | BA3 | BDFC3 | BE1 | BDF |\n| B30 | BK | B67 | BSKMBC4 | BA4 | BEGAM | BE2 | BECBY |\n| B31 | ~~BK+H~~ | B68 | BSMB | BA5 | BA DTP5U1 JC | BE3 | ~~BK+H3134~~ |\n| B32 | BK/W33 | B69 | BSMBC3 | BA6 | BKD1C4 | BE4 | BT |\n| B33 | BK30D1L1C3W33 | B70 | BTDBP6 | BA7 | BECBM/C1 | BE5 | B.MP |\n| B34 | BK30D1L1W33 | B71 | BTDFP6 | BA8 | BGDT | BE6 | BB.TVH |\n| B35 | ~~BKC3+H~~ | B72 | BTIDBTC31SD | BA9 | BEAGY | BE7 | B/Q |\n| B36 | ~~BKD1+AH~~ | B73 | BTN | BB0 | BL1G | BE8 | BJ2/Q |\n| B37 | ~~BKD1C3+AH~~ | B74 | BTPP5UL | BB1 | B2ZR | BE9 | B.2RSR/TNG |\n\n材料規格代號編號原則 ─ 131-1 ─ 2017年 12月 26日修訂\n\n2 -10 表 -(2) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 B | 編號 | 輔 助 編 號 B | 編號 | 輔 助 編 號 C | 編號 | 輔 助 編 號 C |\n| BF1 | B2RSTVH | BL1 | BB | C01 | 1CT | C46 | CAMKC3E4 |\n| BF2 | B/XL/TVP | BL2 | 030BEg4+LC3 | C02 | 2CT | C47 | CAMKC4E4 |\n| BF3 | BE/XL | BL3 | BEA-XL-K-MB1 | C03 | C | C48 | CAMKE4 |\n| BF4 | B/SPC3W33 | BL4 | B-XL-MP-UB | C04 | C1 | C49 | ~~CAMKX28+AH~~ |\n| BF5 | B/2Z/TVH | BL5 | BL1KC3 | C05 | C2 | C50 | CA/W33 |\n| BF6 | BD-XL-TVH-L285 | BL6 | BK/SPW33 | C06 | C3 | C51 | CB |\n| BF7 | 2BR | BL7 | B-S-V2-G4 | C07 | C3G | C52 | CBK |\n| BF8 | B2RSRTVH | BL8 | B-XL-C3 | C08 | ~~C3K+HZZ~~ | C53 | CBK30 |\n| BF9 | B.XL.JP.UA | BL9 | BE-XL-C4 | C09 | C3LBZZ | C54 | CBM |\n| BG1 | BD.2ZR.TVH | BM1 | B4 | C10 | C3P4 | C55 | CC |\n| BG2 | BD.XL.TVH.L285.C3 |  |  | C11 | C3P5 | C56 | CCK |\n| BG3 | BEA.XL.MB1.C4 |  |  | C12 | C3P6 | C57 | CCK30C4/W33 |\n| BG4 | B.XL.JP |  |  | C13 | C3S1 | C58 | CCKC3 |\n| BG5 | BE-XL-K |  |  | C14 | C3X28 | C59 | ~~CCKC3+H~~ |\n| BG6 | BE-XL.C3 |  |  | C15 | ~~C3-RS1~~ = R50 | C60 | CCKC3/W33 |\n| BG7 | BEA.XL.MB1 |  |  | C16 | C3/NA | C61 | ~~CCKC3/W33+H~~ |\n| BG8 | B-XL-MP-UA |  |  | C17 | C3/W33 | C62 | CCKC4 |\n| BG9 | B/XL/TVP/UA |  |  | C18 | ~~C3/W33+K+HA~~ | C63 | ~~CCKJA/W33A15+AH~~ |\n| BH1 | BEA.XL.MB1.C3 |  |  | C19 | C4 | C64 | CCKJ/W33 |\n| BH2 | BD-XL-2HRS-TVH |  |  | C20 | C4S266 | C65 | CCKNG |\n| BH3 | BD.XL.TVH.L285.NR |  |  | C21 | C5 | C66 | ~~CCK+H~~ |\n| BH4 | BD.XL.TVH.C3 |  |  | C22 | C5S1 | C67 | CCK/W33 |\n| BH5 | BD.XL.TVH |  |  | C23 | CA | C68 | ~~CCK/W33+AHX~~ |\n| BH6 | B-XL-MP-UO |  |  | C24 | CACKC3W33 | C69 | ~~CCK/W33+H~~ |\n| BH7 | BL1D1 |  |  | C25 | CACKC4W33 | C70 | ~~CCK/W33+HA~~ |\n| BH8 | BL1C3 |  |  | C26 | ~~CACK/W33+H~~ | C71 | CCR |\n| BH9 | B-XL-TVP2-UA |  |  | C27 | CACMC4W33 | C72 | CC/C3 |\n| BJ1 | B-2Z-L278-SNZ1 |  |  | C28 | CACMW33 | C73 | CC/C3/W33 |\n| BJ2 | B-XL-TVP2 |  |  | C29 | CACNC3W33 | C74 | CC/C4 |\n| BJ3 | B-XL-TVH |  |  | C30 | CAC/W33 | C75 | CC/W33 |\n| BJ4 | B-XL |  |  | C31 | CAK | C76 | CD |\n| BJ5 | BJ2/QCL7C |  |  | C32 | ~~CAK+AH~~ | C77 | CDB |\n| BJ6 | BECCM |  |  | C33 | CAK/W33 | C78 | CDC3W33 |\n| BJ7 | BD.XL.2Z.TVH |  |  | C34 | CAMC3E4 | C79 | CDE4 |\n| BJ8 | BD.XL.2ZR.TVH |  |  | C35 | CAMC3W33 | C80 | CDE4DT |\n| BJ9 | BD.TVH.L285 |  |  | C36 | CAMC4E4 | C81 | CDF |\n| BK1 | BD.TVH.L285.C3 |  |  | C37 | CAMCKW33 | C82 | CDK |\n| BK2 | BE-XL-K-C4 |  |  | C38 | CAMCW33 | C83 | CDKC3 |\n| BK3 | BD-TVH |  |  | C39 | CAME4 | C84 | ~~CDKC3+H~~ |\n| BK4 | BD-2Z-TVH-L140-C3 |  |  | C40 | CAME4DT | C85 | CDKC4 |\n| BK5 | BEA |  |  | C41 | CAMEDT | C86 | CDKE4 |\n| BK6 | B-XL-2RS-TVP |  |  | C42 | CAMK28 | C87 | CDKW33 |\n| BK7 | B/CL7C |  |  | C43 | CAMK30C3E4 | C88 | ~~CDK+H~~ |\n| BK8 | 031BE1g4+LC3 |  |  | C44 | CAMK30E4 | C89 | CDT |\n| BK9 | 030BE1G4+LC3 |  |  | C45 | CAMK30W33 | C90 | CD/P4A |\n\n材料規格代號編號原則 ─ 132 ─ 2026年6月5日修訂\n\n2 -10 表 -(3) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 C | 編號 | 輔 助 編 號 C | 編號 | 輔 助 編 號 C | 編號 | 輔 助 編 號 C |\n| C91 | CD/W33 | CD6 | CM2A | CJ3 | CDF/GNP4 | CP0 | CDGA/P4A |\n| C92 | CG | CD7 | C31 | CJ4 | C2Z | CP1 | CTA.2RZ.P4.SUL |\n| C93 | CH | CD8 | ~~CCKC3/W33+HA~~ | CJ5 | C2E | CP2 | C.2HRS |\n| C94 | CJ | CD9 | C3/2S | CJ6 | CDF/GLP5 | CP3 | C.C3 |\n| C95 | CJ/C3 | CE0 | CR | CJ7 | CAMC3 | CP4 | 2CS |\n| C96 | CJ/C3/W33 | CE1 | CC/C4/W33 | CJ8 | ~~CCK/C3/W33+HA~~ | CP5 | CTN9/SP |\n| C97 | CJ/W33 | CE2 | ~~CCK/C4/W33+AOH~~ | CJ9 | CLO | CP6 | CDE4C3S11 |\n| C98 | CK | CE3 | ~~CCK/W33+OH~~ | CK0 | CC2R | CP7 | C3P5X28DT |\n| C99 | CK30 | CE4 | CAC3/W33 | CK1 | CCK30/W33 | CP8 | C-Z |\n| CA0 | CK30C3W33 | CE5 | CAC4/W33 | CK2 | CC/C3/W33EXPLORER | CP9 | C.2Z.NR |\n| CA1 | CK30W33 | CE6 | CTIP5 | CK3 | ~~CS 115PX1+SOK~~ | CQ0 | CA/C4W33 S2 |\n| CA2 | CKB30 | CE7 | CS63 | CK4 | CTYNSULP4 | CQ1 | CTRSULP3 |\n| CA3 | ~~CKJ+H~~ | CE8 | CA2UU | CK5 | CAME4S11 | CQ2 | CE4C3 |\n| CA4 | CKJ/W33 | CE9 | CC/C2/W33 | CK6 | CE4 | CQ3 | CDC2S11DT+KL-02 |\n| CA5 | CKW33C3 | CF0 | CS | CK7 | CA/C08W507 | CQ4 | CE4C3S11 |\n| CA6 | ~~CK+AHX~~ | CF1 | CCK/C4/W33 | CK8 | 2CSK/VT143 | CQ5 | CAME4VS4 |\n| CA7 | ~~CK+H~~ | CF2 | ~~CCK/C4/W33+AH~~ | CK9 | ~~2CSK+H/VT143~~ | CQ6 | C02 |\n| CA8 | CL1 | CF3 | ~~CCK/W33+AH~~ | CL0 | 2CS5/VT143 | CQ7 | CAME2C3 |\n| CA9 | CL2 | CF4 | CA1UU | CL1 | ~~CCK/W33+OH3144H~~ | CQ8 | CD LLB DB/GL P4/L448 |\n| CB0 | CL3 | CF5 | ~~CD/COP+CONE~~ | CL2 | ~~CCKW33+OH3152H~~ | CQ9 | CD LLB DB/GM P4/L448 |\n| CB1 | CM | CF6 | ~~CCJA/W33+A~~ | CL3 | CCW33C3S1 | CR0 | CTYNDBLP5 |\n| CB2 | CMA | CF7 | CU7A | CL4 | C3S3 | CR1 | C2RT1H |\n| CB3 | CMP5 | CF8 | CTDBP5CA135 | CL5 | C4S1 | CR2 | C1BHS2 |\n| CB4 | CMSM | CF9 | ~~CCKJA/W33A15+AHX~~ | CL6 | C2RSDTP4SUL | CR3 | CDB/GNP4 |\n| CB5 | CP | CG0 | CAG3NE | CL7 | C3VL2071 | CR4 | CSS |\n| CB6 | CP4 | CG1 | C3/HR5 | CL8 | CAMKE4S11 | CR5 | CL7C |\n| CB7 | CP5 | CG2 | C5/HR5 | CL9 | CAMKE4C3S11 | CR6 | CR1UU |\n| CB8 | CQ | CG3 | CBIUU | CM0 | CV | CR7 | C.T.2RSZ.P4A.UM |\n| CB9 | CS105P | CG4 | C.2LS.V | CM1 | CTYNP5 | CR8 | C2NA P5 |\n| CC0 | CS165 | CG5 | ~~C5/K+H~~ | CM2 | 2CS5K/VT143 | CR9 | CDE4C3S11DT+KL18ASA |\n| CC1 | CSZZ | CG6 | CLZ | CM3 | CF | CS0 | CE/P5 |\n| CC2 | CTDBP5 | CG7 | CDKE4C3 | CM4 | ~~CAME4C4~~ | CS1 | C1NAP4 |\n| CC3 | CTDFC7P6 | CG8 | C3PX2 | CM5 | CDE4S11 |  |  |\n| CC4 | CTP5 | CG9 | CDB P4 | CM6 | CKE4S11(CDKE4S11) |  |  |\n| CC5 | CTPAP4UL | CH0 | CMU | CM7 | ~~CTYNSULP4+DB~~ |  |  |\n| CC6 | CTYP5 | CH1 | C5ST | CM8 | ~~CTYNSUMP4+DBB~~ |  |  |\n| CC7 | CUP | CH2 | CTYDFC7P5 | CM9 | ~~CAME4C3~~ |  |  |\n| CC8 | C/W33 | CH3 | CS115 | CN0 | CAME4C3S11 |  |  |\n| CC9 | ~~C3K+H~~ | CH4 | CC/C4/W33 | CN1 | CC1P5 |  |  |\n| CD0 | CTPAP4K5UL | CH5 | CTYDBC7P4 | CN2 | CE4S11 |  |  |\n| CD1 | CTAP4DUL2 | CH6 | CS63M | CN3 | C.2HRS.C3 |  |  |\n| CD2 | CBHSB | CH7 | CST | CN4 | C2ZC3 |  |  |\n| CD3 | CDZ | CH8 | CML61 | CN5 | CV/C3 |  |  |\n| CD4 | ~~CCKJ/W33+HA~~ | CH9 | C3/VL0241 | CN6 | CE4C4S11 |  |  |\n| CD5 | C3E | CJ0 | CTP4SUL | CN7 | CTRDULP3 |  |  |\n|  |  | CJ1 | CAE4C3 | CN8 | CSUHPN7C |  |  |\n|  |  | CJ2 | ~~CA ZAC+SH~~ | CN9 | CAME4C4S11 |  |  |\n\n材料規格代號編號原則 ─ 133 ─ 2024年10月29日修訂 2 -10 表 -(3)-1 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 D | 編號 | 輔 助 編 號 D | 編號 | 輔 助 編 號 D | 編號 | 輔 助 編 號 D |\n| D01 | D | D48 | DDMC3E |  |  |  |  |\n| D02 | D1 | D49 | DO2RS |  |  |  |  |\n| D03 | DA | D50 | D1MU1 |  |  |  |  |\n| D04 | DAMACD3 | D51 | D-PP-2NR |  |  |  |  |\n| D05 | DB | D52 | D-PP |  |  |  |  |\n| D06 | DBTN | D53 | D1C1NAP5 |  |  |  |  |\n| D07 | ~~DB+20~~ | D54 | DCAME2C3P53U22 |  |  |  |  |\n| D08 | ~~DB+22~~ | D55 | D-K-TVP-SP-XL |  |  |  |  |\n| D09 | ~~DB+KL20~~ | D56 | DS-BALR-X-C5F |  |  |  |  |\n| D10 | ~~DB+KL22~~ | D57 | DA-2LS |  |  |  |  |\n| D11 | DDF | D58 | DJR |  |  |  |  |\n| D12 | DE | D59 | DB+KL20J1C3U432 |  |  |  |  |\n| D13 | DF | D60 |  |  |  |  |  |\n| D14 | DJ | D61 |  |  |  |  |  |\n| D15 | DMA | D62 |  |  |  |  |  |\n| D16 | DO | D63 |  |  |  |  |  |\n| D17 | DP5 | D64 |  |  |  |  |  |\n| D18 | DT | D65 |  |  |  |  |  |\n| D19 | DTP5X28 | D66 |  |  |  |  |  |\n| D20 | DU | D67 |  |  |  |  |  |\n| D21 | DUC3 | D68 |  |  |  |  |  |\n| D22 | DZ | D69 |  |  |  |  |  |\n| D23 | DZTN | D70 |  |  |  |  |  |\n| D24 | DX |  |  |  |  |  |  |\n| D25 | DQ2RS |  |  |  |  |  |  |\n| D26 | DE5 |  |  |  |  |  |  |\n| D27 | D1K2 |  |  |  |  |  |  |\n| D28 | DDU |  |  |  |  |  |  |\n| D29 | ~~D/COP+CONE~~ |  |  |  |  |  |  |\n| D30 | DC |  |  |  |  |  |  |\n| D31 | D2 (D3) |  |  |  |  |  |  |\n| D32 | DEM/DBA |  |  |  |  |  |  |\n| D33 | DECPM |  |  |  |  |  |  |\n| D34 | DS |  |  |  |  |  |  |\n| D35 | ~~DB+10~~ |  |  |  |  |  |  |\n| D36 | DFCA |  |  |  |  |  |  |\n| D37 | DN |  |  |  |  |  |  |\n| D38 | DB/GLP5 |  |  |  |  |  |  |\n| D39 | DFGMP5 |  |  |  |  |  |  |\n| D40 | DW |  |  |  |  |  |  |\n| D41 | DD |  |  |  |  |  |  |\n| D42 | DC/SPCR |  |  |  |  |  |  |\n| D43 | DL1C3 |  |  |  |  |  |  |\n| D44 | DAVC3S3 |  |  |  |  |  |  |\n| D45 | DL |  |  |  |  |  |  |\n| D46 | DDUCM |  |  |  |  |  |  |\n| D47 | DY |  |  |  |  |  |  |\n\n材料規格代號編號原則 ─ 133-1 ─ 2025年 11月24 日修訂2 -10 表 -(3)-2 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 E | 編號 | 輔 助 編 號 E | 編號 | 輔 助 編 號 E | 編號 | 輔 助 編 號 E |\n| E01 | E | E44 | EMC3 | E87 | E-GP | ED0 | EAD1 |\n| E02 | E1CS115 | E45 | EMIC3 | E88 | ~~ELZ+K1~~ | ED1 | ECA/W33 |\n| E03 | E4 | E46 | EM/C3 | E89 | EK/C3/W33 | ED2 | ECKP/C3 |\n| E04 | E4C3 | E47 | ES | E90 | ETN9 | ED3 | EMBW33W45A |\n| E05 | E4C4 | E48 | ES2RS | E91 | ~~EK/C3+H~~ | ED4 | ~~EK/C3+H322~~ |\n| E06 | E4MC3P5 | E49 | ESK30TVPBC3 | E92 | ER | ED5 | ~~EK+H313~~ |\n| E07 | EA6C3 | E50 | ESKTVPB | E93 | ~~EK+AHX~~ | ED6 | EW33 |\n| E08 | EASKM | E51 | ESKTVPBC3 | E94 | ET | ED7 | E1A.M.C3 |\n| E09 | EASM | E52 | ESKTVPBC4 | E95 | EJW33C3 | ED8 | ~~E1K+H3126~~ |\n| E10 | EASMC3 | E53 | ESTVPB | E96 | ECMP | ED9 | ~~E1K+H313~~ |\n| E11 | EC | E54 | ESTVPBC3 | E97 | EASC3 | EE0 | ~~E1K+H316~~ |\n| E12 | EC3 | E55 | ESTVPBC4 | E98 | E4K | EE1 | ~~E1K+H317~~ |\n| E13 | ECC3 | E56 | ETNHC3 | E99 | ETC3 | EE2 | ~~E1K+H322~~ |\n| E14 | ECCG | E57 | ETVHC3 | EA0 | ECMPC3 | EE3 | E1A.XL.K.M |\n| E15 | ECD | E58 | ETVP2 | EA1 | EA | EE4 | EJA/VA405 |\n| E16 | ECJ | E59 | ETVP2C3 | EA2 | EKTN9 | EE5 | ~~EK+H3124~~ |\n| E17 | ECM | E60 | ETVPB | EA3 | ECJC3 | EE6 | ~~EKTN9+H212~~ |\n| E18 | ECMC3 | E61 | ETVPBC3 | EA4 | EEGAP | EE7 | EXN |\n| E19 | ECP | E62 | EV1 | EA5 | ~~EASKMC4+H~~ | EE8 | E1K |\n| E20 | ECP/C3 | E63 | EV/C3 | EA6 | ECML/C4 | EE9 | ETP2HUL |\n| E21 | EDA2LSV | E64 | EW33 | EA7 | EW-2RS1 | EF0 | E1AK.MB |\n| E22 | EE | E65 | EWS | EA8 | ESK | EF1 | E1A.MB |\n| E23 | EFCC3 | E66 | EWSC3 | EA9 | ECP/C4 | EF2 | E/C4 |\n| E24 | EFY | E67 | E/J1/C3 | EB0 | ECML/P63H | EF3 | E1A.XL.K.MC3 |\n| E25 | EFYC3 | E68 | ECMA/C3 | EB1 | EC3F59 | EF4 | EMKD1 |\n| E26 | EG | E69 | ~~EK+H~~ | EB2 | ~~EK+HA~~ | EF5 | EAD1C3 |\n| E27 | EG1 | E70 | ~~EKTN9/C3+H~~ | EB3 | EM1AC3BL | EF6 | ETP4SUL |\n| E28 | EJ | E71 | ENR-C3 | EB4 | E2RS1KTN9 | EF7 | E1.XL.K |\n| E29 | EJP1 | E72 | ECMA | EB5 | ECMA6/C3 | EF8 | EJW33 |\n| E30 | EJP1C3 | E73 | EMPAP54S1 | EB6 | EXW33KC3 | EF9 | EAKE4 |\n| E31 | EK | E74 | ETVP2P52K12 | EB7 | ~~ECK/C4/W33+H309~~ | EG0 | EMA |\n| E32 | EKC3 | E75 | EY | EB8 | EMPAC3 | EG1 | EMCM |\n| E33 | EKTN9/C3 | E76 | EC-C3-S1 | EB9 | ECMLC3 | EG2 | ECML |\n| E34 | EKTVPB | E77 | ECMA.P5 | EC0 | EASKNC4H | EG3 | E2RS1TN9 |\n| E35 | EKTVPBC3 | E78 | E.TVP.C3 | EC1 | ETPAP4UL | EG4 | E1.XL.C3 |\n| E36 | EL | E79 | E.TVP | EC2 | EXPLORER | EG5 | ETN9/C3 |\n| E37 | EL1 | E80 | ~~EKC3/W33+H~~ | EC3 | EAKE4/C3 | EG6 | E1.XL.TVPB |\n| E38 | EM | E81 | EL2 | EC4 | EW33/C3 | EG7 | E1.XL.K.TVPB |\n| E39 | EM1 | E82 | EEM | EC5 | EMEU22U27 | EG8 | E1.XL.K.C3 |\n| E40 | EM1A | E83 | ~~EK+AH~~ | EC6 | E1 | EG9 | E-XL-MPAX-J30PC-C3 |\n| E41 | EM1AC3 | E84 | E.P6 | EC7 | EAE4 | EH0 | POM |\n| E42 | EM1C3 | E85 | ~~ESKTVPBC3+H~~ | EC8 | EMD1C3 | EH1 | E1-XL-MB |\n| E43 | EMB | E86 | ECS | EC9 | E1A-M | EH2 | EMD1 |\n\n材料規格代號編號原則 ─ 133-2 ─ 2018年10月 24日修訂\n\n2 -10 表 -(3)-3 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 E | 編號 | 輔 助 編 號 E | 編號 | 輔 助 編 號 E | 編號 | 輔 助 編 號 |\n| EH3 | E1-A-XL-M-C3 | EM7 | EX-M1-C3 |  |  |  |  |\n| EH4 | E-XL-TVP2 | EM8 | EX-TB-M1-C3 |  |  |  |  |\n| EH5 | E1A.M.NR | EM9 | ECCJ/W33 |  |  |  |  |\n| EH6 | E1.XL | EN0 | EMW507C08 |  |  |  |  |\n| EH7 | EAE4C3 | EN1 | ECKM |  |  |  |  |\n| EH8 | E.T.DU.L.P4 | EN2 | E-2RSD-T-P4S-UL |  |  |  |  |\n| EH9 | E1A-XL-M | EN3 | ECAK30C3W33 |  |  |  |  |\n| EJ0 | EW | EN4 | EMKD1C3 |  |  |  |  |\n| EJ1 | E-XL-M1 C3 | EN5 | E.T.2RSZ.P4A.UM |  |  |  |  |\n| EJ2 | E-XL-M1 | EN6 | ECCK30J/W33 |  |  |  |  |\n| EJ3 | EANRD1C2 | EN7 | EX-TB-M1 |  |  |  |  |\n| EJ4 | E-XL-M1A-C3 | EN8 | EXQW33C3 |  |  |  |  |\n| EJ5 | E-XL-TVP2-P5-N12B-C2 | EN9 | EX-M1A-C3 |  |  |  |  |\n| EJ6 | EK-XL-TVP2-C3 | EP0 | E1A-XL-M-C3 |  |  |  |  |\n| EJ7 | E-XL-MPAX-C3 | EP1 | ESSFCN |  |  |  |  |\n| EJ8 | E-XL-M1A-P6-C3 | EP2 | E-XL-MPAX-ILR-C3 |  |  |  |  |\n| EJ9 | E-XL-TVP2-P5-N12B-R25-50NA | EP3 | EJW33C4 |  |  |  |  |\n| EK0 | E-XL-TVP2-C3 | EP4 | E1A-XL-M-C4 |  |  |  |  |\n| EK1 | EMA C3 | EP5 | ECML/C3B20 |  |  |  |  |\n| EK2 | EW33KCMY | EP6 | ECML/P63 |  |  |  |  |\n| EK3 | EMD1C4 | EP7 | EJW507C08 |  |  |  |  |\n| EK4 | EJW841C3 | EP8 | EJW33W45A |  |  |  |  |\n| EK5 | EMZ | EP9 | ECJ/C3VA9B1 |  |  |  |  |\n| EK6 | E1C3 | EQ0 | ECJ/C4VA9B1 |  |  |  |  |\n| EK7 | E-XL-TVP2-C4 | EQ1 | EX |  |  |  |  |\n| EK8 | EKTN9/W64 | EQ2 | ECML/L4BC3 |  |  |  |  |\n| EK9 | E1.TVPB | EQ3 | E1A-K-M |  |  |  |  |\n| EL1 | EMW33 | EQ4 | EKW |  |  |  |  |\n| EL2 | E1A-MB1-C3 | EQ5 | E1-XL-TVP2 |  |  |  |  |\n| EL3 | E1A-K-M-C3 | EQ6 | EXQW33K |  |  |  |  |\n| EL4 | EANRW33C2 | EQ7 | EXQW33 |  |  |  |  |\n| EL5 | E-TB-M1 |  |  |  |  |  |  |\n| EL6 | EMBW33 |  |  |  |  |  |  |\n| EL7 | ECA/C3W33 |  |  |  |  |  |  |\n| EL8 | E-MPBX |  |  |  |  |  |  |\n| EL9 | ECML/C3L |  |  |  |  |  |  |\n| EM0 | 52E+LC3 |  |  |  |  |  |  |\n| EM1 | EAE4C4 |  |  |  |  |  |  |\n| EM2 | ECKP |  |  |  |  |  |  |\n| EM3 | 5701E+LC3 |  |  |  |  |  |  |\n| EM4 | 031E2WA+LC3 |  |  |  |  |  |  |\n| EM5 | EMW33C3 |  |  |  |  |  |  |\n| EM6 | EJW507C08C3 |  |  |  |  |  |  |\n\n材料規格代號編號原則 ─ 133-3 ─ 2026 年5月22日修訂\n\n2 -10 表 -(4) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 F | 編號 | 輔 助 編 號 F | 編號 | 輔 助 編 號 G | 編號 | 輔 助 編 號 H |\n| F01 | 2F | F45 |  | G01 | G | H01 | H |\n| F02 | F | F46 |  | G02 | G1 | H02 | H7 |\n| F03 | FC | F47 |  | G03 | G1P6 | H03 | H7F |\n| F04 | FF | F48 |  | G04 | GBT-DFCOP5 | H04 | HA |\n| F05 | FH | F49 |  | G05 | GLP4 | H05 | HB |\n| F06 | FHZB1 | F50 |  | G06 | GP1IP6 | H06 | HJ |\n| F07 | FJ | F51 |  | G07 | GS | H07 | HK |\n| F08 | FKIV1 | F52 |  | G08 | GS2RS | H08 | HZB1 |\n| F09 | FL | F53 |  | G09 | GUU | H09 | HG |\n| F10 | FM | F54 |  | G10 | G/STD | H10 | HH |\n| F11 | FS | F55 |  | G11 | G2 | H11 | HA2UU |\n| F12 | FTC3 | F56 |  | G12 | G3 | H12 | HA2XX |\n| F13 | FV | F57 |  | G13 | GUO | H13 | HTA |\n| F14 | FV1 | F58 |  | G14 | GUA | H14 | HR |\n| F15 | FVC | F59 |  | G15 | GUV | H15 | H-E |\n| F16 | FVCZ61 | F60 |  | G16 | GB | H16 | HTA1SS |\n| F17 | FVZ61 | F61 |  | G17 | G8 | H17 | HTA2SS |\n| F18 | FY | F62 |  | G18 | GWUU | H18 | HTB |\n| F19 | FYC2 | F63 |  | G19 | GW | H19 | HTB2SS |\n| F20 | FYC3 | F64 |  | G20 | GW-LEFT | H20 | HLZ |\n| F21 | FYC3P5 | F65 |  | G21 | GMBC3 | H21 | HSI |\n| F22 | FYC3P6 | F66 |  | G22 | G-0P | H22 | HX11Z |\n| F23 | FYC3W33 | F67 |  | G23 | GUUOP | H23 | HX13Z |\n| F24 | FYC4 | F68 |  | G24 | GM | H24 | HTAUUCO |\n| F25 | FYC4P6 | F69 |  | G25 | GNP5 | H25 | H11 |\n| F26 | FYC4W33 | F70 |  | G26 | GXX | H26 | HST |\n| F27 | FYDB |  |  | G27 | GLZ | H27 | HZ |\n| F28 | FYDF |  |  | G28 | GL | H28 | HZZ |\n| F29 | FYM |  |  | G29 | GBMP | H29 | H2RS |\n| F30 | FYP5 |  |  | G30 | G3V2 | H30 | HB1UU |\n| F31 | FYP6 |  |  | G31 | G3V1 | H31 | HLK1 |\n| F32 | FYW33 |  |  | G32 | G2V3 | H32 | HLSMB |\n| F33 | FYW33C3 |  |  | G33 | GWHCS120 //PZ/00 G | H33 | HV |\n| F34 | FZB1 |  |  | G34 | GWSGHCS130 FPPZ/00 G | H34 | HC O-11 |\n| F35 | FZW |  |  | G35 |  | H35 | HCDUL O-11 |\n| F36 | FL2 |  |  |  |  | H36 | HASS |\n| F37 | FITC3 |  |  |  |  | H37 |  |\n| F38 | FSC |  |  |  |  | H38 | 2HRS |\n| F39 |  |  |  |  |  | H39 | H.TW.ZZ |\n| F40 |  |  |  |  |  | H40 | H-T35DC4U4U79 |\n| F41 |  |  |  |  |  | H41 | H-T35DC4U1 |\n| F42 |  |  |  |  |  | H42 | HDY2C3 |\n| F43 |  |  |  |  |  | H43 | HC5C3 |\n| F44 |  |  |  |  |  |  |  |\n\n材料規格代號編號原則 ─ 134 ─ 2025年 11 月 3 日修訂\n\n2 -10 表 -(5) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 I | 編號 | 輔 助 編 號 J | 編號 | 輔 助 編 號 K | 編號 | 輔 助 編 號 K |\n| I01 | IRT2020-1 | J01 | J | K01 | K | K44 | KRRBS |\n| I02 | IST2PC | J02 | J2 | K02 | K2RSC3 | K45 | KRRS |\n| I03 | IR | J03 | J9 | K03 | K2RSR | K46 | KRR/COL |\n| I04 |  | J04 | JA | K04 | K2RSTN9C3 | K47 | KTN9C3 |\n| I05 |  | J05 | JB | K05 | K2RSTVC3 | K48 | K.TV.C3 |\n| I06 |  | J06 | JC3 | K06 | K30 | K49 | KW33 |\n| I07 |  | J07 | JPSV | K07 | K30MB | K50 | ~~KW33+H~~ |\n| I08 |  | J08 | JPSVZB1 | K08 | K30MBC3 | K51 | KXN4 |\n| I09 |  | J09 | JPSVZB2 | K09 | ~~KAB+S620~~ | K52 | KZZ |\n| I10 |  | J10 | JS1 | K10 | KC | K53 | KZZC3 |\n| I11 |  | J11 | JR | K11 | KC3 | K54 | KZZC4 |\n| I12 |  | J12 | JRN | K12 | ~~KC3+H~~ | K55 | KZZR |\n| I13 |  | J13 | JN | K13 | ~~KC3/W33+H~~ | K56 | KZZRC3 |\n| I14 |  | J14 | JDB | K14 | KC4 | K57 | KZZRC4 |\n| I15 |  | J15 | JE-12 | K15 | ~~KC4+H~~ | K58 | ~~K+AH~~ |\n| I16 |  | J16 | JEM | K16 | KDD | K59 | ~~K+AHX~~ |\n| I17 |  | J17 | J2/DF | K17 | KDDU | K60 | ~~K+ASX~~ |\n| I18 |  | J18 | J2/Q | K18 | KDDV | K61 | ~~K+C3~~ |\n| I19 |  | J19 | J/W33 | K19 | KE4 | K62 | ~~K+C4S266+H~~ |\n| I20 |  | J20 | J/DF | K20 | KFTC3 | K63 | ~~K+H~~ |\n| I21 |  | J21 | ~~J+H~~ | K21 | KFY | K64 | ~~K+HA~~ |\n| I22 |  | J22 | J2/DB | K22 | KFYC3 | K65 | ~~K+HC3/W33~~ |\n| I23 |  | J23 | J2Q/DF | K23 | KFYC3W33 | K66 | ~~K+HCC/W33~~ |\n| I24 |  | J24 | J/DF/BEP | K24 | KFYC4W33 | K67 | ~~K+HE~~ |\n| I25 |  | J25 | J20AA/C3 | K25 | KFYW33 | K68 | ~~K+HS~~ |\n| I26 |  | J26 | J2/QCL7C | K26 | ~~KFYW33+AH~~ | K69 | ~~K+H/W33~~ |\n| I27 |  | J27 | JDBKL20(T228) | K27 | KL1 | K70 | ~~K+SNW20~~ |\n| I28 |  | J28 | J1/QCL7A | K28 | KL3 | K71 | K/SP |\n| I29 |  | J29 | J1/QCL7A DF | K29 | KLL | K72 | ~~KMBC4+H~~ |\n| I30 |  | J30 |  | K30 | KLLB | K73 | ~~KMBC5+H~~ |\n| I31 |  | J31 |  | K31 | KLLH | K74 | KRR2 |\n| I32 |  | J32 |  | K32 | KM | K75 | ~~K+HA+C3/W33~~ |\n| I33 |  | J33 |  | K33 | KMB | K76 | KS1C5 |\n| I34 |  | J34 |  | K34 | KMBC3 | K77 | ~~KZZN+H~~ |\n| I35 |  | J35 |  | K35 | KMBC4 | K78 | KRRBW |\n|  |  |  |  | K36 | KMBC5 | K79 | KTU |\n|  |  |  |  | K37 | KMC3 | K80 | KLLHB |\n|  |  |  |  | K38 | ~~KMC3+H~~ | K81 | ~~KRRB+COL~~ |\n|  |  |  |  | K39 | ~~KM(B)C3+H~~ | K82 | K/SPW33 |\n|  |  |  |  | K40 | KRR | K83 | K6P5 |\n|  |  |  |  | K41 | KRRAH | K84 | ~~K+H3144~~ |\n|  |  |  |  | K42 | KRRB | K85 | ~~K+H3148~~ |\n|  |  |  |  | K43 | KRRB/AH01 | K86 | ~~K+H2322~~ |\n|  |  |  |  |  |  | K87 | ~~K+HC3/W33~~ |\n|  |  |  |  |  |  | K88 | ~~K+H319~~ |\n\n材料規格代號編號原則 ─ 135 ─ 2024年6月12日修訂\n\n2 -10 表 -(6) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 K | 編號 | 輔 助 編 號 L | 編號 | 輔 助 編 號 L | 編號 | 輔 助 編 號 M |\n| K89 | KL10AC3 | L01 | 2LS | L45 | LUA | M01 | M |\n| K90 | KTN | L02 | L | L46 | LLU P6/3E | M02 | M10 |\n| K91 | ~~K+H219~~ | L03 | L1 | L47 | LA | M03 | M1AC3 |\n| K92 | 3KQA | L04 | L1AC3P4 | L48 | L1CP4U93 | M04 | M1C4 |\n| K93 | KH31x265 | L05 | L1AC3P5 | L49 | ~~LS+AS~~ | M05 | M2C3 |\n| K94 | KTVPC3 | L06 | L1C2 | L50 | LLBC3P5ZZ | M06 | MA |\n| K95 | KDDUC4 | L07 | L1C3 | L51 | LR | M07 | MAC3 |\n| K96 | KXN4/C3 | L08 | L1C3P5 | L52 | LHT | M08 | MAE |\n| K97 | KW33C5 | L09 | L1C3P6 | L53 | LL YU | M09 | MAE4C3P5U22 |\n| K98 | ~~K+HJ~~ | L10 | L1C4 | L54 | LA1SS | M10 | MAP5 |\n| K99 | ~~K+H3126~~ | L11 | L1C4P6 | L55 | LA1UU | M11 | MAP63 |\n| KA0 | ~~K+H311~~ | L12 | L1P5 | L56 | L11CAM | M12 | MASP |\n| KA1 |  | L13 | L1P6 | L57 | 2LS/HV6 | M13 | MAUA |\n| KA2 |  | L14 | L1W33C3 | L58 | LA2SS | M14 | M1C3 |\n| KA3 | KRR3 | L15 | LBC3 | L59 | LLU.CM/2AS | M15 | MA/C3P |\n| KA4 | KTN/SPW33 | L16 | ~~LBK+C3/W33~~ | L60 | LLB CM | M16 | MB |\n| KA5 | K-TVH | L17 | LBP5 | L61 | LLBC3/5K | M17 | MBC3 |\n| KA6 | KRR-XL | L18 | LC | L62 | LLBC3P6/6K | M18 | ~~MBC4+H~~ |\n| KA7 | K-TVH-C3 | L19 | LEFT | L63 | LLBC3/L627 | M19 | MBS |\n| KA8 | KD1C1NAP4 | L20 | LIC | L64 | LLUCM/L542QT | M20 | MC2 |\n| KA9 | KC1NAP4 | L21 | LICC3P4 | L65 | LLBC3/5KQA | M21 | MC3 |\n| KB0 | KEJW33 | L22 | LICC3P5 | L66 | LLBCM/L605 | M22 | MC3P5 |\n| KB1 | KTN9/SPW33 | L23 | LICC3P5-TS2 | L67 | LLBCM/5K | M23 | MC3P6 |\n| KB2 | KKC1 | L24 | LICP4 | L68 | LL/3AS | M24 | MC4 |\n|  |  | L25 | LL | L69 | LAC3 | M25 | MC4F1 |\n|  |  | L26 | LLB | L70 | 7401+LC4U35 | M26 | MC4P6 |\n|  |  | L27 | LLB6K | L71 | LLF | M27 | MC4W33A15 |\n|  |  | L28 | LLBC3 | L72 | L564 | M28 | MC8-C3 |\n|  |  | L29 | LLBC3P5 |  |  | M29 | MCC3 |\n|  |  | L30 | LLBC3P5/6K |  |  | M30 | MCCP5 |\n|  |  | L31 | LLBC3P5/6KQ8 |  |  | M31 | MCM |\n|  |  | L32 | LLBC3P6 |  |  | M32 | MDB |\n|  |  | L33 | LLBC3P6/6K |  |  | M33 | MDF |\n|  |  | L34 | LLU |  |  | M34 | ME4C3 |\n|  |  | L35 | LLUC3 |  |  | M35 | MKC4W33A15 |\n|  |  | L36 | LL-CBC |  |  | M36 | MP |\n|  |  | L37 | LPB |  |  | M37 | MP5 |\n|  |  | L38 | LS |  |  | M38 | MP53 |\n|  |  | L39 | LU |  |  | M39 | MP6 |\n|  |  | L40 | LUC3 |  |  | M40 | MP63 |\n|  |  | L41 | LUNRS |  |  | M41 | MP64 |\n|  |  | L42 | LB |  |  | M42 | MP65S1(MP6S1C5) |\n|  |  | L43 | LUU |  |  | M43 | MPA |\n|  |  | L44 | LLB-P5 |  |  | M44 | MPB |\n\n材料規格代號編號原則 ─ 136 ─ 2025年1 月21 日修訂\n\n2 -10 表 -(7) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 M | 編號 | 輔 助 編 號 N | 編號 | 輔 助 編 號 O | 編號 | 輔 助 編 號 P |\n| M45 | MPP5 | M90 | M/C4VL0241 |  |  |  |  |\n| M46 | MPP5UL | M91 | ML |  |  |  |  |\n| M47 | MPUA | M92 | M/C3 VA3091 |  |  |  |  |\n| M48 | MPUO | M93 | MA/C3VQ412 |  |  |  |  |\n| M49 | MS | M94 | M/W33 |  |  |  |  |\n| M50 | MS1 | M95 | M-S3-C3 |  |  |  |  |\n| M51 | MSPC2W33 |  |  |  |  |  |  |\n| M52 | MW33C3A15 |  |  |  |  |  |  |\n| M53 | M(B)C4 |  |  |  |  |  |  |\n| M54 | ~~M/C3~~ |  |  |  |  |  |  |\n| M55 | MAS |  |  |  |  |  |  |\n| M56 | MG |  |  |  |  |  |  |\n| M57 | MC |  |  |  |  |  |  |\n| M58 | MA1CCP5U34 |  |  |  |  |  |  |\n| M59 | ME4 |  |  |  |  |  |  |\n| M60 | MRC3P6U1 |  |  |  |  |  |  |\n| M61 | MC5 |  |  |  |  |  |  |\n| M62 | MAZZS |  |  |  |  |  |  |\n| M63 | MR-A |  |  |  |  |  |  |\n| M64 | MUUR |  |  |  |  |  |  |\n| M65 | MR |  |  |  |  |  |  |\n| M66 | MIC3P6 |  |  |  |  |  |  |\n| M67 | MPC3 |  |  |  |  |  |  |\n| M68 | ~~MBC4K+H~~ |  |  |  |  |  |  |\n| M69 | MAP6 |  |  |  |  |  |  |\n| M70 | MAC2L |  |  |  |  |  |  |\n| M71 | MCCG43 |  |  |  |  |  |  |\n| M72 | MCCG50 |  |  |  |  |  |  |\n| M73 | MFF |  |  |  |  |  |  |\n| M74 | MCCG70 |  |  |  |  |  |  |\n| M75 | MUU |  |  |  |  |  |  |\n| M76 | MM |  |  |  |  |  |  |\n| M77 | M/C3VL0241 |  |  |  |  |  |  |\n| M78 | MUURA |  |  |  |  |  |  |\n| M79 | MAC4 |  |  |  |  |  |  |\n| M80 | MPAC3 |  |  |  |  |  |  |\n| M81 | M1AC4 |  |  |  |  |  |  |\n| M82 | MPA.T42A |  |  |  |  |  |  |\n| M83 | MBE4C3U22 |  |  |  |  |  |  |\n| M84 | MAC3 B20 |  |  |  |  |  |  |\n| M85 | ML/C3 |  |  |  |  |  |  |\n| M86 | M/J20AA/C3 |  |  |  |  |  |  |\n| M87 | M1 |  |  |  |  |  |  |\n| M88 | M1.XL.C3 |  |  |  |  |  |  |\n| M89 | M/J20AA/C4 |  |  |  |  |  |  |\n\n材料規格代號編號原則 ─ 137 ─ 2024年8 月 9日修訂\n\n2 -10 表 -(7-2) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 M | 編號 | 輔 助 編 號 N | 編號 | 輔 助 編 號 O | 編號 | 輔 助 編 號 P |\n| N01 | N |  |  | O01 | OD | P01 | 2P/3N |\n| N02 | N2D |  |  | O02 | OH | P02 | P2 |\n| N03 | NAJ |  |  | O03 | OP | P03 | P4 |\n| N04 | NAXK60 |  |  | O04 | OUU | P04 | P5 |\n| N05 | NC3 |  |  | O05 | OKINB | P05 | P52K12 |\n| N06 | NK |  |  | O06 |  | P06 | P53 |\n| N07 | NP |  |  | O07 |  | P07 | P5S1 |\n| N08 | NPP |  |  | O08 |  | P08 | P5X26DT |\n| N09 | NPPB |  |  | O09 |  | P09 | P6 |\n| N10 | NPPNR |  |  | O10 |  | P10 | P63 |\n| N11 | NPPU |  |  | O11 |  | P11 | ~~P63E+Z~~ |\n| N12 | NR |  |  | O12 |  | P12 | PA9 |\n| N13 | NRC3 |  |  | O13 |  | P13 | PA97 |\n| N14 | NRH/STD |  |  | O14 |  | P14 | PDU |\n| N15 | NRP |  |  | O15 |  | P15 | PHAKW33 |\n| N16 | NSL |  |  | O16 |  | P16 | PHK |\n| N17 | NUU |  |  | O17 |  | P17 | PP |\n| N18 | NUUAJ |  |  | O18 |  | P18 | P/N |\n| N19 | NXR |  |  | O19 |  | P19 | PATD |\n| N20 | N2 |  |  | O20 |  | P20 | PX1 |\n| N21 | NG |  |  | O21 |  | P21 | 2P/3A |\n| N22 | 2NK |  |  | O22 |  | P22 | P65.S1 |\n| N23 | N2MPA |  |  | O23 |  | P23 | P5.S1.P.D |\n| N24 | NPBB |  |  | O24 |  | P24 | PR-C |\n| N25 | NIPA2 |  |  | O25 |  | P25 | PR-E |\n| N26 | NRJ |  |  | O26 |  | P26 | PR-C B2 H |\n| N27 | NCJ |  |  | O27 |  | P27 | PPAS |\n| N28 | NU08 |  |  | O28 |  | P28 | P53N13BA |\n| N29 | NU17 |  |  | O29 |  | P29 | PDB |\n| N30 | N2MA |  |  | O30 |  | P30 | P |\n| N31 | N2MA/C2L |  |  | O31 |  | P31 | PIPP |\n| N32 | N2C2 |  |  | O32 |  | P32 | P4VA |\n| N33 | N2MPAC4F59 |  |  | O33 |  | P33 | P4S |\n| N34 | N2MPAC3 |  |  | O34 |  | P34 | PD |\n| N35 | N2/CL2 |  |  | O35 |  | P35 | PJDU |\n| N36 | N2MPAT42A |  |  | O36 |  | P36 | P6Z1 |\n| N37 | N2MA/C3 |  |  | O37 |  | P37 | PPA |\n| N38 | NS |  |  | O38 |  | P38 | P/PP |\n| N39 | NSE |  |  | O39 |  | P39 | PPX |\n| N40 | N3CF |  |  | O40 |  | P40 | PSG |\n| N41 | N-Z0+N1 |  |  | O41 |  | P41 | P5C4 |\n| N42 | N2PHAS/C2L |  |  | O42 |  | P42 | PP2NR |\n| N43 | NJ-WPOS |  |  | O43 |  | P43 | POM |\n| N44 | 07.NU |  |  | O44 |  | P44 | 2PZ |\n| N45 |  |  |  | O45 |  | P45 | P5VA120 |\n\n材料規格代號編號原則 ─ 137-2 ─ 2025年12 月 12 日修訂\n\n2 -10 表 -(8) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 Q | 編號 | 輔 助 編 號 R | 編號 | 輔 助 編 號 R | 編號 | 輔 助 編 號 R |\n| Q01 | Q6 | R01 | 1R | R44 | 2RSVV | R87 | RKW33FY |\n| Q02 | Q66 | R02 | 2R | R45 | R6 | R88 | RZKW33C3M |\n| Q03 | Q | R03 | 2RS（2RZ） | R46 | RHR/W33 | R89 | RZW33C3M |\n| Q04 | QQ | R04 | 2RS1C3 | R47 | 2RS2/C2 | R90 | 2RS-XL |\n| Q05 | QCUP | R05 | 2RSC3 | R48 | RSD | R91 | 2RSR-HLC |\n| Q06 | Q/J | R06 | 2RSC3P6 | R49 | 4RS/C3 | R92 | 2RS5/VT143 |\n| Q07 | QAK | R07 | 2RSNR | R50 | RS1/C3 | R93 | 2RFGR/HV |\n| Q08 |  | R08 | ~~2RS-K+H~~ | R51 | RV92 | R94 | 2RS-PE |\n| Q09 |  | R09 | 2RS/QE6 | R52 | 2RSJC3 | R95 | RZW33C3 |\n| Q10 |  | R10 | R | R53 | RU92 BB | R96 | 1-R-Z0-C-II |\n| Q11 |  | R11 | RH | R54 | RU92BB 1113R3 | R97 | 2RS1/NR/C3 |\n| Q12 |  | R12 | RHA | R55 | RRG | R98 | 1RZ0C |\n| Q13 |  | R13 | RHAK | R56 | 2RZTN9/C3 | R99 | 2RZ0C |\n| Q14 |  | R14 | RHAK30W33 | R57 | 2RS1TN9/MT33 | RA0 | RRG1 |\n| Q15 |  | R15 | RHK | R58 | 2RS1N | RA1 | 2RSR-L038-C3 |\n| Q16 |  | R16 | ~~RHKW33C3+H~~ | R59 | 2RS2A |  |  |\n| Q17 |  | R17 | ~~RHKW33C3+HE~~ | R60 | RHW |  |  |\n| Q18 |  | R18 | RIGHT (右旋) | R61 | RDU |  |  |\n| Q19 |  | R19 | RK | R62 | RFY |  |  |\n| Q20 |  | R20 | ROVSW33 | R63 | R1U640CB |  |  |\n| Q21 |  | R21 | RR | R64 | 5RRG1 |  |  |\n| Q22 |  | R22 | RRB | R65 | R2UUM |  |  |\n| Q23 |  | R23 | RRB/COL | R66 | RM |  |  |\n| Q24 |  | R24 | RRU | R67 | RHRWC3 |  |  |\n| Q25 |  | R25 | RS | R68 | 2RSH/C3 |  |  |\n| Q26 |  | R26 | RS1 | R69 | RH W33/C3 |  |  |\n| Q27 |  | R27 | RSC3 | R70 | 2RS1/C3 GJN |  |  |\n| Q28 |  | R28 | RSG | R71 | RABEC5 |  |  |\n| Q29 |  | R29 | RSK | R72 | R3 |  |  |\n| Q30 |  | R30 | RSR | R73 | 2RS1C2 |  |  |\n| Q31 |  | R31 | RSRG | R74 | 2RZ/C3 |  |  |\n| Q32 |  | R32 | RTVH | R75 | RZ |  |  |\n| Q33 |  | R33 | RU | R76 | RZW33M |  |  |\n| Q34 |  | R34 | RUC3 | R77 | 2RS.TV |  |  |\n| Q35 |  | R35 | RVV | R78 | 2RSH |  |  |\n|  |  | R36 | 2RS1 | R79 | 2RSK/VT143 |  |  |\n|  |  | R37 | ~~RS+H~~ | R80 | 2RS/VT143 |  |  |\n|  |  | R38 | 2RSN | R81 | 2RS-TVH |  |  |\n|  |  | R39 | 2RSR | R82 | 2RS5W/VT143 |  |  |\n|  |  | R40 | 2RSRC3 | R83 | RHW33 |  |  |\n|  |  | R41 | RW33 | R84 | RHRW33C3M |  |  |\n|  |  | R42 | R-A | R85 | RKW33C3FY |  |  |\n|  |  | R43 | R-A-N | R86 | RW33C3FY |  |  |\n\n材料規格代號編號原則 ─ 138 ─ 2025年10月 30日修訂\n\n2 -10 表 -(9) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 S | 編號 | 輔 助 編 號 S | 編號 | 輔 助 編 號 T | 編號 | 輔 助 編 號 T |\n| S01 | S | S44 | SFG | T01 | T | T45 | TN9C3 |\n| S02 | S1 | S45 | SNS | T02 | T1 | T46 | TN9P60QE6 |\n| S03 | S1C3 | S46 | SST-SPC | T03 | T1C3P6 | T47 | TP2DTC7 |\n| S04 | S2 | S47 | SPACER | T04 | T1D2C3P5 | T48 | TP4 |\n| S05 | S3 | S48 | SX | T05 | T1P6 | T49 | TP6 |\n| S06 | S4 | S49 | SBZZ | T06 | T2 | T50 | TPA9PTA |\n| S07 | SB | S50 | SBCR | T07 | T2XLLBP5 | T51 | TPAHG |\n| S08 | SC3 | S51 | STPXE | T08 | T9 | T52 | TPAHGK5UL |\n| S09 | SC3S2 | S52 | 2SS | T09 | TA | T53 | TPAHGUL |\n| S10 | SC4 | S53 | 1SS | T10 | TA1UU | T53 | TPAHGUL |\n| S11 | SCS | S54 | SUS440 | T11 | TAG12 | T54 | TPAP4 |\n| S12 | SF | S55 | SC3W33H200 | T12 | TAX1UU | T55 | TPAP4KUL |\n| S13 | SF-LO | S56 | 2SSC0 | T13 | TB | T56 | TPAP4UL |\n| S14 | SK | S57 | 2SSYII | T14 | ~~TBALUU+1240LSG~~ | T57 | TPAP5 |\n| S15 | SK30MB | S58 | SN24T1XAZZC3P5 ENSL5 | T15 | TBC | T58 | TPAP5K5UM |\n| S16 | SK30MBC3 | S59 | SSF0 | T16 | TBP5 | T59 | TPAP5UL |\n| S17 | SKMB | S60 | 2SSC1II | T17 | TBP63 | T60 | TPAT9K5UL |\n| S18 | SKMBC3 | S61 | 2SSC1S | T18 | TC3P6 | T61 | TPAT9UL |\n| S19 | ~~SKMBC4+AH~~ | S62 | 3SSC1S | T19 | TD | T62 | TT |\n| S20 | SKMSP | S63 | SSFCN | T20 | TDCL2 | T63 | TV |\n| S21 | SM | S64 | SN24T85AVVC3EP5 EA7L | T21 | TDG2 | T64 | TVC3 |\n| S22 | SMB | S65 | SSSFC | T22 | TDHM | T65 | TVP |\n| S23 | SMBC3 | S66 | 6SS | T23 | TDM | T66 | TVPB |\n| S24 | SMBC4 | S67 | 8SS | T24 | TD-10 | T67 | TVPP5UO |\n| S25 | SMC3 | S68 |  | T25 | TD-10CL2 | T68 | TVPUA |\n| S26 | SMC5S1 | S69 |  | T26 | TD-10CL3 | T69 | TVPUO |\n| S27 | SMC5S3 | S70 |  | T27 | TD-10L2 | T70 | TVVC3EP5 |\n| S28 | SMP53 | S71 |  | T28 | TD-10L3 | T71 | TVVC3EP5NS7L |\n| S29 | SMSPC2 | S72 |  | T29 | TD-10Q2 | T72 | TBH |\n| S30 | SO | S73 |  | T30 | TE | T73 | TNH |\n| S31 | SP | S74 |  | T31 | TF | T74 | T9H |\n| S32 | SS | S75 |  | T32 | TGR | T75 | TD-1CL2 |\n| S33 | STAR | S76 |  | T33 | TH | T76 | 5T |\n| S34 | SZ1MRC | S77 |  | T34 | THB | T77 | 5TVVP5NS7S |\n| S35 | S-LO | S78 |  | T35 | THBP6 | T78 | TE2RS |\n| S36 | S5 | S79 |  | T36 | THK | T79 | TBA |\n| S37 | S1.C3.W33 |  |  | T37 | THP6 | T80 | TG3A |\n| S38 | SMC5S2 |  |  | T38 | THP63 | T81 | TR |\n| S39 | SL |  |  | T39 | TL | T82 | TVP2.C3 |\n| S40 | SW |  |  | T40 | TM | T83 | TX |\n| S41 | SUC10PN7B |  |  | T41 | TMP2702 | T84 | 5TVVP5ENSS |\n| S42 | SAU3 |  |  | T42 | TMX | T85 | TUU |\n| S43 | SSLBPB |  |  | T43 | TN | T86 | 5TVVP4A-NS7S |\n| 編號 | 輔 助 編 號 S |  |  | T44 | TN9 | T87 | TR1SS |\n\n材料規格代號編號原則 ─ 139 ─ 2026年4月14日修訂\n\n2 -10 表 -(10) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 T | 編號 | 輔 助 編 號 U | 編號 | 輔 助 編 號 U | 編號 | 輔 助 編 號 V |\n| T88 | TA-2RS | U01 | 2UU | U46 | U92BB1112R3 | V01 | V |\n| T89 | TB1UU | U02 | U | U47 | UAMRCCG65EUY | V02 | V1 |\n| T90 | TS | U03 | UA | U48 | UAMRCCG70EUY | V03 | V3 |\n| T91 | TX1UU | U04 | UAJ | U49 | UZ211259T2 | V04 | VA |\n| T92 | TRB1 | U05 | UD | U50 | UZ831729T2 | V05 | VA201 |\n| T93 | 5TVVP5 ENSS5 | U06 | UK | U51 | U414 | V06 | VB33 |\n| T94 | T1UU | U07 | UL | U52 | UUM | V07 | VC3 |\n| T95 | TR2SSCH | U08 | UMCCG40E | U53 | U213 | V08 | VH |\n| T96 | TR1SSC1 | U09 | UO | U54 | UUAJ0P | V09 | VHC3 |\n| T97 | TR2SSC1 | U10 | UOP | U55 | UUX2RS | V10 | VP6 |\n| T98 | TR3SSC1 | U11 | UP | U56 | U DB | V11 | VR |\n| T99 | TB UUF | U12 | UU | U57 | UZS91 | V12 | VUU |\n| TA0 | T2 TCPX1 | U13 | UU2RS | U58 | UUCC0G | V13 | VUUR |\n| TA1 | TIC3P5 | U14 | UUAJ | U59 | UU1 | V14 | VV |\n| TA2 | TTHD26 | U15 | UUB | U60 | ~~UCS 115PX+SOK~~ | V15 | VV6K |\n| TA3 | TAC120B | U16 | UUNR | U61 | UU-60H | V16 | VVC3 |\n| TA4 | T2X | U17 | UUOP | U62 | UU60H/CU | V17 | VVC3EP6 |\n| TA5 | 5TVVP5A NS7S | U18 | UUR | U63 | UUCLE | V18 | VVC3ERP5 |\n| TA6 | ITC3P5 | U19 | UUVRX | U64 | UCG/GNP4 | V19 | VVC3ERP5PS2L |\n| TA7 | T2X-SX | U20 | UUX | U65 | UK-2RS-A | V20 | VVC3P5 |\n| TA8 | T2-SX | U21 | UU-A | U66 | UUTG | V21 | VVC3P5PS2L |\n| TA9 | TBUU | U22 | UZS87 | U67 | UUC1S | V22 | VVC3P6 |\n| TB0 | TS9653AB1999 | U23 | UZS88 | U68 | 2UUC1E | V23 | VVC3P6PS2 |\n| TB1 | TIC5 | U24 | UZS89 | U69 | UU-AB | V24 | VVC3PS2 |\n| TB2 | 4T | U25 | UZS92 |  |  | V25 | ~~VVKCG37+H~~ |\n| TB3 | T2TC | U26 | UZS93 |  |  | V26 | VVP6 |\n| TB4 | TR1 | U27 | UK2RS |  |  | V27 | VZZ |\n| TB5 | TB/BR/XL | U28 | UUOH |  |  | V28 | V2UU |\n| TB6 | TVH | U29 | UURA |  |  | V29 | VBUUR |\n| TB7 | 11T2S | U30 | UZS80 |  |  | V30 | VC3P5 |\n| TB8 | TB-P6-C3 | U31 | UZS90 |  |  | V31 | VL024 |\n| TB9 | T6AR | U32 | UC3 |  |  | V32 | VCM |\n| TC0 | TN9/SP | U33 | UUC3 |  |  | V33 | VL0241 |\n| TC1 | TN9/SP W33 | U34 | UDF |  |  | V34 | VVC3EP5AV2S |\n| TC2 | TB/C3 | U35 | UUCO |  |  | V35 | VVCM |\n| TC3 | 1TV1VP5ENSY | U36 | UZS90V |  |  | V36 | VM |\n| TC4 | T12ZZ1MC3\\*SK M | U37 | UUVR |  |  | V37 | VVC3NS7S5 |\n| TC5 | 8TVVP5ENSS | U38 | UZ-4175 |  |  | V38 | V2RS1 |\n| TC6 | TVH-C3 | U39 | UMCCG35E |  |  | V39 | V2UUM |\n| TC7 | TB-XL-BR-C3 | U40 | UUS |  |  | V40 | VW |\n| TC8 | T53DB | U41 | UZ411 |  |  | V41 | VVNR |\n| TC9 | TB-BR-C3 | U42 | UZ611 |  |  | V42 | VVCMP6 |\n| TD0 | TN/SPW33 | U43 | UZS |  |  | V43 | VVCMNR |\n| TD1 | TR1-DF | U44 | UZ211 |  |  | V44 | VVMC3NS7L |\n| TD2 | T1G/GNP4 | U45 | UZS87T2 |  |  | V45 | V/HB1 |\n| TD3 | T53/DB/RH34 |  |  |  |  | V46 | VVP5 |\n| TD4 | TSSSFC |  |  |  |  | V47 | VVC3E AS2S |\n| TD5 | TV-XL |  |  |  |  |  |  |\n\n材料規格代號編號原則 ─ 140 ─ 2026年5月11日修訂\n\n2 -10 表 -(11) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 W | 編號 | 輔 助 編 號 X | 編號 | 輔 助 編 號 Y | 編號 | 輔 助 編 號 Z |\n| W01 | W | X01 | X | X47 | XLO | Z01 |  |\n| W02 | W33 | X02 | X26 | X48 | XL-N2-MPA | Z02 | Z |\n| W03 | W33C3 | X03 | X28 | X49 | 52XE+LC3 | Z03 | Z15 |\n| W04 | W33C4 | X04 | X29 | X50 | XJ/DF/BEP | Z04 | Z152RSR |\n| W05 | W33FYC3P5 | X05 | XA | X51 | XJP5 | Z05 | Z52 |\n| W06 | W33MC3 | X06 | XAP5 | X52 | XL-TVP | Z06 | Z52JN |\n| W07 | W33MP53 | X07 | XA-MT6 | X53 | X2HAC3 | Z07 | ZAV2 |\n| W08 | W33P6 | X08 | XJ | X54 | X/P5CLN | Z08 | ZC2 |\n| W09 | WD | X09 | XLL | X55 | XL-FA106 | Z09 | ZC3 |\n| W10 | WP5 | X10 | XP5 | X56 | XL-DF-A80-120 | Z10 | ZC3P5 |\n| W11 | W/2A | X11 | XP6 | Y01 | Y | Z11 | ZC3P6 |\n| W12 | WUU | X12 | XTN | Y02 | YM | Z12 | ZC4 |\n| W13 | W2UU | X13 | XZS | Y03 | YMW33 | Z13 | ZG |\n| W14 | W4UU | X14 | XZZS | Y04 | YMW45A | Z14 | ZJ |\n| W15 | WX | X15 | X/DF | Y05 | YP | Z15 | ZJ/C3 |\n| W16 | W3UU | X16 | X/K11A | Y06 | YSX | Z16 | ZN |\n| W17 | W2UUCO | X17 | X32NP | Y07 | YRX2 | Z17 | ZNR |\n| W18 | W2UUM | X18 | X32V1 | Y08 | YMBW507C08C3 | Z18 | ZP5 |\n| W19 | WC3 | X19 | X02IVT | Y09 | 17YEX | Z19 | ZP53 |\n| W20 | WC3P6 | X20 | XU | Y10 | YMBW33W45A | Z20 | ZP63 |\n| W21 | WMVL | X21 | XPO | Y11 | YMBW507C08 | Z21 | ZRC3 |\n| W22 | WVMUU | X22 | XS | Y12 |  | Z22 | ZRC3G |\n| W23 | W33W84W45ABR | X23 | XJP6X | Y13 |  | Z23 | ZRG |\n| W24 | WZ | X24 | XW1UU | Y14 |  | Z24 | ZRN |\n| W25 | WZM | X25 | XRY | Y15 |  | Z25 | ZRP5 |\n| W26 | WV | X26 | XJ2 | Y16 |  | Z26 | ZRP53 |\n| W27 | W33SSLBPB | X27 | XLLV5 | Y17 |  | Z27 | ZRP63 |\n| W28 | WN | X28 | XLLV8 | Y18 |  | Z28 | ZR(Z) |\n| W29 | W1P | X29 | X/DY | Y19 |  | Z29 | ZS |\n| W30 | W1ZZ | X30 | XJU4 | Y20 |  | Z30 | ZT9HC3P6 |\n| W31 | WMUUC1S | X31 | XW2M | Y21 |  | Z31 | ZTHB |\n| W32 | W1UU | X32 | X2VS472D | Y22 |  | Z32 | ZW |\n| W33 | W2SSFM-LYF-AP-C+AFE-CA | X33 | XVUU | Y23 |  | Z33 | ZX |\n| W34 | V2SSFM-LYF-AP-C+AFE-CA | X34 | XLMPUA | Y24 |  | Z34 | ZZ |\n| W35 | W+DF+CP5 | X35 | XL/DF | Y25 |  | Z35 | ZZ15 |\n| W36 |  | X36 | XL/C3 | Y26 |  | Z36 | ZZAV2 |\n| W37 |  | X37 | XL/M1A | Y27 |  | Z37 | ZZAV2S |\n| W38 | W33SS | X38 | XL | Y28 |  | Z38 | ZZC2P5 |\n| W39 |  | X39 | X/Q | Y29 |  | Z39 | ZZC3 |\n| W40 |  | X40 | X/QVK210 | Y30 |  | Z40 | ZZC3P5 |\n|  |  | X41 | XL/M1 | Y31 |  | Z41 | ZZC3P6 |\n|  |  | X42 | XMU | Y32 |  | Z42 | ZZC3P6NS7 |\n|  |  | X43 | X-XL | Y33 |  | Z43 | ZZC3QE6 |\n|  |  | X44 | X-XL-DF | Y34 |  | Z44 | ZZC4(2ZC4) |\n|  |  | X45 | X/DB | Y35 |  |  |  |\n|  |  | X46 | XL-MPA |  |  |  |  |\n\n材料規格代號編號原則 ─ 141 ─ 2025年6月4日修訂\n\n2 -10 表 -(12) 軸 承 輔 助 編 號 表\n\n|  |  |  |  |  |  |  |  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 編號 | 輔 助 編 號 Z | 編號 | 輔 助 編 號 Z | 編號 | 輔 助 編 號 | 編號 | 輔 助 編 號 |\n| Z45 | ZZC4S266 | Z89 | ~~ZZK+H~~ | ZD3 | 2Z/C3GJN |  |  |\n| Z46 | ZZCM | Z90 | ZZRNR | ZD4 | 2Z/NR |  |  |\n| Z47 | ZZCMSM | Z91 | ZZRC3S1 | ZD5 | 2ZRK |  |  |\n| Z48 | ZZDZ | Z92 | ZZTN9CSNT33 | ZD6 | 2ZR/C4 |  |  |\n| Z49 | ZZG | Z93 | ZZNK | ZD7 | 2ZN |  |  |\n| Z50 | ZZKC3 | Z94 | ZRJ22C | ZD8 | 2ZTN9/C3LT |  |  |\n| Z51 | ZZN | Z95 | ZZC3/HT | ZD9 | 2Z/VA201 |  |  |\n| Z52 | ZZNR | Z96 | 2ZRS | ZE0 | 2Z/VA208 |  |  |\n| Z53 | ZZNRC3 | Z97 | 2ZNA208 | ZE1 | 2Z/VA228 |  |  |\n| Z54 | ZZP5 | Z98 | ZTN9/C3 | ZE2 | 2ZL |  |  |\n| Z55 | ZZP6 | Z99 | ZZ/HT | ZE3 | ZZ1MC3E |  |  |\n| Z56 | ZZP63 | ZA0 | ZJ-EUN3 | ZE4 | ZVMC3DBCA40 |  |  |\n| Z57 | ZZP6AV2 | ZA1 | ZZ-J/C3 | ZE5 | 2Z.K |  |  |\n| Z58 | ZZR | ZA2 | ZZ/C3HTS1 | ZE6 | ZZCM/L605 |  |  |\n| Z59 | ZZRC3 | ZA3 | ZCM | ZE7 | ZZ1MC3EU227J |  |  |\n| Z60 | ZZRC4 | ZA4 | ZZK | ZE8 | 2Z/W64 |  |  |\n| Z61 | ZZRG | ZA5 | ~~ZZK+AH~~ | ZE9 | 2Z/C3WT |  |  |\n| Z62 | ZZRN | ZA6 | ZE | ZF0 | 2Z-HLC |  |  |\n| Z63 | ZZRP53 | ZA7 | 2ZJC3 | ZF1 | ZW-XL |  |  |\n| Z64 | ZZRP6 | ZA8 | ZZX | ZF2 | ZZCM AS2S |  |  |\n| Z65 | ZZRP63 | ZA9 | ZCM/5K | ZF3 | ZZC3/L627 |  |  |\n| Z66 | ~~ZZR(ZZ)~~ | ZB0 | ZST | ZF4 | ZZ1CM |  |  |\n| Z67 | ZZS | ZB1 | ZZCMNS7S | ZF5 | 2ZTN9/C4WT |  |  |\n| Z68 | ZZS1C3 | ZB2 | ZZRC3/HT2.L179 | ZF6 | ZZC3/5KQT |  |  |\n| Z69 | ZZSC3 | ZB3 | ZNC3 | ZF7 | ZZC3/5K |  |  |\n| Z70 | ZZT9HC3P6 | ZB4 | ZZC3GJN | ZF8 | ZW-H-S3-XL-R200-250 |  |  |\n| Z71 | ZZUU | ZB5 | ZPZTN9/VK2722 | ZF9 | ZZ1MC3E J PS2S |  |  |\n| Z72 | ZZUUR | ZB6 | ZZE | ZG0 | VA0213 |  |  |\n| Z73 | ZZA | ZB7 | ZZ2CM | ZG1 | ZZ1MC3E NS7S5 |  |  |\n| Z74 | ZZ/2A | ZB8 | ZZCMS2S | ZG2 | ZZNC3 NS7S |  |  |\n| Z75 | ~~Z+IRT~~ | ZB9 | ZZC4 WT | ZG3 | 2Z C4 R806 |  |  |\n| Z76 | Z/DF | ZC0 | ZZC3 WT | ZG4 | ZZCMP5 |  |  |\n| Z77 | ZNB | ZC1 | ZZMC3E NS7L |  |  |  |  |\n| Z78 | ZNBR | ZC2 | ZZS2 |  |  |  |  |\n| Z79 | ZZW04 | ZC3 | 2ZRC3-T250 |  |  |  |  |\n| Z80 | ZWD | ZC4 | 2ZR |  |  |  |  |\n| Z81 | ZZS3 | ZC5 | ZTN9/LT |  |  |  |  |\n| Z82 | ZTNG/C5MT33 | ZC6 | 2ZR/C3 |  |  |  |  |\n| Z83 | ZZW/O | ZC7 | ZZC3E |  |  |  |  |\n| Z84 | ZZ-Y04SD2 | ZC8 | 2Z/C4S1GJN |  |  |  |  |\n| Z85 | Z/IJK/RF2280HH | ZC9 | 2Z/C3 |  |  |  |  |\n| Z86 | ZZC3P0 | ZD0 | 2Z |  |  |  |  |\n| Z87 | ZZDBC3PS2 | ZD1 | 2ZTN9/C5MT33 |  |  |  |  |\n| Z88 | ZVMC3DBCA40PS2S | ZD2 | 2ZR/NR |  |  |  |  |\n\n材料規格代號編號原則─ 141-1─ 2026年3月3日修訂",
+      "keywords": [
+        "軸承",
+        "以英文字母為首",
+        "種類",
+        "滾筒軸承",
+        "桿端軸承",
+        "凸輪軸承",
+        "公制",
+        "止推軸承",
+        "滾珠軸承",
+        "單向軸承",
+        "英制",
+        "球面軸承",
+        "滾針軸承",
+        "直線軸承",
+        "含滑軌",
+        "詳如說明",
+        "圓錐滾子軸承C",
+        "十字軸承",
+        "全陶瓷軸承",
+        "滾珠螺桿軸承",
+        "法蘭軸承",
+        "圓環滾子軸承",
+        "品名規格",
+        "滾筒軸承附間隔環"
+      ],
+      "references": [
+        {
+          "file": "2-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "2503",
+      "title": "連座軸承",
+      "pages": [
+        19
+      ],
+      "unit": "PC",
+      "text": "# 2503 連座軸承 單位: PC\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 廠牌 | 指定廠牌者,以其代號列作編號,無指定廠牌者,以”0”編列。  A=ASAHI 　B=NACHI C=RHP D=DODGE E= F=FAG  G=GLH H= I=INA J= K=KOYO(JTEKT) L=SEALMASTER  M=TIMKEN N=NSK P=PTI Q= DPI R=REXNORD  S=SKF  T=NTN U= V= W= X= Y=FYH  Z=其他\\_\\_\\_ |\n| 7─20 | 軸承編號 | 以軸承編號直接列作編號(特殊尺寸者,以其規格直接列作編號)。  例:UCF206=UCF206  UCFC20516=UCFC205-16  UCP213J=UCP213J  UCP216C4HR5=UCP216C4HR5 | |\n\n<範例>\n\n規格代號: 2503-AUCP209\n\n品名規格: 連座軸承\n\nUCP209 （ASAHI）\n\n材料規格代號編號原則 ─ 142 ─ 2022年9月14日修訂",
+      "keywords": [
+        "連座軸承",
+        "7─20",
+        "軸承編號",
+        "以軸承編號直接列作編號",
+        "特殊尺寸者",
+        "以其規格直接列作編號",
+        "UCF206",
+        "UCFC20516",
+        "UCFC205-16",
+        "UCP213J",
+        "UCP216C4HR5",
+        "品名規格"
+      ],
+      "references": [
+        {
+          "file": "2-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "2504",
+      "title": "軸承座",
+      "pages": [
+        20
+      ],
+      "unit": "PC",
+      "text": "# 2504 軸承座 單位: PC\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=鑄鐵軸承座 8=鑄磷青銅軸承座 F=鑄赫史特合金軸承座  2=鑄鋼軸承座 9=線性軸承座 G=鋁合金軸承座  3=球墨鑄鐵軸承座 A=軸承座附件固定圈 H=P.V.C軸承座  4=鍛鋼軸承座 B=軸承座附件毛毯帶 J=合金鋼軸承座  5=鑄不銹鋼軸承座SCS13 C=軸承座附件蓋 K=MC901軸承座  6=不銹鋼軸承座 D=軸承座附件油封 L=萬向滾珠  7=鋼板軸承座 E=鑄鈦軸承座 M= |\n| 7 | 區分 | M=廠牌型號 D=自繪圖面 |\n| 一. 以廠牌型號編列: | | |\n| 8─20 | 型號 | 以型號直接列作編號，品名須加註廠牌  例:SN520=SN520  SNA611TA=SNA611TA  SNA511609TG=SNA511-609TG型  FR21523=FR215/23  FJST1411245=FJST14 x 11 x 245 |\n| 二. 以自繪圖面編列: | | |\n| 8─9 | 圖號 | 依公司~~及事業部~~代號~~(或部門代號第一碼)~~直接編列。 |\n| 10─20 | 以圖號直接列作編號。 |\n\n<範例>\n\n規格代號: 2504-1MSN311TA\n\n品名規格: 鑄鐵軸承座\n\n“SKF” SN311TA\n\n材料規格代號編號原則 ─ 143 ─ 2024年1月4日修訂",
+      "keywords": [
+        "軸承座",
+        "種類",
+        "鑄鐵軸承座",
+        "鑄磷青銅軸承座",
+        "鑄赫史特合金軸承座",
+        "鑄鋼軸承座",
+        "線性軸承座",
+        "鋁合金軸承座",
+        "球墨鑄鐵軸承座",
+        "軸承座附件固定圈",
+        "P.V.C軸承座",
+        "鍛鋼軸承座",
+        "軸承座附件毛毯帶",
+        "合金鋼軸承座",
+        "鑄不銹鋼軸承座SCS13",
+        "軸承座附件蓋",
+        "MC901軸承座",
+        "不銹鋼軸承座",
+        "軸承座附件油封",
+        "萬向滾珠",
+        "鋼板軸承座",
+        "鑄鈦軸承座",
+        "區分",
+        "廠牌型號",
+        "自繪圖面",
+        "一.",
+        "以廠牌型號編列",
+        "8─20",
+        "型號",
+        "以型號直接列作編號",
+        "品名須加註廠牌",
+        "SN520",
+        "SNA611TA",
+        "SNA511609TG",
+        "SNA511-609TG型",
+        "FR21523",
+        "FR215",
+        "23",
+        "FJST1411245",
+        "FJST14",
+        "11",
+        "245",
+        "品名規格"
+      ],
+      "references": [
+        {
+          "file": "2-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "2505",
+      "title": "一般軸承襯套",
+      "pages": [
+        21
+      ],
+      "unit": "PC",
+      "text": "# 2505 一般軸承襯套 單位: PC\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─7 | 材質 | 01=鋼 17=炭素黑鉛質碳精 33=複合工程塑膠ARHT  02=碳鋼 18=金屬黑鉛質碳精 34=複合工程塑膠WR300  03=不銹鋼 SUS304 19=樹脂含浸質碳精 35=銻金屬含浸碳精  04=不銹鋼 SUS304 + STELLITE 20=MC耐隆樹脂 36=特弗龍+10%玻纖  05=不銹鋼 SUS316 21=赫氏特合金 37=巴比合金含浸碳精  06=不銹鋼 SUS316L 22=白合金 38=PA塑鋼  07=不銹鋼 SUS316 + STELLITE 23=特弗龍 39=特弗龍+25%石墨  08=不銹鋼 SUS420 24=耐隆 40=不銹鋼 SUS317  09=不銹鋼 SUS420J 25=瓷質 41=合金工具鋼 SKD11  10=不銹鋼 SUS440C 26=電木 42=特弗龍+20%玻纖  11=不銹鋼 ANSI410(SUS51) 27=超高密度PE 43=  12=青銅 28=石墨 44=特弗龍+40%玻纖  13=砲銅 29=鈦 45=塑膠PEEK  14=磷青銅 30=儒 46=複合工程塑膠FURON-101  15=黃銅 31=鋯 47=複合工程塑膠ARLON-1260  16=銅合金 32=蒙納合金(MONEL) 48=不銹鋼 SUS303 |\n| 8─10 | 內徑 | \"mm\",直接列作編號。 |\n| 11─13 | 外徑 | \"mm\",直接列作編號。 |\n| 14─16 | 長度 | \"mm\",直接列作編號。 |\n| 一. 付鍔者: | | |\n| 17─19 | 付鍔外徑 | \"mm\",直接列作編號。 |\n| 20 | 碳精硬度 | 1=40° 4=70° 7=100°  2=50° 5=80° 8=110°  3=60° 6=90° 9=120°  (不表示者,以”0”編列) |\n| 二. 無付鍔者: | | |\n| 17 | 碳精硬度 | 1=40° 4=70° 7=100°  2=50° 5=80° 8=110°  3=60° 6=90° 9=120°  (不表示者,以”0”編列) |\n| 說 明 | 請購時須附圖。 | |\n\n<範例>\n\n規格代號: 2505-020560751700953\n\n品名規格: 碳鋼軸承襯套\n\n56mm x 75mm x 170mm 付鍔95mm\n\n碳精硬度60°\n\n材料規格代號編號原則 ─ 144 ─ 2025年 3 月 31 日修訂",
+      "keywords": [
+        "一般軸承襯套",
+        "6─7",
+        "材質",
+        "01",
+        "17",
+        "炭素黑鉛質碳精",
+        "33",
+        "複合工程塑膠ARHT",
+        "02",
+        "碳鋼",
+        "18",
+        "金屬黑鉛質碳精",
+        "34",
+        "複合工程塑膠WR300",
+        "03",
+        "不銹鋼",
+        "SUS304",
+        "19",
+        "樹脂含浸質碳精",
+        "35",
+        "銻金屬含浸碳精",
+        "04",
+        "STELLITE",
+        "20",
+        "MC耐隆樹脂",
+        "36",
+        "特弗龍+10%玻纖",
+        "05",
+        "SUS316",
+        "21",
+        "赫氏特合金",
+        "37",
+        "巴比合金含浸碳精",
+        "06",
+        "SUS316L",
+        "22",
+        "白合金",
+        "38",
+        "PA塑鋼",
+        "07",
+        "23",
+        "特弗龍",
+        "39",
+        "特弗龍+25%石墨",
+        "08",
+        "SUS420",
+        "24",
+        "耐隆"
+      ],
+      "references": [
+        {
+          "file": "2-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "2506",
+      "title": "滾針軸承襯套及油封",
+      "pages": [
+        22
+      ],
+      "unit": "PC",
+      "text": "# 2506 滾針軸承襯套及油封 單位: PC\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=滾針軸承襯套(公制) 6=滾針+保持器  2=滾針軸承襯套(英制) 7=滾針軸承滾道圈  3=滾針軸承油封 8=滾針軸承軸圈  4=滾針軸承滾針 9=滾針軸承座圈  5=滾針軸承活圈(推力圈) A= |\n| 7─20 | 型式 | 以型式編號,直接列作編號。  例:IRT1216=IRT1216(公制)  IRB1216=IRB1216(英制)  DS38484=DS38484  JR253030=JR25mmx 30mmx 30mm  JRZ4540=JRZ4540  LRT505822=LRT505822  ~~KUW203670=LUW2036-70~~  STAR0658240=STAR0658-240 |\n\n<範例>\n\n規格代號: 2506-4KUW2036\n\n品名規格: 滾針軸承滾針\n\nKUW2036\n\n材料規格代號編號原則 ─ 145 ─ 2019年9月16日修訂",
+      "keywords": [
+        "滾針軸承襯套及油封",
+        "種類",
+        "滾針軸承襯套",
+        "公制",
+        "滾針+保持器",
+        "英制",
+        "滾針軸承滾道圈",
+        "滾針軸承油封",
+        "滾針軸承軸圈",
+        "滾針軸承滾針",
+        "滾針軸承座圈",
+        "滾針軸承活圈",
+        "推力圈",
+        "7─20",
+        "型式",
+        "以型式編號",
+        "直接列作編號",
+        "IRT1216",
+        "IRB1216",
+        "DS38484",
+        "JR253030",
+        "JR25mmx",
+        "30mmx",
+        "30mm",
+        "JRZ4540",
+        "LRT505822",
+        "~~KUW203670",
+        "LUW2036-70~~",
+        "STAR0658240",
+        "STAR0658-240",
+        "品名規格"
+      ],
+      "references": [
+        {
+          "file": "2-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "2507",
+      "title": "特殊軸承襯套",
+      "pages": [
+        23
+      ],
+      "unit": "PC",
+      "text": "# 2507 特殊軸承襯套 單位: PC\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6 | 種類 | 1=無給油式(乾式軸承)  2=給油式 |\n| 7 | 區分 | M=廠牌型號 D=自繪圖面 |\n| 一. 以廠牌型號編列: | | |\n| 8─20 | 型號 | 以型號直接列作編號，品名須加註廠牌  例:153215=15mmx 32mmx 15mm  MB121020FDU=MB1210-20FDU  DB1515=DB1515  DM152115=DM152115  PM1825DX=PM1825DX  SPB202820500=SPB202820-#500  SPF4540=SPF4540  SPW3005=SPW3005 |\n| 二. 以自繪圖面編列: | | |\n| 8─9 | 圖號 | 依公司~~及事業部~~代號~~(或部門代號第一碼)~~直接編列。 |\n| 10─20 | 以圖號直接列作編號。 |\n| 說  明 | 請購時須附圖。 | |\n\n<範例>\n\n規格代號:2507-1MMB121020FDU\n\n品名規格:無給油式軸承襯套\n\n“FBJ” MB1210-20FDU\n\n─ 146─",
+      "keywords": [
+        "特殊軸承襯套",
+        "種類",
+        "無給油式",
+        "乾式軸承",
+        "給油式",
+        "區分",
+        "廠牌型號",
+        "自繪圖面",
+        "一.",
+        "以廠牌型號編列",
+        "8─20",
+        "型號",
+        "以型號直接列作編號",
+        "品名須加註廠牌",
+        "153215",
+        "15mmx",
+        "32mmx",
+        "15mm",
+        "MB121020FDU",
+        "MB1210-20FDU",
+        "DB1515",
+        "DM152115",
+        "PM1825DX",
+        "SPB202820500",
+        "SPB202820-#500",
+        "SPF4540",
+        "SPW3005",
+        "品名規格",
+        "無給油式軸承襯套"
+      ],
+      "references": [
+        {
+          "file": "2-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "2508",
+      "title": "軸承附件",
+      "pages": [
+        24
+      ],
+      "unit": "PC、ST",
+      "text": "# 2508 軸承附件 單位: PC、ST\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─7 | 種類 | 01=軸承固定器 21=軸承油封 41=柱塞螺絲套件  02=軸承外蓋 22=滑動軸承塊 42=管環套件  03=軸承外蓋用尼拉環 23=止推軸環 43=軸承座卡匣  04=軸承托架 24=軸承防塵封 44=內軸承座  05=軸承拆卸襯套 25=馬達聯軸環  06=軸承角形圈 26=軸瓦  07=軸承固定器螺帽 27=軸承用鋼珠  08=軸承固定器墊圈 28=軸承導柱  09=軸承固定器止動環 29=甩油環  10=高鉛青銅止推軸承片 30=推力圈  11=軸承內崁 31=滾珠螺桿螺帽  12=軸承用圓柱滾子 32=軸承防鬆螺帽  13=直線軸承用鋼軌(螺桿) 33=軸承襯墊  14=軸承座圈 34=保持架  15=止推軸承板 35=軸承套筒  16=軸承拆卸加熱鋁圈 36=軸承座外殼  17=直線軸承導軌防塵套 37=軸承座底板  18=軸承密封墊(直線) 38=軸承迴轉支撐  19=軸承收緊器 39=軸承用滑軌  20=自潤軸承耐磨板 40=軸承座油位計 |\n| 8 | 區分 | M=廠牌型號 P=零件編號 D=自繪圖面 |\n| 一. 以廠牌型號、零件編號編列: | | |\n| 9─20 | 型號、  零件編號 | 以型號、P/N直接列作編號，品名須加註廠牌  例:H2316=H2316  22218AV=22218AV  AH3148K=AH3148K  AN38=AN38  HM48T=HM48T  ALL48=ALL48  AW36=AW36  KM28=KM28  MB52=MB52  MS306864=MS306864  MSR50P15=MSR50XP1.5 |\n| 二. 以自繪圖面編列: | | |\n| 9─10 | 圖號 | 依公司~~及事業部~~代號~~(或部門代號第一碼)~~直接編列。 |\n| 11─20 | 以圖號直接列作編號。 |\n| 說  明 | 自繪圖面請購時須附圖。 | |\n\n<範例>\n\n規格代號: 2508-07MHM48T\n\n品名規格: 軸承固定器螺帽\n\n“FAG” HM48T\n\n材料規格代號編號原則 ─ 147 ─ 2025年 12 月 29日修訂",
+      "keywords": [
+        "軸承附件",
+        "6─7",
+        "種類",
+        "01",
+        "軸承固定器",
+        "21",
+        "軸承油封",
+        "41",
+        "柱塞螺絲套件",
+        "02",
+        "軸承外蓋",
+        "22",
+        "滑動軸承塊",
+        "42",
+        "管環套件",
+        "03",
+        "軸承外蓋用尼拉環",
+        "23",
+        "止推軸環",
+        "43",
+        "軸承座卡匣",
+        "04",
+        "軸承托架",
+        "24",
+        "軸承防塵封",
+        "44",
+        "內軸承座",
+        "05",
+        "軸承拆卸襯套",
+        "25",
+        "馬達聯軸環",
+        "06",
+        "軸承角形圈",
+        "26",
+        "軸瓦",
+        "07",
+        "軸承固定器螺帽",
+        "27",
+        "軸承用鋼珠",
+        "08",
+        "軸承固定器墊圈",
+        "28",
+        "軸承導柱",
+        "09",
+        "軸承固定器止動環",
+        "29",
+        "甩油環",
+        "10"
+      ],
+      "references": [
+        {
+          "file": "2-id",
+          "id": "general"
+        }
+      ]
+    }
+  ]
+}

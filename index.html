@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light" />
+  <title>採購規格代號 AI 助手</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <div>
+        <p class="eyebrow">長庚大學｜材料規格知識庫</p>
+        <h1>採購編號 AI 助手</h1>
+        <p class="subtitle">輸入購置物品與規格，AI 先查詢知識庫索引、再按需載入對應資料，組合規格代號並逐碼說明。</p>
+      </div>
+      <div class="hero__badge" aria-label="收錄 70 個大分類">
+        <span>收錄</span>
+        <strong id="datasetCount">70</strong>
+        <span>類別</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel config-panel">
+      <div class="panel__title-row">
+        <div>
+          <p class="step">設定</p>
+          <h2>CGU AIR API</h2>
+        </div>
+        <span class="status-pill" id="apiStatus">尚未連線</span>
+      </div>
+
+      <label class="field">
+        <span>Endpoint</span>
+        <input id="endpoint" type="url" value="https://air.cgu.edu.tw/cgullmapi/v1" spellcheck="false" />
+      </label>
+
+      <div class="field">
+        <label class="api-key-label" for="apiKey">API Key</label>
+        <div class="input-with-button">
+          <input id="apiKey" type="password" placeholder="貼上 API Key（預設不儲存）" autocomplete="off" />
+          <button class="ghost small" id="toggleKey" type="button">顯示</button>
+        </div>
+        <label class="remember-key">
+          <input id="rememberApiKey" type="checkbox" autocomplete="off" />
+          <span>記住 API Key</span>
+        </label>
+        <button class="text-button" id="clearApiKey" type="button">清除已記憶 API Key</button>
+      </div>
+
+      <div class="field">
+        <div class="label-row">
+          <span>模型</span>
+          <button class="text-button" id="loadModels" type="button">從 /models 讀取</button>
+        </div>
+        <input id="model" list="modelList" value="gpt-5.6-luna" spellcheck="false" />
+        <datalist id="modelList">
+          <option value="gpt-5.4-mini"></option>
+          <option value="gpt-5.6-luna"></option>
+          <option value="gpt-5.6-sol"></option>
+          <option value="gpt-5.6-terra"></option>
+        </datalist>
+        <p class="help">預設使用快速且適合高流量工作的 <code>gpt-5.6-luna</code>；也可直接修改。</p>
+      </div>
+
+      <div class="settings-line">
+        <span>推理強度</span>
+        <strong>中（reasoning_effort: medium）</strong>
+      </div>
+      <div class="settings-line">
+        <span>速度</span>
+        <strong>標準（service_tier: default）</strong>
+      </div>
+      <p class="privacy-note">API Key 預設只供目前頁面使用；勾選「記住 API Key」後才儲存在此瀏覽器的 localStorage。取消勾選會移除已儲存的金鑰，但保留目前輸入；「清除已記憶 API Key」會一併清空輸入。API Key、物品描述與必要的編碼規則會送至您設定的 CGU AIR endpoint。</p>
+    </section>
+
+    <section class="panel work-panel">
+      <div class="panel__title-row">
+        <div>
+          <p class="step">步驟 1</p>
+          <h2 id="inputTitle">輸入購置物品與規格</h2>
+        </div>
+        <div class="example-picker" id="examplePicker">
+          <select id="exampleSelect" aria-label="選擇跨大分類範例"></select>
+          <button class="ghost" id="fillExample" type="button">載入範例</button>
+        </div>
+      </div>
+
+      <label class="field">
+        <span>轉換方向</span>
+        <select id="inputMode">
+          <option value="to-code">品名／規格 → 採購編號</option>
+          <option value="to-spec">採購編號 → 品名／規格</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span id="inputLabel">品名／規格</span>
+        <textarea id="itemText" rows="8" placeholder="例如：塑膠低靠背旋轉椅，壓克力布，無扶手，五支腳。\n\n請盡量輸入材質、尺寸、容量、顏色、包裝量、型式等可辨識規格。"></textarea>
+      </label>
+
+      <div class="actions">
+        <button class="primary" id="analyze" type="button">
+          <span class="button-label">AI 判斷採購編號</span>
+          <span class="spinner" aria-hidden="true"></span>
+        </button>
+        <button class="ghost" id="clearAll" type="button">清除</button>
+      </div>
+
+      <div class="progress hidden" id="progress">
+        <div class="progress__track"><div class="progress__bar" id="progressBar"></div></div>
+        <p id="progressText">準備中…</p>
+      </div>
+    </section>
+
+    <section class="panel result-panel hidden" id="resultPanel">
+      <div class="panel__title-row">
+        <div>
+          <p class="step">步驟 2</p>
+          <h2>判斷結果</h2>
+        </div>
+      </div>
+
+      <div class="result-hero">
+        <div>
+          <span class="muted">建議規格代號（類別＋規格碼；缺碼以 ? 保留位置）</span>
+          <div class="code-line">
+            <code id="specCode">—</code>
+            <button class="ghost small" id="copyCode" type="button">複製完整代號</button>
+          </div>
+          <p id="codeHint" class="help hidden" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div id="needsInfo" class="callout warning hidden"></div>
+      <div id="warnings" class="callout warning hidden"></div>
+
+      <div class="result-grid">
+        <section>
+          <h3>編碼對應</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>位置／欄位</th><th>代碼</th><th>對應項目</th><th>判斷依據</th></tr>
+              </thead>
+              <tbody id="segmentsBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <aside class="summary-card">
+          <h3>AI 說明</h3>
+          <p id="explanation"></p>
+          <dl>
+            <div><dt>整理後品名規格</dt><dd id="normalizedSpec">—</dd></div>
+            <div><dt>規則來源</dt><dd id="sourcePages">—</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <section class="candidate-section hidden" id="candidateSection">
+        <div class="section-heading">
+          <div>
+            <h3>類別候選</h3>
+            <p>若第一階段分類不正確，可指定其他候選類別後重新依該規則編碼。</p>
+          </div>
+          <button class="ghost" id="rerunCategory" type="button">依選定類別重算</button>
+        </div>
+        <select id="categoryOverride"></select>
+      </section>
+
+      <details class="rule-details">
+        <summary>查看本次使用的原始編碼規則</summary>
+        <div id="ruleText" class="rule-content"></div>
+      </details>
+
+      <details class="debug-details">
+        <summary>API 除錯資訊</summary>
+        <pre id="debugText"></pre>
+      </details>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>本工具為編碼輔助。若輸入資訊不足、規則存在多種編法或正式料號另有管制，請以 MIS 與總務處最新規定為準。</p>
+    <p>知識庫更新日期：2026-09-11</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

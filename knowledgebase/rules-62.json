@@ -1,0 +1,1840 @@
+{
+  "schemaVersion": 2,
+  "id": "62",
+  "title": "理化試驗及工安、公害監測儀器",
+  "source": "62kd.md",
+  "codePrefixes": [
+    "62"
+  ],
+  "routeKeywords": [
+    "鍋外加熱浴器",
+    "恆溫槽及槽用浸入式控溫器",
+    "振動浴器",
+    "烘箱、乾燥箱",
+    "恆溫恆溼箱、冷凍乾燥機",
+    "培養箱",
+    "高溫爐、試驗爐",
+    "電氣加熱器",
+    "電磁攪拌器",
+    "馬達攪拌機、均質乳化機",
+    "軋碎、粉碎及研磨機",
+    "離心機、分離機",
+    "振盪機",
+    "篩振動機(篩選機)、粒度分級器",
+    "濃縮裝置",
+    "蒸餾測定器",
+    "純水、超純水、蒸餾水、軟水製造器",
+    "顯微鏡、投影機、真空鍍膜機",
+    "金相前處理裝置",
+    "微切片機、刀片磨刀機",
+    "試片切片機",
+    "標準光源對色箱",
+    "超音波洗淨器材",
+    "器皿清洗、烘乾、消毒裝置",
+    "通風室",
+    "排煙櫃(毒氣罩)",
+    "無塵、無菌操作用器材",
+    "實驗室用桌(台)",
+    "藥品櫃、試藥棚架",
+    "儀器避震器",
+    "粉體、氣體用混合器",
+    "採樣裝置",
+    "化學分析用樣品前處理、取樣裝置",
+    "抽真空裝置",
+    "氣體、標準氣體產生器",
+    "實驗室用泵浦",
+    "酸鹼度測定計、Ion計、ORP計",
+    "導電度計",
+    "自動滴定儀器",
+    "極譜儀",
+    "微量水份分析儀器",
+    "光譜儀、光度計、分光儀",
+    "核磁共振儀(NMR)",
+    "折射、反射偏光儀器",
+    "測色儀器",
+    "層析儀",
+    "熱卡計",
+    "熱分析儀",
+    "燃燒效率分析儀",
+    "元素分析儀器",
+    "濁度計",
+    "溶氧、BOD、COD測定儀器",
+    "液體分析儀、測定計、監視器",
+    "標準氣體校正裝置",
+    "氣體分析儀、測定計、監視器、偵測警報器 (攜帶式請依6294原則)／氣體分析儀、測定計、監視器、偵測警報器 (接續上頁)",
+    "揮發份、水份測定儀器",
+    "物質三態轉變時溫度之測定儀器",
+    "氣體流速測定儀器",
+    "洩漏偵測儀器(檢漏計)",
+    "滲透壓計",
+    "其他化學分析、測定儀器",
+    "機械強度試驗機",
+    "磨耗試驗機",
+    "硬度試驗機",
+    "磨擦、滑爽特性試驗機",
+    "環境試驗機",
+    "微粒子分析儀器",
+    "粉塵、煙塵、液體中微粒分析儀器",
+    "比重、密度測定器",
+    "粘度測定器",
+    "表面張力測定儀器",
+    "孔隙測定儀器",
+    "膜厚、膜厚分佈測定儀",
+    "表面塗裝被覆性測定器",
+    "燃燒試驗機",
+    "金屬非破壞性檢驗、探測儀器",
+    "機械加工精密量測儀器",
+    "工業用風速測定器",
+    "物質電氣特性測定器",
+    "熱源內部、表面、周遭溫度測定儀器",
+    "輻射、放射線偵測儀器",
+    "光量測定儀器",
+    "聲量測定儀器",
+    "振動、平衡測定儀器",
+    "其他工安、公害測定儀器",
+    "實驗室天平",
+    "實驗室用攜帶式流量計",
+    "水泥混凝土試驗設備",
+    "印刷電路板試驗設備"
+  ],
+  "sectionCount": 89,
+  "sections": [
+    {
+      "code": "6201",
+      "title": "鍋外加熱浴器",
+      "pages": [
+        6
+      ],
+      "unit": "",
+      "text": "# 6201 鍋外加熱浴器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 淺鍋(Shallow Bath)  試管浴鍋(Test Tube Bath)  多孔浴鍋(Multi-openning Bath)    低溫乾浴器 |\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "鍋外加熱浴器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6202",
+      "title": "恆溫槽及槽用浸入式控溫器",
+      "pages": [
+        6
+      ],
+      "unit": "",
+      "text": "# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "恆溫槽及槽用浸入式控溫器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6203",
+      "title": "振動浴器",
+      "pages": [
+        7
+      ],
+      "unit": "",
+      "text": "# 6203 振動浴器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 振動槽(浴器)(Shake Bath)  循環恆溫磁振槽(浴器)(Magnetic Agitation Bath)  循環恆溫振盪槽(浴器)(Skaking Circulate Bath)  往復式振盪槽(Reciprocation Skaking Bath)  迴轉式振盪槽(Orbital Skaking Bath) |\n\n材料規格代號編號原則 ─ 161-1 ─ 83年８月１日第１次修訂",
+      "keywords": [
+        "振動浴器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6204",
+      "title": "烘箱、乾燥箱",
+      "pages": [
+        8
+      ],
+      "unit": "",
+      "text": "# 6204 烘箱、乾燥箱\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16 | 自然對流式烘箱(Gravity Convection Oven)  強制循環式烘箱(Forced Circulating Oven) (徐冷爐)  紅外線烘箱(Infrared Oven)  吸管烘箱(Pipet Oven)  淨氣烘箱(Clean Air Oven)  滅菌烘箱(Oven for Sterilize)  真空烘箱(Vacuum Oven)  防爆烘箱  乾燥箱(Desiccator)  電子自動乾燥箱(Auto Dry Desiccator)  迴轉式紅外線乾燥箱  紫外線UV燈管烘箱  真空乾燥箱  雜交烘箱  工業烘箱  微電腦溫控乾燥箱 |",
+      "keywords": [
+        "烘箱",
+        "乾燥箱"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6205",
+      "title": "恆溫恆溼箱、冷凍乾燥機",
+      "pages": [
+        8
+      ],
+      "unit": "",
+      "text": "# 6205 恆溫恆溼箱、冷凍乾燥機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 恆溫恆溼箱(Constant Temperature and Humidity Chamber)  冷凍乾燥機(Freeze Dryer)  離心式冷凍乾燥機(Centrifugal Freeze Dryer)  旋轉式加熱乾燥機  超音波加濕器      噴霧乾燥機  乾冰製造機  熱風式乾燥機 |\n\n材料規格代號編號原則 ─ 162 ─ 93年5月8日第3次修訂",
+      "keywords": [
+        "恆溫恆溼箱",
+        "冷凍乾燥機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6206",
+      "title": "培養箱",
+      "pages": [
+        9
+      ],
+      "unit": "",
+      "text": "# 6206 培養箱\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15 | 自然對流恆溫培養箱(Gravity Convection Incubator)  強制循環恆溫培養箱(Forced Circulating Incubator)  暖氣夾層培養箱(Air Jacket Incubator)  二氧化碳培養箱(COIncubator)  可程式電腦培養箱(Program Control Incubator)  BOD培養箱  層析培養箱(Chromatography Chamber)  往復式振盪恆溫培養箱(Reciprocation Shaker Incubator)  迴轉式振盪恆溫培養箱(Orbital Shaker Incubator)  恆溫培養箱  低溫恆溫培養箱  厭氧培養箱  快速判讀培養鍋  二氧化碳細胞培養箱 |\n\n材料規格代號編號原則 ─ 162-1 ─ 95年2月15日第3次修訂",
+      "keywords": [
+        "培養箱"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6207",
+      "title": "高溫爐、試驗爐",
+      "pages": [
+        10
+      ],
+      "unit": "",
+      "text": "# 6207 高溫爐、試驗爐\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28 | 高溫爐(Muffle Furnace)  管狀爐(Tube Furnace)  映像高溫爐(Image Furnace)  坩堝爐(Crucible Furnace)  差溫爐(Gradient Furnace)  溶解爐(Melting Furnace)  熱處理爐(Heat-Treatment Furnace)  高週波溶解爐  保溫爐(Holding Furnace)  針頭銷燬器  微波灰化爐  微波高溫爐  焊錫爐  玻璃高溫溶爐  真空高溫爐  反應燒結裝置  檢定爐  煉焦試驗爐  熱裂試驗爐  應力消除退火爐  電熱型木材熱處理櫃  蒸汽型木材熱處理櫃  相容試驗爐  還原度試驗爐  還原粉化試驗爐 |\n\n材料規格代號編號原則 ─ 163 ─ 105年 月 日第3次修訂",
+      "keywords": [
+        "高溫爐",
+        "試驗爐"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6208",
+      "title": "電氣加熱器",
+      "pages": [
+        10
+      ],
+      "unit": "",
+      "text": "# 6208 電氣加熱器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16 | 加熱板(Hot Plate, Heating Plate)  振動加熱板(Oscillating Hot Plate)  電熱包(Heating Mantle)  加熱砂盤(Sand Plate, Sand Bath)  無焰電熱鎗(Flameless Electric Burner)  電熱包攪拌器(Heating/Stirrer Mantle, Heating Mantle With Stirrer)  多組式加熱板(Multiple Heating Plate)  多孔爐(Multiple Heating Mantle)  多用途六孔加熱包  樣品加熱器  電熱帶  電熱板  插入式加熱器  乾浴加熱槽  電熱加熱器  加熱包 |\n\n材料規格代號編號原則 ─ 163-1 ─ 105年 月 日第3次修訂",
+      "keywords": [
+        "電氣加熱器",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "加熱板",
+        "Hot",
+        "Plate",
+        "Heating",
+        "振動加熱板",
+        "Oscillating",
+        "電熱包",
+        "Mantle",
+        "加熱砂盤",
+        "Sand",
+        "Bath",
+        "無焰電熱鎗",
+        "Flameless",
+        "Electric",
+        "Burner",
+        "電熱包攪拌器",
+        "Stirrer",
+        "With",
+        "多組式加熱板",
+        "Multiple",
+        "多孔爐",
+        "多用途六孔加熱包",
+        "樣品加熱器",
+        "電熱帶",
+        "電熱板",
+        "插入式加熱器",
+        "乾浴加熱槽",
+        "電熱加熱器",
+        "加熱包"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6209",
+      "title": "電磁攪拌器",
+      "pages": [
+        11
+      ],
+      "unit": "",
+      "text": "# 6209 電磁攪拌器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 電磁攪拌器(Magnetic Stirrer)  電磁攪拌加熱器(Magnetic Stirring Hot Plate)  多組式電磁攪拌加熱器(Multiple Hot Magnetic Stirrer)  細胞培養攪拌機            多組式電磁攪拌器 |\n\n材料規格代號編號原則 ─ 163-2 ─ 84年９月１日第２次修訂",
+      "keywords": [
+        "電磁攪拌器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6210",
+      "title": "馬達攪拌機、均質乳化機",
+      "pages": [
+        12
+      ],
+      "unit": "",
+      "text": "# 6210 馬達攪拌機、均質乳化機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15 | 實驗室用直流馬達攪拌機(DC Motor Stirrer)  實驗室用氣動馬達攪拌機(Air Motor Stirrer)  噴流式攪拌機(恆溫槽用)  循環攪拌機(即噴流式攪拌機附裝排水泵)  真空攪拌機(Vacuum Stirrer)  上下往復式攪拌機  電動攪拌機(Pencil Mixer)  均質乳化機(Homogenizer)  超音波均質機(Ultrasonic Homogenizer,Ultrasonic Stirrer)  離心式攪拌機  均質機  攪拌脫泡機  氣動馬達攪拌機  自動解乳化測試儀 |",
+      "keywords": [
+        "馬達攪拌機",
+        "均質乳化機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6211",
+      "title": "軋碎、粉碎及研磨機",
+      "pages": [
+        12
+      ],
+      "unit": "",
+      "text": "# 6211 軋碎、粉碎及研磨機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26 | 顎式軋碎機(Jaw Crusher)  切式粉碎機(Cutting Mill Wiley type,又稱萬能粉碎機)  冷凍粉碎機(Freezer Mill)  超音波粉碎機(Ultrasonic Disintegrator)  振動圓盤研磨機(Vibrating Cup Mill)  轉磨機(Rotor-Speed Mill)  週轉式球磨機(Planetary Ball Mill)  離心式球磨機(Centrifugal Ball Mill)  磁振式微量球磨機(Magnetic Micro-Pulverizer)  自動研(Automatic Motor Grinder)  旋風粉碎機(Cyclone Sample Mill)  氣流式粉碎機(Opposed Jet Mill)  撞擊式粉碎機(Fine Impact Mill)  小型粉碎機(Micro Hammer Mill)  攪碎機(Blendor)  臥式球磨機  三輪研磨機(THREE ROLL MILL)  圓盤水洗式研磨機  雙盤研磨機  超高速離心機式粉碎機  高速粉碎機  臼式研磨機  凹渦研磨機  撞擊式球磨機  球磨罐  籃式球磨機 |\n\n材料規格代號編號原則 ─ 164 ─ 105年 月 日第3次修訂",
+      "keywords": [
+        "軋碎",
+        "粉碎及研磨機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6212",
+      "title": "離心機、分離機",
+      "pages": [
+        13
+      ],
+      "unit": "",
+      "text": "# 6212 離心機、分離機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n|  |  |\n| 01  02  03  04  05  06  07  08  09 | 離心機(Centrifuge)  冷凍離心機(Refrigerated Centrifuge)  高速離心機(Hematocrit Centrifuge)  血液分離機(Micro-Hematocrit Centrifuge)  離心脫水機  油水分離機  超高速離心機  細胞離心機 |\n\n材料規格代號編號原則 ─ 164-1 ─ 84年９月１日第２次修訂",
+      "keywords": [
+        "離心機",
+        "分離機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6213",
+      "title": "振盪機",
+      "pages": [
+        14
+      ],
+      "unit": "",
+      "text": "# 6213 振盪機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14 | 往復式瓶振盪機(Flask Shaker Reciprocal, Reciprocating Shaker)  迴轉式瓶振盪機(Flask Skaker Orbital)  腕轉式瓶振盪機(Flask Skaker Wrist action)  試管振盪機(Test Tube Skaker)  分液漏斗振盪機(Funnel Shaker)  層析管振盪機(Column Shaker)  氣壓振盪機  平台式搖擺器  超音波振盪器  迴旋振盪器  3D振盪器  PDP MONITOR 振動試驗設備  微量多孔盤專用振盪器  石膏振盪器 |",
+      "keywords": [
+        "振盪機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6214",
+      "title": "篩振動機(篩選機)、粒度分級器",
+      "pages": [
+        14
+      ],
+      "unit": "",
+      "text": "# 6214 篩振動機(篩選機)、粒度分級器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12 | 迴轉槌擊式篩振動機(Ro-Top Sieve Shaker)  垂直水平式篩振動機(Vertical-Horizontal Sieve Shaker)  電磁式篩振動機(Electromagnetic Laboratory Sieve Shaker)  溼式粒度篩選機(Wet Screening Device)  實驗用分級器(Laboratory Classifier)  超微粒分級器(Turboplex Ultra Fine Classifier)  曲折式分級器(Zigzag Classifier)  搖篩機  二分器  振動式供料器  篩槽    註：篩振動機(篩選機)又稱搖篩機 |",
+      "keywords": [
+        "篩振動機",
+        "篩選機",
+        "粒度分級器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6215",
+      "title": "濃縮裝置",
+      "pages": [
+        14
+      ],
+      "unit": "",
+      "text": "# 6215 濃縮裝置\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 真空迴轉濃縮機(Vacuum Rotary Evaporator)  薄膜式真空濃縮器(Thin-Film Vacuum Evaporator)  離心式真空濃縮機(Centrifugal Evaporator)  試管用振盪式濃縮機(Test Tube Evaporator)  離心式濃縮機(Centrifugal Concentrator) |\n\n─ 165 ─",
+      "keywords": [
+        "濃縮裝置"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6216",
+      "title": "蒸餾測定器",
+      "pages": [
+        15
+      ],
+      "unit": "",
+      "text": "# 6216 蒸餾測定器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 自動蒸餾測定器(Automatic Distillation Apparatus)  自動蒸餾儀 |\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "蒸餾測定器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6217",
+      "title": "純水、超純水、蒸餾水、軟水製造器",
+      "pages": [
+        15
+      ],
+      "unit": "",
+      "text": "# 6217 純水、超純水、蒸餾水、軟水製造器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14 | 純水筒(Cartriage)  純水製造機(Water Purifier)  自動純水筒(Automatic Demineralizer)  蒸餾水製造機(Water Distillery)  全玻璃蒸餾水機(All Glass Stills)  二次蒸餾水製造機(Double Water Distillery)  超純水製造機(Ultra Pure Water Purifier)  逆滲透純水製造機(Reverse Osmosis Water Purifier)  軟水製造機(Deionizer)  電解水製造機  試藥級純水製造機  逆滲透超純水製造機 |\n\n註:濾心外徑,不指定廠牌型號,第10-11位依附錄6-K表編號.\n\n材料規格代號編號原則 ─ 166 ─ 84年９月１日第２次修訂",
+      "keywords": [
+        "純水",
+        "超純水",
+        "蒸餾水",
+        "軟水製造器",
+        "濾心外徑",
+        "不指定廠牌型號",
+        "第10-11位依附錄6-K表編號."
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        },
+        {
+          "file": "6-ap",
+          "id": "6-K"
+        }
+      ]
+    },
+    {
+      "code": "6218",
+      "title": "顯微鏡、投影機、真空鍍膜機",
+      "pages": [
+        16
+      ],
+      "unit": "",
+      "text": "# 6218 顯微鏡、投影機、真空鍍膜機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35 | 顯微鏡(Microscope)  偏光顯微鏡(Polarize Microscope)  立體顯微鏡(Stereo Microscope)  金相顯微鏡(Metallography Microscope)  電子顯微鏡(Electronic Microscope) (有掃瞄式及穿透式兩種)  量測顯微鏡(Measuring Microscope)  照相顯微鏡  倒立式相位差顯微鏡  顯微投影機(Micro-Macro Projector)  顯微影像觀察系統(Microwatcher)  手持式數位顯微鏡  反射式顯微鏡  螢光照相顯微鏡  試片精密離子減薄機(ION MILLER)  倒立偏光顯微鏡  掃瞄式探針顯微鏡  倒立螢光顯微鏡  原子力顯微鏡  USB數位顯微鏡  真空鍍膜機  解剖顯微鏡  倒立式照相顯微鏡  雷射顯微鏡  教學螢光顯微鏡  視頻顯微鏡  高速影像擷取分析系統  線上即時影像觀測系統  3D X射線顯微鏡(3D X-ray Microscopy)  顯微焊線機  顯微注射設備  螢光相位差顯微鏡  手術顯微鏡 |\n\n註:投影機改依9520原則編號.\n\n材料規格代號編號原則 ─ 166-1 ─ 2021年10月14日修訂",
+      "keywords": [
+        "顯微鏡",
+        "投影機",
+        "真空鍍膜機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6219",
+      "title": "金相前處理裝置",
+      "pages": [
+        17
+      ],
+      "unit": "",
+      "text": "# 6219 金相前處理裝置\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14    20 | 金相試片切割機  金相試片壓鑄機(又稱鑲埋機)  金相試片研磨拋光機  電解腐蝕拋光機  金相影像分析系統  熱電偶熔接器    金相處理測碳試用鋼帶  鑽石切片機  金相試片拋光機  金相試片研磨機  金相試片鑽铣機(金相切片取樣機)  金相試片沖孔機  金相前處理裝置 (專用工具)  註：金相組織儀為金相前處理裝置和金相顯微鏡個別組合而作 |",
+      "keywords": [
+        "金相前處理裝置"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6220",
+      "title": "微切片機、刀片磨刀機",
+      "pages": [
+        17
+      ],
+      "unit": "",
+      "text": "# 6220 微切片機、刀片磨刀機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 迴轉式切片機(Rotary Microtome)  滑動式切片機(Sliding Microtome)  冷凍切片機(Cryo-cut Microtome)  微切片機刀片電動磨刀機(Sharpener Motor drive)  微切片機刀片手動磨刀機(Sharpener Hand drive)  震動式切片機 |\n\n2020年 7 月 3 日修訂",
+      "keywords": [
+        "微切片機",
+        "刀片磨刀機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6221",
+      "title": "試片切片機",
+      "pages": [
+        18
+      ],
+      "unit": "",
+      "text": "# 6221 試片切片機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15 | 薄片切片機(衝擊試驗試片製作，Slicer)  軟質樣品截切機(Schopper's Sample Cutter for Soft Material)  硬質塑膠片切樣機(Rigid Plastic Sample Cutting Machine)  塑膠薄膜截樣機(Plastic Film Sample Cutter)  切口機(NOTCHING MACHINE)  熱壓片機  豎壓試樣裁切機  油壓式切片機  水冷式切片機  氣壓式切片機  淤漿乾燥壓樣機  橡膠切片機  門尼黏度計切樣機  流變儀切樣機  拉力強度測試切樣機 |\n\n材料規格代號編號原則 ─ 167 ─ 84年９月１日第２次修訂",
+      "keywords": [
+        "試片切片機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6222",
+      "title": "標準光源對色箱",
+      "pages": [
+        19
+      ],
+      "unit": "",
+      "text": "# 6222 標準光源對色箱\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01    02  03  04  05  06  07  08 | 標準光源對色箱(Color Matching Cabinet, Super Daylight，又稱標準多  光源對色燈)  判片燈  螢光看片箱 |\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "標準光源對色箱"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6223",
+      "title": "超音波洗淨器材",
+      "pages": [
+        19
+      ],
+      "unit": "",
+      "text": "# 6223 超音波洗淨器材\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15 | 超音波洗淨器(Ultrasonic Cleaner)  浸入式超音波體(Immersible Ultrasonic System)  超音波吸管清洗器  槽式超音波洗淨器  聚焦式超音波洗淨器  乾式超音波洗淨器  離子式清潔度機  石英比色管清洗器  超音波破碎機  過濾管清洗設備 |\n\n材料規格代號編號原則 ─ 168 ─ 104年 月 日第3次修訂",
+      "keywords": [
+        "超音波洗淨器材"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6224",
+      "title": "器皿清洗、烘乾、消毒裝置",
+      "pages": [
+        20
+      ],
+      "unit": "",
+      "text": "# 6224 器皿清洗、烘乾、消毒裝置\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25 | 玻璃器皿清洗烘乾機(Glassware Washer) 30=動物飼養籠清洗機  自動清洗消毒鍋(Automatic Cleaning/Disifecting Device) 31=動物飲水瓶清洗機  自動吸管清洗器(Automatic Pipette Washer)  自動粘度計清洗機  試管烘乾裝置  消毒器  蒸氣消毒鍋  一條龍清洗機  高壓滅菌器  EO瓦斯消毒鍋  過醋酸低溫滅菌鍋  微量盤清洗機  實驗室壓力鍋  零件清洗機  蒸氣清洗器  高壓蒸氣廢液滅菌鍋  採樣器自動清洗裝置  電腦控制清洗消毒烘乾設備  玻片烘乾機  HO低溫消毒鍋  卡夾式消毒鍋  超音波洗滌機專用  手術器械清洗確效指示片 |\n\n材料規格代號編號原則 ─ 168-1 ─ 2018年1月5日修訂",
+      "keywords": [
+        "器皿清洗",
+        "烘乾",
+        "消毒裝置"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6225",
+      "title": "通風室",
+      "pages": [
+        21
+      ],
+      "unit": "",
+      "text": "# 6225 通風室\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 放射線通風室(Draft Chamber for Radio Isotope)  可進入通風室(Draft Chamber Walk-in Type)  雙面用通風室(Draft Chamber Used From Both Side)  桌上用通風室(Draft Chamber Table Top)  洗刷裝置通風室(Draft Chamber With Exhaust Scrubber)  乾燥空氣製造設備 |",
+      "keywords": [
+        "通風室"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6226",
+      "title": "排煙櫃(毒氣罩)",
+      "pages": [
+        21
+      ],
+      "unit": "",
+      "text": "# 6226 排煙櫃(毒氣罩)\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20 | 實驗室排煙櫃(Fume Hood)  實驗室廢氣處理排煙櫃  ~~氮封箱~~(改以6227-12手套箱編列)    ~~中央氣体供應系統~~(改以0985=氣送設備編列)  ~~抽氣系統~~(改以097G=空氣淨化設備編列)  ~~實驗室廢氣濾清系統~~(改以093E=廢氣處理設備編列)    無塵室樣品處理排氣櫃  懸臂式萬向抽煙罩 |\n\n材料規格代號編號原則 ─ 169 ─ 2021年11月24日修訂",
+      "keywords": [
+        "排煙櫃",
+        "毒氣罩"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6227",
+      "title": "無塵、無菌操作用器材",
+      "pages": [
+        22
+      ],
+      "unit": "",
+      "text": "# 6227 無塵、無菌操作用器材\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 空氣濾清箱    空氣浴塵室(Air Shower)  清潔空氣工作台(Clean Air Bench)  生物安全操作台(Bio-Hazard Safety Cabinet)  無菌無塵操作箱(Glove Box)  無菌無塵操作台(Laminar Flow Bench)  紫外線空氣循環過濾殺菌器(Air Cleaner With UV Sterilizer)  密閉室操作台  空調濾清設備(FAN FILTER UNIT)  機台空氣濾清器  手套箱  焊錫煙濾靜設備  化學品取樣箱  純水取樣箱  光罩儲存箱  無塵室遞務箱    移動式化學氣體處理櫃 |\n\n材料規格代號編號原則 ─ 1691-1 ─ 95年8月9日第2次修訂",
+      "keywords": [
+        "無塵",
+        "無菌操作用器材"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6228",
+      "title": "實驗室用桌(台)",
+      "pages": [
+        23
+      ],
+      "unit": "",
+      "text": "# 6228 實驗室用桌(台)\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11 | 實驗桌(Laboratory Table)  牆邊工作台(Side Work Bench)  天平桌(Balance Table)  顯微鏡桌(Microscope Table)  靠邊實驗水槽桌  12吋晶圓針測卡工作桌  實驗用活動桌(蒸餾架組)  中央實驗桌  轉角實驗桌  靠邊實驗桌(Laboratory Table)  ~~化學實驗室建置~~(改以098K=實驗設備系統) |",
+      "keywords": [
+        "實驗室用桌"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6229",
+      "title": "藥品櫃、試藥棚架",
+      "pages": [
+        23
+      ],
+      "unit": "",
+      "text": "# 6229 藥品櫃、試藥棚架\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 實驗桌試藥棚架(Reagent Shelves of Laboratory Table)  藥品保管櫃(Medical Cabinet)  移動式倉儲櫃  防火安全儲存櫃  化學溶液儲存櫃(附排氣設備) |",
+      "keywords": [
+        "藥品櫃",
+        "試藥棚架"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6230",
+      "title": "儀器避震器",
+      "pages": [
+        23
+      ],
+      "unit": "",
+      "text": "# 6230 儀器避震器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 磁浮避震板(Magnetic Suspension)  橡膠墊避震板  防震桌    彈簧式避震座 |\n\n材料規格代號編號原則 ─ 170 ─ 2021年11月24日修訂",
+      "keywords": [
+        "儀器避震器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6231",
+      "title": "粉體、氣體用混合器",
+      "pages": [
+        24
+      ],
+      "unit": "",
+      "text": "# 6231 粉體、氣體用混合器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06 | 粉體混合器(Truncated Cone Mixer)  氣體混合器(Gas Blender)  氣體稀釋系統  溶液混合器    粉體溶解混合器 |\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "粉體",
+        "氣體用混合器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6232",
+      "title": "採樣裝置",
+      "pages": [
+        24
+      ],
+      "unit": "",
+      "text": "# 6232 採樣裝置\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20 | 自動水質採樣器(Auto Water Sampler)  地下水採樣裝置  空氣採樣器(Air Sampler)  煙道採樣裝置(Stack Sampler)  有機氣體採樣裝置(Volatile Organic Compound Sampler)  空氣懸浮微粒採樣裝置  水質採樣器  橡膠氣體取樣球  臭味監測採樣器  氣體採樣裝袋  底泥採樣裝置  煉鋼原料取樣裝置  薄管土壤採樣裝置  貝勒管地下水採樣裝置  油船油品採樣器 |\n\n材料規格代號編號原則 ─ 171 ─ 93年11月5日第3次修訂",
+      "keywords": [
+        "採樣裝置"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6233",
+      "title": "化學分析用樣品前處理、取樣裝置",
+      "pages": [
+        25
+      ],
+      "unit": "",
+      "text": "# 6233 化學分析用樣品前處理、取樣裝置\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45  46  47  48 | 充氣捕集濃縮裝置(Purge and Trap System, 又稱氣體冷凝濃縮裝置)  揮發性成份除水濃縮裝置(Peakmaster)  高溫裂解裝置(Pyroprobe)  超臨界流體萃取裝置(Supercritical Fluid Extractor)  自動溶劑除氣裝置  紫外線消化器(UV Digester)  自動樣品清除蒸發裝置(Sample Clean-up/Evaporation System)  自動熱脫附注入裝置(Automatic Desorber System)  自動頂空取樣裝置  自動取樣器(Auto Sampler)  自動注射裝置  樣品轉換器(Sample Changer)  凱式氮蒸餾樣品轉換器(Kjeldahl Sample Changer)  超音波霧化器  氫化物產生器 50= PTA粉色差檢測用鋁杯壓錠機  固態萃取裝置 51=自動化磁珠操作儀  高效率蒸餾塔 52=氣-固流體化床及附屬設備  微波加熱萃取裝置 60=廢氣處理裝置  密閉式取樣鋼瓶 61=廢氣處理控制設備  凱氏氮蒸餾裝置 62=旋轉粉末取樣器  水質取樣前處理設備 63=菌液塗佈器  冷凝水採樣設備 64=菌種特性試驗箱  注射噴嘴模擬器 (DIN-RIG) 65=自動溶劑純化裝置  氰化混合物採樣設備 66=多吸附管老化淨化儀  氰酸混合物採樣設備 67=電熱式熔融機(Electric Fusion Machine)  硫酸混合物採樣設備 68=  69=  氣體鋼瓶安全櫃 70=  數據採集儀  TDI氧彈裝置  液態氮汲取裝置  氫氣儲槽  萃取旋轉器  萃取物過濾裝置  冷卻水沉積率測定器  總磷分析(檢測)儀  水份蒸發裝置  油品燃燒裂解裝置  微波消化器  蜂巢式消化器  石墨消化器  密閉取樣箱  針閥取樣器  檢知管取樣器 |\n\n材料規格代號編號原則 ─ 171-1 ─ 2021年12月 22 日修訂",
+      "keywords": [
+        "化學分析用樣品前處理",
+        "取樣裝置"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6234",
+      "title": "抽真空裝置",
+      "pages": [
+        26
+      ],
+      "unit": "",
+      "text": "# 6234 抽真空裝置\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11 | 水流真空抽氣裝置(Handy Aspirator)  油式真空泵浦  無油式真空泵浦  高真空排氣/吸氣系統  土壤氣體抽除設備  手搖真空計  電動真空計  擴散泵浦    無油式注氣設備  氣動式回收泵浦 |",
+      "keywords": [
+        "抽真空裝置"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6235",
+      "title": "氣體、標準氣體產生器",
+      "pages": [
+        26
+      ],
+      "unit": "",
+      "text": "# 6235 氣體、標準氣體產生器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15 | 標準氣體產生器(Standard Gas Generator)  臭氧產生器(OGenerator)  氧氣產生器(OGenerator)  氫氣產生器(HGenerator)  氮氣產生器(NGenerator)  零級空氣產生器  氮氣純化機  空氣純化機  壓縮乾燥空氣純化機  乾燥空氣產生器  多種氣體產生器  超低溫空氣產生器  稀有氣體淨化器(氬氣、氦氣..)  蒸氣產生器 |",
+      "keywords": [
+        "氣體",
+        "標準氣體產生器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6236",
+      "title": "實驗室用泵浦",
+      "pages": [
+        26
+      ],
+      "unit": "",
+      "text": "# 6236 實驗室用泵浦\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 蠕動式定量泵浦(Peristaltic Pump)  實驗用活塞式定量泵浦(Metering Pump)  實驗用真空壓縮泵浦(Vacuum/Compressor Pump)  微量注射式泵浦(Infusion Pump)  實驗用膜片泵  實驗用電磁式齒輪泵  實驗用離心泵浦  校正泵浦  液體輸送泵浦 |\n\n材料規格代號編號原則 ─ 172 ─ 2022年8月8日修訂",
+      "keywords": [
+        "實驗室用泵浦"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6241",
+      "title": "酸鹼度測定計、Ion計、ORP計",
+      "pages": [
+        27
+      ],
+      "unit": "ml或CA) (參考化學類) 27=",
+      "text": "# 6241 酸鹼度測定計、Ion計、ORP計\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14 | 酸鹼度測定計(pH Meter) 16=SF6測定計  pH/mV測定計  pH/Temp測定計  pH/Ion測定計  pH/mV/Temp測定計  pH/mV/Temp/Ion測定計  氧化還原電位計(ORP Meter, mV Meter) 20=切削油濃度計  離子濃度計(Ion Meter) 21=  氯離子分析儀 22=  23=  24=  氟離子測定計 25=氯乙烯酸鹼度分析儀  負離子測定計 26=  離子標準液(單位：ml或CA) (參考化學類) 27= |",
+      "keywords": [
+        "酸鹼度測定計",
+        "Ion計",
+        "ORP計"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6242",
+      "title": "導電度計",
+      "pages": [
+        27
+      ],
+      "unit": "",
+      "text": "# 6242 導電度計\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11 | 導電度計(Conductivity Meter, Conductometer)  導電度/溫度計(Conductivity/Temperature Meter)  導電度/酸鹼度計  導電度/酸鹼度/溫度計  導電度/酸鹼度/TDS/溫度計  導電度計(ORP自動控制)  導電度/TDS/溫度計  比抵抗計  導電度/鹽度/TDS/溫度計  電導率分析儀  導電度計/酸鹼度計/氧化還原電位計 |",
+      "keywords": [
+        "導電度計"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6243",
+      "title": "自動滴定儀器",
+      "pages": [
+        27
+      ],
+      "unit": "",
+      "text": "# 6243 自動滴定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 自動滴定儀(Automatic Titrator)  多檢體自動滴定儀(Multi-Sample Automatic Titrator)  電位自動滴定儀(Potential Automatic Titrator, Pontentiograph)  電動滴定管(Motor Buret, Motor Burette, Motor Dosimat)  微量庫侖滴定儀(Micro Coulometer)    庫倫自動滴定儀 |\n\n─ 173 ─",
+      "keywords": [
+        "自動滴定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6244",
+      "title": "極譜儀",
+      "pages": [
+        28
+      ],
+      "unit": "",
+      "text": "# 6244 極譜儀\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 極譜儀(Polarographic Analyzer) |\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "極譜儀"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6245",
+      "title": "微量水份分析儀器",
+      "pages": [
+        28
+      ],
+      "unit": "",
+      "text": "# 6245 微量水份分析儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 卡氏(K-F)微量水份測定儀(Karl-Fischer Titrator，又稱水份自動滴定儀)  庫倫氏電量法水份分析儀(Moisture Analyzer Coulometric Method)  Dupont水份分析儀  微量水份分析儀(Hygrometer)  全自動微量水份分析儀 |\n\n材料規格代號編號原則 ─ 174 ─ 84年９月１日第２次修訂",
+      "keywords": [
+        "微量水份分析儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6246",
+      "title": "光譜儀、光度計、分光儀",
+      "pages": [
+        29
+      ],
+      "unit": "",
+      "text": "# 6246 光譜儀、光度計、分光儀\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08    09  10  11  12  13    14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45 | 光電比色計(Spectrophotometer)  紅外線分光光譜儀(IR Spectrometer，簡稱IR)  傅立葉紅外線分光光譜儀(Fourier Transform IR Spectrometer,簡稱FTIR)  原子吸收分光光譜儀(Atomic Absorption Spectrometer，簡稱AA)  紫外線分光光譜儀(UV Spectrometer，簡稱UV)  Ｘ射線螢光光譜儀(Ｘ-Ray Fluorescence Spectrometer)  Ｘ射線繞射光譜儀(Ｘ-Ray Diffractometer)  感應耦合電漿分光光譜儀(Inductively Coupled Plasma Spectrometer，  簡稱ICP)  紫外線/可見光分光光譜儀(UV/VIS Spectrometer)  近紅外線分光光譜儀(NIR Spectrometer)  紫外線/可見光/近紅外線分光光譜儀  二次離子質譜儀(Secondary Ion Mass Spectrometer，簡稱SIM)  全反射Ｘ射線螢光光譜儀(Total Reflection X-Ray Fluorescence  Spectrometer)  焰光光度計(Flame Photometer)  螢光光度計(Spectrofluorometer)  光度測定實驗儀  分光光度計  積分球式分光儀  感應耦合電漿質譜儀  能量分散式X射線光譜儀  螢光光譜儀  紫外光螢光光譜儀  高濃度鐵離子分光比色儀  高速光譜儀  光激光譜儀  EE-LED光譜儀  單管型冷光儀  質譜儀  氣體質譜儀  光散射絕對分子量分析儀  旋光光度計  超微量分光光度計  微波等離子體原子發射光譜 (MP-AES)  拉曼光譜儀  真空式分光儀  圓二色相光譜儀(Circular Dichoism)  離散式光度儀  雷射分光光譜儀(Laser Induced Breakdown Spectroscopy)  光柵式分光儀  移動式火花放電放射光譜儀  光譜盤式吸光分析系統  微型光譜儀  小角度X光散射儀(Small Angle Ｘ-Ray Scattering,簡稱SAXS)  自動柏油精分析儀(Automatic Asphaltene Analyzer,又稱自動瀝青烯分析儀)  電子背散射衍射儀(EBSD) |\n\n材料規格代號編號原則 ─ 174-1 ─ 2020年 12月 22 日修訂",
+      "keywords": [
+        "光譜儀",
+        "光度計",
+        "分光儀"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6247",
+      "title": "核磁共振儀(NMR)",
+      "pages": [
+        30
+      ],
+      "unit": "",
+      "text": "# 6247 核磁共振儀(NMR)\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 傅立葉核磁共振儀(Fourier Transform Nuclear Magnetic Resonance)  核磁共振儀(Nucleav Magnetic Resonance)  固態核磁共振儀  超導核磁共振儀(Supercon FTNMR)  聲之共鳴實驗儀 |",
+      "keywords": [
+        "核磁共振儀",
+        "NMR"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6248",
+      "title": "折射、反射偏光儀器",
+      "pages": [
+        30
+      ],
+      "unit": "mL或CA)",
+      "text": "# 6248 折射、反射偏光儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14 | 折射計(Refractometer, 又稱折射率測定計)  擴散反射率計(Diffused Reflectometer)  光電反射計(Photoelectric Reflectometer，又稱光電白度計)  光澤度計(Glossmeter, 又稱漫射計)  霧度計(Hazemeter)  偏光計(Polarization Meter)  寫像性測定器(Image Clarity Meter)      油類專用屈折度計        折射率標準液(單位：mL或CA) |",
+      "keywords": [
+        "折射",
+        "反射偏光儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6249",
+      "title": "測色儀器",
+      "pages": [
+        30
+      ],
+      "unit": "",
+      "text": "# 6249 測色儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13 | 色差計(Colormeter, Colorimeter)  自動配色設備(Color Match System) 15=塑膠粉顏色分析儀  白度計(Whiteness Meter)  色調計(Tintometer)  單色光計(Monochrometer)  自動比色計  比色盤  分光色差計  色差計 曇度計 光澤計 (三機一體)  色度分析儀  標準色相管  色棋 |\n\n材料規格代號編號原則 ─ 175 ─ 83年８月１日第１次修訂",
+      "keywords": [
+        "測色儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6250",
+      "title": "層析儀",
+      "pages": [
+        31
+      ],
+      "unit": "",
+      "text": "# 6250 層析儀\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21 | 氣相層析儀(Gas Chromatograph, 簡稱GC)  液相層析儀(Liquid Chromatograph, 簡稱LC)  離子層析儀(Ion Chromatograph, 簡稱IC)  薄層層析儀(Thin-layer Chromatograph, 簡稱TLC)  熱裂解氣相層析儀(Pyrolyzer Gas Chromatograph, 簡稱PGC)  凝膠滲透層析儀(Gel Permeation Chromatograph, 簡稱GPC)  製備型液相層析儀(Preparative Liquid Chromatograph, 簡稱PLC)  氣相層析/質譜儀(G.C/Mass Spectrometer, 簡稱GC/MS)  超臨界流體層析儀(Super-critical Fluid Chromatograph, 簡稱SFC)  模擬蒸餾層析儀(SIMDIS Chromatograph)  毛細管電泳層析儀(Capillary Electrochromatography)  氣相層析儀監控工作站  電針血流神經傳導分析系統  液相層析質譜儀  交叉分級層析儀(Cross Fractionation Chromatography，簡稱CFC)  氣相層析串聯質譜儀(GC/MS/MS)  液相層析串聯質譜儀(UPLC/MS/MS)  氣相層析儀硫化學發光偵測儀  熱裂解氣相層析質譜儀(Pyrolysis Gas Chromatography Mass Spectrometry,Py-GC/MS)  高效能製備型液相層析儀  高效能離心式分散層析儀 |",
+      "keywords": [
+        "層析儀"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6251",
+      "title": "熱卡計",
+      "pages": [
+        31
+      ],
+      "unit": "",
+      "text": "# 6251 熱卡計\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 熱卡計(Calorimeter，又稱熱量計)  反應熱卡計(Reaction Calorimeter)  真空斷熱熱卡計(Adiabatic Calorimeter)  量熱儀 |\n\n材料規格代號編號原則 ─ 176 ─ 2023年3月28日修訂",
+      "keywords": [
+        "熱卡計"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6252",
+      "title": "熱分析儀",
+      "pages": [
+        32
+      ],
+      "unit": "",
+      "text": "# 6252 熱分析儀\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09    10  11  12  13  14 | 差式掃描熱卡分析儀(Different Scanning Calorimeter, 簡稱DSC)  熱重量分析儀(Thermogravimetric Analyzer, 簡稱TGA)  熱機械分析儀(Thermal Mechenical Analyzer, 簡稱TMA)  動態機械熱分析儀(Dynamic Mechenical Thermal Analyzer, 簡稱DMTA)  差熱分析儀(Differential Thermal Analyzer, 簡稱DTA)  熱流計(Heat Flow Meter, 又稱熱導計)  熱膨脹分析儀(Dilatometer)  熱介電性分析儀(Di-Electric Thermal Analyzer, 簡稱DETA)  熱重/熱差同步熱分析儀(TGA/DSC Simultaneous Thermal Analyzer,  簡稱STA)  調幅式熱示差掃描量熱卡計  熱值分析儀      煤碳發熱量分析儀 |",
+      "keywords": [
+        "熱分析儀"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6253",
+      "title": "燃燒效率分析儀",
+      "pages": [
+        32
+      ],
+      "unit": "",
+      "text": "# 6253 燃燒效率分析儀\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 鍋爐燃燒效率分析儀(Combustion Efficiency Analyzer) |\n\n─ 176-1 ─\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "燃燒效率分析儀"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6254",
+      "title": "元素分析儀器",
+      "pages": [
+        33
+      ],
+      "unit": "",
+      "text": "# 6254 元素分析儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29 | 電子微探儀(Electronic Probe Micro Analyzer, 簡稱EPMA)  萬用水銀分析儀  萬用硫分析儀  火花式金屬元素分析儀  肥粒鐵計(Ferrite Conten Meter)  碳/硫元素分析儀  氧/氮元素分析儀(O/NElemental Analyzer)  氧/氮/氫元素分析儀  碳/氫/氮元素分析儀  碳/氫/氮/硫元素分析儀  微汞分析儀    煤硫分析儀  定硫儀  歐傑電子能譜儀  X光光電子能譜儀(XPS)  全自動元素分析儀  CCD元素分析儀(電荷耦合檢測)  氫元素分析儀  碳/氫元素分析儀  鋰鈉鉀鈣元素分析儀 |",
+      "keywords": [
+        "元素分析儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6255",
+      "title": "濁度計",
+      "pages": [
+        33
+      ],
+      "unit": "",
+      "text": "# 6255 濁度計\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 濁度計(Turbidity Meter)  透視度計 |\n\n材料規格代號編號原則 ─ 177 ─ 93年10月22日第3次修訂\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "濁度計"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6256",
+      "title": "溶氧、BOD、COD測定儀器",
+      "pages": [
+        34
+      ],
+      "unit": "",
+      "text": "# 6256 溶氧、BOD、COD測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14 | 溶氧測定計(DO Meter, Dissolved Oxygen Meter)  DO/pH/mV測定計  DO/Temp測定計  生化需氧量測定儀(Biochemical Oxygen Demand Measurement, BOD測定儀)  化學需氧量測定儀(Chemical Oxygen Demand Measurement,COD測定儀)  BOD監視器  溶氧監視器  化學需氧量監測器    總需氧量測定儀        碳氫化合物測定儀 |\n\n材料規格代號編號原則 ─ 178 ─ 84年９月１日第１次修訂",
+      "keywords": [
+        "溶氧",
+        "BOD",
+        "COD測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6257",
+      "title": "液體分析儀、測定計、監視器",
+      "pages": [
+        35
+      ],
+      "unit": "",
+      "text": "# 6257 液體分析儀、測定計、監視器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45 | 總有機碳分析儀(Total Organic Carbon Analyzer, 簡稱TOC)  水中油脂測定儀(Oil in Water Analyzer, 又稱水中含油量分析儀)  游離氯分析儀  已內醯胺分析儀  水質硬度分析儀  水中二氧化矽分析儀  水中溶解固體測定計(DS Meter, Dissolved Solid Meter)  水中水銀分析儀  酸雨分析儀(Acid-Rain Analyzer)  綜合水質分析儀  溶氨分析儀  溶氧分析儀 50=鈣鎂分析儀  溶氫分析儀 51=聯氨分析儀  鹽水鈣含量分析儀 52=廢水連續監測系統  水中氯離子分析儀 53=油質在線監測系統  水中鈉離子分析儀 54=鎳離子分析儀  水中氟離子分析儀 55=氯離子檢側器  液體成份分析儀 56=鉻離子分析儀  石油分析儀(Piona Analyzer) 57=硼離子分析儀  油液污染物分析儀 58=總有機氮分析儀  水中懸浮固體監視器(Suspended Solid Monitor) 59=硝態氮分析儀  有機溶劑測定器 60=氟化氨鹽電解液分析儀  水中鹽份測定計 ~~61=微活性測試儀~~  水中防銹劑測定計 62=水中膠體電荷分析儀  船用設備水質分析儀 63=液相臭氧分析儀  自動環保水質分析儀(PFA,FIA) 64=總有機碳/總氮/化學需氧量分析儀  次氯酸鈉濃度測定儀 65=  水中氯離子濃度測定儀 66=銅離子分析儀  超純水用電阻率計 67=鉬離子分析儀  水中氨氮分析儀 68=水中硝酸鹽測定計  辛烷值&雷氏蒸氣壓分析儀 69=氰化物分析儀  硫酸分析儀 70=水中懸浮固體測定設備  溶氮分析儀 71=水中污堵量測設備  離子偵測器  航空燃油水分測定儀  油中含水量監測儀  油中含酸量監測儀 75=液體偵測器(液位高度)  超純水用顆粒計數計  水質毒性檢測儀  油品抗性能測試儀  微活性測試儀  水中硫化氫分析儀      比電阻監視器  註：測定計又稱偵測器、檢測器，為瞬間測定；監視器又稱監測器，為連續測定。 |\n\n材料規格代號編號原則 ─ 178-1 ─ 2023年 10月23日修訂",
+      "keywords": [
+        "液體分析儀",
+        "測定計",
+        "監視器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6258",
+      "title": "標準氣體校正裝置",
+      "pages": [
+        36
+      ],
+      "unit": "",
+      "text": "# 6258 標準氣體校正裝置\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 標準氣體校正器  空氣品質檢測儀器自動校正系統(Auto Calibration & Zero Gas Generator)        盤體正壓系統 |\n\n材料規格代號編號原則 ─ 179 ─ 83年８月１日第１次修訂",
+      "keywords": [
+        "標準氣體校正裝置"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6259",
+      "title": "氣體分析儀、測定計、監視器、偵測警報器 (攜帶式請依6294原則)／氣體分析儀、測定計、監視器、偵測警報器 (接續上頁)",
+      "pages": [
+        37
+      ],
+      "unit": "",
+      "text": "# 6259 氣體分析儀、測定計、監視器、偵測警報器 (攜帶式請依6294原則)\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45  46 | 二氧化硫分析儀(SOAnalyzer)  NOx分析儀(NOx Analyzer)  一氧化碳分析儀(CO Analyzer)  HC分析儀(Hydrocarbon Analyzer)  臭氧分析儀(Ozone Analyzer)  二氧化碳分析儀(COAnalyzer)  鹽酸分析儀(HCl Analyzer)  碳氫化合物分析儀(Total Hydrocarbon Analyzer)  有機氣體分析儀(Volatile Organic Compound )  氧氣分析儀(Oxygen Analyzer)  微量氧氣分析儀(Trace Oxygen Analyzer)  硫化氫分析儀(Hydrogen Sulfide Analyzer)  氮氣分析儀(NAnalyzer)  氯氣分析儀(Gaseous Chlorine Analyzer, Cl)  硫氯分析儀  微庫侖計硫氯分析儀  氯乙烯氣體分析儀(VCM Gas Analyzer)  氨氮分析儀  氫氟酸分析儀  乙烯分析儀(CHAnalyzer)  二氯乙烷分析儀(EDC Analyzer)  毒性氣體分析儀  煙道氣體分析儀(Flue Gas Analyzer)  Orsat氣體分析裝置  可燃性氣體測定計  毒氣氣體測定計  殘氯測定計  含氧氣測定計  可燃性/毒氣氣體測定計  可燃性/毒氣/氧氣氣體測定計  水銀蒸氣偵測器  可燃性氣體偵測警報器  毒性氣體偵測警報器  缺氧氣體偵測警報器  毒氣/氧氣氣體偵測警報器  大氣中水銀監視器  可燃性/毒氣氣體偵測警報器  總硫分析儀  氫氣偵測警報器  有機氣體測定儀  總氮分析儀  總氯分析儀  汞分析儀  氟分析儀  一氧化碳/二氧化碳分析儀  揮發性有機氣體偵測器 |\n\n(接續下頁)\n\n材料規格代號編號原則 ─ 179-1 ─ 93年10月15日第2次修訂\n\n[同代碼的其他規則區段]\n6259 氣體分析儀、測定計、監視器、偵測警報器 (接續上頁)\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 47  48  49  50  51  52  53  54  55  56  57  58  59  60  61  62  63  64  65  66  67  68  69  70  71  72  73  80 | 氨氣氣體偵測警報器  H/C/O2氣體偵測器  砷氣偵測器  氨氣氣體偵測儀  氣流控制器  低爆炸極限分析儀  硫化氫/二氧化硫分析儀  可燃性/硫化氫/氧氣/一氧化碳四用偵測器  可燃性/氧氣測定器  氧氣/一氧化碳/二氧化碳分析儀  四氯化碳氣體偵測器  硫酸氣體偵測器  笑氣偵測感應器  氫中氧分析儀  二氧化碳偵測器  LPG 硫化氫測試設備  LCR環境分析儀  硫氮分析儀  SOX分析儀  氨氣體分析儀  亞硝酸鹽氣體分析儀  非甲浣碳氫化合物分析儀  硬度監測報警儀  HCL測定儀  一氧化碳/二氧化碳/碳氫化合物分析儀  硫化氫/氧硫化碳分析儀  液態氮偵測警報器  觸媒表面積分析儀  註：測定計又稱偵測器、檢測器，為瞬間測定；監視器又稱監測器，為連續測定。 |\n\n材料規格代號編號原則 ─ 179-2 ─ 2018年1月8日修訂",
+      "keywords": [
+        "氣體分析儀",
+        "測定計",
+        "監視器",
+        "偵測警報器",
+        "攜帶式請依6294原則",
+        "／氣體分析儀",
+        "接續上頁"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6260",
+      "title": "揮發份、水份測定儀器",
+      "pages": [
+        39
+      ],
+      "unit": "",
+      "text": "# 6260 揮發份、水份測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14 | 電子式水份測定儀  微波式水份測定儀  紅外線加熱水份測定儀  真空式紅外線加熱水份測定儀  近紅外線水份測定儀  木材水份計(Moisture Meter for Wood)  混凝土水份計(Moisture Meter for Concrete)  水泥/灰泥水份計  靜電容量式水份測定儀  油品清淨度檢測儀器  水份測定器 |",
+      "keywords": [
+        "揮發份",
+        "水份測定儀器",
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "電子式水份測定儀",
+        "微波式水份測定儀",
+        "紅外線加熱水份測定儀",
+        "真空式紅外線加熱水份測定儀",
+        "近紅外線水份測定儀",
+        "木材水份計",
+        "Moisture",
+        "Meter",
+        "for",
+        "Wood",
+        "混凝土水份計",
+        "Concrete",
+        "水泥",
+        "灰泥水份計",
+        "靜電容量式水份測定儀",
+        "油品清淨度檢測儀器",
+        "水份測定器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6261",
+      "title": "物質三態轉變時溫度之測定儀器",
+      "pages": [
+        39
+      ],
+      "unit": "",
+      "text": "# 6261 物質三態轉變時溫度之測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16 | 熔點測定器(Melting Point Apparatus) 17=  沸點測定器(Boilling Point Apparatus) 18=  露點計(Dew Point Meter) 19=  冰點測定器 20=防爆型露點計  軟化點測定器  流動點測定器  閃火點測定器(閉口閃點儀)  滴落點測定器  霧點測定器  混濁點與流動點測定器  流動點與霧點測定器  露點分析儀  自動凝固點測定儀  冷濾點測定儀  流動點雲霧點凝固點測定儀  開口閃點儀 |",
+      "keywords": [
+        "物質三態轉變時溫度之測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6262",
+      "title": "氣體流速測定儀器",
+      "pages": [
+        39
+      ],
+      "unit": "",
+      "text": "# 6262 氣體流速測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11 | 自動氣體流速計(Auto Gas Flow Velocity Meter)  煙道排氣自動等速吸引裝置(Stack Auto Dust Balance)  氣體流速測定儀  氣體流量控制器  氣流可視化裝置  超音波流速分析儀      氣油比測試儀  流速分析儀  妢體流速分析儀 |\n\n材料規格代號編號原則 ─ 180 ─ 93年９月23日第１次修訂",
+      "keywords": [
+        "氣體流速測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6263",
+      "title": "洩漏偵測儀器(檢漏計)",
+      "pages": [
+        41
+      ],
+      "unit": "",
+      "text": "# 6263 洩漏偵測儀器(檢漏計)\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25 | 多種氣體檢漏計(Gas Leak Detector, Gas Leakseeker, Gas Leakmeter)  冷媒檢漏計  可燃性氣體/冷媒檢漏計  可燃性氣體檢漏計  毒性氣體檢漏計  可燃性/毒性氣體檢漏計  管路漏水探測儀  氫氣測漏儀  超音波氣體洩漏偵測器  怯水器測漏儀 (閥類阻塞洩漏檢測器)  氦氣測漏儀  水壓試驗機  瓦斯測漏儀  手握式氣壓測試器  手握式液壓測試器  自動發煙裝置(負壓管線設備洩漏檢測器)  二氧化碳測漏儀  三氟化氮(NF3)檢漏器  丙烯檢漏計  丙烷檢漏器  氨氣檢漏器  SF6氣體測漏儀 |\n\n材料規格代號編號原則 ─ 181 ─ 2019年4月2日修訂",
+      "keywords": [
+        "洩漏偵測儀器",
+        "檢漏計"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6264",
+      "title": "滲透壓計",
+      "pages": [
+        42
+      ],
+      "unit": "",
+      "text": "# 6264 滲透壓計\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 冰點滲透壓計(Cryoscopic Osmometer)  膠質滲透壓計(Colloid Osmometer)  蒸汽壓滲透壓計(Vapour Pressure Osmometer)  薄膜滲透壓計(Membrane Osmometer) |",
+      "keywords": [
+        "滲透壓計"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6265",
+      "title": "其他化學分析、測定儀器",
+      "pages": [
+        42
+      ],
+      "unit": "",
+      "text": "# 6265 其他化學分析、測定儀器\n\n|  |  |  |  |\n| --- | --- | --- | --- |\n| 6─7位編號 | 種 類 | 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32 | 重合度測定儀  燃料油氧化穩定性測定儀  銅片腐蝕試驗儀  殘碳量測定儀(積碳測定儀)  雷氏蒸氣壓測定儀  苯胺點測定儀(Aniline Point Apparatus)  自動蒸餾儀  自動魚眼測定儀  濃度計  索氏油脂分析儀  辛烷值測定儀  蒸餾點分析儀  氧化測定儀  含膠量測試儀  真空蒸餾儀  揮發性及殘餘試驗儀  揮發損失測定儀  螢光指示吸收設備  硬度測定儀  電解分析儀  內應力計  崩散度測定儀  16烷值測定儀  脆裂/磨損度測試儀  蠟含量測定儀  農藥測定儀  脂肪酸甲脂氧化穩定性測定儀  燃料油自動過濾阻塞趨勢測定儀  膠化測試儀(明膠凍力測試儀)  汽油氣液比分析儀  石油產品酸值測定儀  石油產品抗乳化性能測定儀 | 33  34  35  36  37  38  39  40  41  42  43 | 焦炭反應性及反應後強度測定儀  霧化儀  分散穩定性分析儀  二甲苯可溶物分析儀(CRYSTEX QC)  食品安全分析儀  細胞計數螢光偵測儀  多功能盤式冷光及螢光偵測儀  即時定量偵測系統  土壤植物綜合分析儀  銀片腐蝕試驗儀  智能石灰活性度檢測儀 |\n\n材料規格代號編號原則 ─ 181-1 ─ 2023年6月30日修訂",
+      "keywords": [
+        "其他化學分析",
+        "測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6271",
+      "title": "機械強度試驗機",
+      "pages": [
+        43
+      ],
+      "unit": "",
+      "text": "# 6271 機械強度試驗機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 萬能材料試驗機(Universal Testing Machine)  破裂強度試驗機(Bursting Strength Tester, 又稱抗破試驗機)  撕裂強度試驗機(Tearing Strength Tester)  抗折試驗機(Transverse Tester)  拉力強度試驗機(Tensile Strength Tester, 又稱抗拉試驗機)  環壓試驗機(Ring Crush Tester)  耐壓試驗機(Compression Tester，又稱抗壓試驗機)  扭力試驗機(Torsion Tester)  彎曲強度試驗機(Bending Strength Tester)  落球衝擊試驗機(Drop Ball Impact Tester)  擺錘式衝擊試驗機(Pendulum Impact Tester)  落錘式衝擊試驗機(Falling Weight Impact Tester)  彈性試驗機(Schob's Resilience Tester)  剝離強度試驗機(Peeling Strength Tester, 又稱附著或接著強度試驗機)  耐衝擊試驗機  潛變試驗機  軸力試驗機  動力試驗機  展延性測試儀  轉鼓強度試驗機  疲勞度試驗機  三軸拉/壓力測試機  橡膠壓縮歪度測試器  定荷重試驗機  扭力彈簧試驗機  拉壓彈簧試驗機  機械軸封壓力測試器 |",
+      "keywords": [
+        "機械強度試驗機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6272",
+      "title": "磨耗試驗機",
+      "pages": [
+        43
+      ],
+      "unit": "",
+      "text": "# 6272 磨耗試驗機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08 | TABER磨耗(耐刮)試驗機(Taber Type Abrading Tester)  落砂式磨耗試驗機(Falling Sand Abrading Tester)  史考特折疊及磨耗試驗機(Scott Type Folding & Abrading Tester)  AKRON橡膠磨耗試驗機(AKRON Rubber Abrasion Tester)  塑膠磨耗試驗機(Plastic Abrading Tester)  磨耗試驗機 |\n\n材料規格代號編號原則 ─ 182 ─ 83年８月１日第１次修訂",
+      "keywords": [
+        "磨耗試驗機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6273",
+      "title": "硬度試驗機",
+      "pages": [
+        44
+      ],
+      "unit": "ST或PC)  硬度測定銼(Hardness Test File, 單位：ST或PC)  泡棉硬度計  鉛筆硬度計  勃朗式硬度計  洛氏硬度計  自動顯微硬度計  哈氏可磨指數測定儀",
+      "text": "# 6273 硬度試驗機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22 | 勃氏硬度試驗機(Brinell Hardness Tester)  洛氏硬度試驗機(Rockwell Hardness Tester)  蕭氏硬度試驗機(Shore Hardness Tester)  維氏硬度試驗機(Vickers Hardnes Tester)  馬氏抓搔硬度試驗機(Marten's Scratch Hardness Tester)  橡膠硬度計(Rubber Hardness Meter)  塑膠硬度計(Plastic Hardness Meter)  超音波硬度計(Ultrasonic Hardness Meter)  里氏硬度計  韋柏硬度計  巴可硬度計  微小硬度計(Micro Hardness Meter)  針入度測驗儀  電子式硬度計  硬度基準塊(Standard Block for Hardness, 單位：ST或PC)  硬度測定銼(Hardness Test File, 單位：ST或PC)  泡棉硬度計  鉛筆硬度計  勃朗式硬度計  洛氏硬度計  自動顯微硬度計  哈氏可磨指數測定儀 |",
+      "keywords": [
+        "硬度試驗機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6274",
+      "title": "磨擦、滑爽特性試驗機",
+      "pages": [
+        44
+      ],
+      "unit": "",
+      "text": "# 6274 磨擦、滑爽特性試驗機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 升板式摩擦係數試驗機(Coefficient Friction Tester)  轉板式摩擦係數試驗機  轉檯式摩擦係數試驗機  摩擦角試驗機  滑爽性測試儀(Slip Tester) |\n\n材料規格代號編號原則 ─ 182-1 ─ 94年7月12日第2次修訂",
+      "keywords": [
+        "磨擦",
+        "滑爽特性試驗機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6275",
+      "title": "環境試驗機",
+      "pages": [
+        45
+      ],
+      "unit": "",
+      "text": "# 6275 環境試驗機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25 | 鹽水噴霧試驗機(Salt Spray Tester)  恆溫恆溼試驗機(Temperature/Humidity Tester)  冷熱衝擊試驗機(Thermal Skock Tester)  耐候試驗機  臭氧耐候試驗機  氣體腐蝕試驗機  複合腐蝕試驗機  塵埃試驗機  耐水試驗機  高低溫崩應試驗機  高壓加速壽命試驗機  風雨試驗機  氣體 微粒子測定儀  環境衛生快速檢測組  蒸汽老化試驗機  電熱器老化試驗機  溫溼度/振動複合/環境試驗機  凝集試驗機 (JAR TESTER) |\n\n材料規格代號編號原則 ─ 183 ─ 93年９月24日第2次修訂",
+      "keywords": [
+        "環境試驗機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6276",
+      "title": "微粒子分析儀器",
+      "pages": [
+        46
+      ],
+      "unit": "mL或GR) ( 註：粒徑又稱作粒度 )  氣體微粒子測定儀  液體微粒子分析儀  攝影計數設備  魚眼攝影計數設備  螢光影像計數分析儀  流式螢光分析儀",
+      "text": "# 6276 微粒子分析儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22 | 離心式粒徑分佈分析儀(Centrifugal Particle Size Analyzer)  雷射粒徑分佈分析儀(Laser Particle Size Analyzer,Laser Granulometer)  比表面積測定儀(Specific Surface Area Determinator)  粒徑計數分析儀  粒徑分佈/計數分析儀  微粒Zeta電勢分析儀  分子流變儀  氣體微粒子計數器  液體微粒子計數器  粒徑分佈分析儀  氣體微粒子分析儀  標準粒徑微粒子(單位：mL或GR) ( 註：粒徑又稱作粒度 )  氣體微粒子測定儀  液體微粒子分析儀  攝影計數設備  魚眼攝影計數設備  螢光影像計數分析儀  流式螢光分析儀 |\n\n材料規格代號編號原則 ─ 183 ─ 105年 月 日第2次修訂",
+      "keywords": [
+        "微粒子分析儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6277",
+      "title": "粉塵、煙塵、液體中微粒分析儀器",
+      "pages": [
+        47
+      ],
+      "unit": "",
+      "text": "# 6277 粉塵、煙塵、液體中微粒分析儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18 | 粉塵粒徑分佈分析儀  粉塵粒徑測定器  總懸浮顆粒粒徑分析儀(Total Suspended Particle Analyzer, 簡稱TSPA)  空氣中微粒計數器  水中微粒計數器(Nano-Size Particle Anqlyzer)  化學液體微粒計數器(Liquid Particle Counter for Chemical)  油液污染微粒分析儀(又稱油品雜質分析儀)  煙塵粒徑分佈分析儀(In Stack Cascade Impactor)  煙塵監測儀(Smoke & Dust Moniter)  粉塵濃度分析儀  油液污染粒子測定儀  微粒校正用產生器  微粒稀釋儀  航空燃油污染粒子計量分析儀  總沉澱物測試儀  原油及燃料油沉澱物測定儀  粉塵偵測計  菌落計數器 |",
+      "keywords": [
+        "粉塵",
+        "煙塵",
+        "液體中微粒分析儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6278",
+      "title": "比重、密度測定器",
+      "pages": [
+        47
+      ],
+      "unit": "ST)  密度分析儀  電子式氣體比重計  循環電鍍剝離型分析儀    光學密度檢測儀",
+      "text": "# 6278 比重、密度測定器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04    05  06  07  08  09  10  11  12  13  14  15  16  17  18  18  20 | 假比重測定計(Volume Density Meter, Fluometer)  密度梯度管(計)  折射式比重比測儀(Hydrometer Comparator)  天平式固體比重/密度計(Gravity Density Meter, Density Measuring  Apparatus)  比重及密度測定儀  密度測定儀  電子比重密度計  比重分析儀  史夕玲氣體比重計  標準密度玻璃浮子(單位：ST)  密度分析儀  電子式氣體比重計  循環電鍍剝離型分析儀    光學密度檢測儀 |\n\n材料規格代號編號原則 ─ 184 ─ 93年2月16日第4次修訂",
+      "keywords": [
+        "比重",
+        "密度測定器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6279",
+      "title": "粘度測定器",
+      "pages": [
+        48
+      ],
+      "unit": "",
+      "text": "# 6279 粘度測定器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25 | 迴轉軸粘度計(Rotating Spindle Viscometer)  史托摩粘度計(Stormer Viscometer)  落球式粘度計(Falling-ball Viscometer)  自動毛細管粘度計(Automatic Capillary Viscometer)  福特杯粘度計(Ford Cup Viscometer)  ZAHN粘度計  自動粘度測定儀  布克比粘度計  錐形平板粘度計  氣泡粘度計  電子油品粘度計  指針式粘度計  數字式粘度計  振盪式粘度計  平板黏度流變儀  石油黏度分析儀  粘度杯  真空黏度儀(Vaccum viscosity analyzer)  門尼粘度計  動態黏彈性分析儀      流變塑變儀  勃式粘度計    註：B型粘度計是迴轉軸粘度計的一種 |\n\n材料規格代號編號原則 ─ 184-1 ─ 2018年3月29日修訂",
+      "keywords": [
+        "粘度測定器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6280",
+      "title": "表面張力測定儀器",
+      "pages": [
+        49
+      ],
+      "unit": "PC)",
+      "text": "# 6280 表面張力測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 表面張力計(Surface Tensiometer)  接觸角計(Contact Angle Meter)  達因筆  接觸角量測儀        網版張力計    液狀表面張力測試筆 (單位:PC) |",
+      "keywords": [
+        "表面張力測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6281",
+      "title": "孔隙測定儀器",
+      "pages": [
+        49
+      ],
+      "unit": "",
+      "text": "# 6281 孔隙測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 水銀滲透測孔儀(Hg Penetration Porosimeter)  氣泡法孔徑分佈透過率分析儀  水氣透過率分析儀  氧氣透過率分析儀      粉粒體空隙度測量設備  薄膜孔徑分析儀 |",
+      "keywords": [
+        "孔隙測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6282",
+      "title": "膜厚、膜厚分佈測定儀",
+      "pages": [
+        49
+      ],
+      "unit": "",
+      "text": "# 6282 膜厚、膜厚分佈測定儀\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15 | 貝他射線膜厚測定儀(B-Ray Coating Thickness Tester)  電解式膜厚測定儀  渦電流膜厚測定儀  磁性膜厚計  超音波膜厚測定儀  X-Ray膜厚測定儀  膜厚分佈測定儀  膜厚相位差間距多功能測試機  渦電流及磁性兩用膜厚測定儀  接觸式膜厚計  PCB板面銅膜厚測定儀  PCB板孔銅膜厚測定儀  PCB板面銅/孔銅二用膜厚測定儀  橢圓膜厚測定儀  濕膜厚度計 |\n\n材料規格代號編號原則 ─ 185 ─ 2022年9月23日修訂",
+      "keywords": [
+        "膜厚",
+        "膜厚分佈測定儀"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6283",
+      "title": "表面塗裝被覆性測定器",
+      "pages": [
+        50
+      ],
+      "unit": "",
+      "text": "# 6283 表面塗裝被覆性測定器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12 | 遮蔽力測定器(Pfund's Cryptometer，又稱遮蓋力測定器)  方格附著力計  附著力試驗刮刀  粒度測定器(細度計) (Grind Gauge)(Grindometer)  粉化試驗儀(Chalking Tester)  針孔測定器(Pin Hole Detector)  掃描形刮痕試驗機  濕塗膜計(片狀式)  塗佈厚度試驗儀  表面塗裝厚度測定器  附著力試驗儀  乾燥時間計 |",
+      "keywords": [
+        "表面塗裝被覆性測定器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6284",
+      "title": "燃燒試驗機",
+      "pages": [
+        50
+      ],
+      "unit": "",
+      "text": "# 6284 燃燒試驗機\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12 | 煙濃度試驗箱(Smoke Density Chamber)  燃燒性質測定儀(Flammability Meter)  燃燒指數儀(Combustion Index Tester)  耐燃性測定儀(Combustion Resistance Tester)  氧指數測定儀(OIndex Tester)  MVSS燃燒試驗器(MVSS Flammability Tester)  垂直式燃燒試驗器(Vertical Flammability Tester)  水平式燃燒試驗器(Horizontal Flammability Tester)  水平垂直燃燒測試儀  氫-氧燃燒裝置  發煙點測試儀 SMOKE POINT TESTER  水份灰份檢測儀 |\n\n材料規格代號編號原則 ─ 186 ─ 2021年9月17日修訂",
+      "keywords": [
+        "燃燒試驗機"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6285",
+      "title": "金屬非破壞性檢驗、探測儀器",
+      "pages": [
+        51
+      ],
+      "unit": "",
+      "text": "# 6285 金屬非破壞性檢驗、探測儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40 | 工業用內視鏡  超音波測厚儀(Ultrasonic Thickness Meter)  黑度計(Densitometer)  透過度計(Penetrameter)  工業用Ｘ光機(Industrical X-Ray Equipment)  伽瑪射線檢測機(Gamma Ray Equipment)  地下金屬管線探測器  超音波探傷儀(Ultrasonic Flaw Detector)  渦電流探傷儀  磁粒探傷儀(Magnetic Particle Examinationer)  磁漏探傷儀  金屬檢出器(Iron Detector)  超音波裂縫深度計  濕膜厚度計  發泡劑發泡探測儀  探針式測厚儀  射源儲存箱  內膛反射照視鏡  磁粉探傷機  感壓紙壓力分佈判讀機  液滲探傷儀  交流電流磁場探傷儀  金屬非破壞性檢驗、探測儀器  磁性分析儀  渦電流測厚儀  銅箔測厚儀  雷射測厚儀  X-RAY測厚儀  測寬儀  雷射芯厚量測儀  平坦度計(flatness gauge)  X-RAY剖面儀  3D X光機 |\n\n材料規格代號編號原則 ─ 186-1 ─ 2022年4月15日修訂",
+      "keywords": [
+        "金屬非破壞性檢驗",
+        "探測儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6286",
+      "title": "機械加工精密量測儀器",
+      "pages": [
+        52
+      ],
+      "unit": "",
+      "text": "# 6286 機械加工精密量測儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 表面輪廓儀(形狀測定器)  真圓度測定儀  空間座標測定裝置  三次元座標測定機  雷射機械設備對心儀  萬能測量儀  轉軸測試儀(鑽頭損耗測試用)  鑽頭直徑測量儀  單光機  二次元座標測定儀  深度測定儀  接觸式測距儀  雷射幾何平行校正儀  紅外線測距儀  皮帶輪對心儀  往復式壓縮機曲軸對心器  光學偏心度測試儀  水平測量儀  紙管直徑測量儀  鍊條式量錶對心儀  電子式角度規  單軸測距儀  金屬打標距設備  連續式三次元座標測定機    真直度測定儀    註:表面粗度測定器歸類於8010類。 |",
+      "keywords": [
+        "機械加工精密量測儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6287",
+      "title": "工業用風速測定器",
+      "pages": [
+        52
+      ],
+      "unit": "",
+      "text": "# 6287 工業用風速測定器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 風溫速計(Thermo-Anemometer)  風溫溼速計(Hygrothermo-Anemometer)  熱線風速計(Hot Wire Anemometer, 又稱微風風速計、風溫風壓風速計)  風速監視器(Air Velocity Monitor)  風速/風壓計  直讀式風量計  風速計  多點多喉式風量計    掌上型風速/照度/溫/濕度計 |\n\n材料規格代號編號原則 ─ 187 ─ 2019年 2 月 21 日修訂",
+      "keywords": [
+        "工業用風速測定器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6288",
+      "title": "物質電氣特性測定器",
+      "pages": [
+        53
+      ],
+      "unit": "",
+      "text": "# 6288 物質電氣特性測定器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19 | 迴轉式靜電測試器  衰減式靜電測試器  漏電起痕指數測定器(Trackvis)  絕緣阻抗測定器(又稱電氣絕緣測定器，能測表面阻抗和體積阻抗)  介電常數測定計(Schering Bridge)  耐電弧性測定器(Arcvis)  電磁波雜訊偵測器  靜電電位測定器  恆電位/恆電流儀  靜電模擬器  靜電模擬測試設備  介電係數分析儀  電流密度計  靜電手環腳環測試器  絕緣潰電壓儀器(亦稱高電壓擊穿強度)  恆電位/恆電流交流阻抗分析儀  電生理測量儀(生理回饋儀)  生物活動電流偵測分析儀(腦波分析儀) |",
+      "keywords": [
+        "物質電氣特性測定器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6289",
+      "title": "熱源內部、表面、周遭溫度測定儀器",
+      "pages": [
+        53
+      ],
+      "unit": "",
+      "text": "# 6289 熱源內部、表面、周遭溫度測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15 | 紅外線測溫計(IR Thermometer)  表面溫度計(Surface Thermometer，係探測棒檢出方式溫度計)  熱應力監視器(Heat Stress Moniter)  紅外線熱影像分析儀(IR Imaging System)  罐頭中心溫度測定儀  爐溫分佈模擬記錄器(Oven Temperature Recorder)  紅外線溫度測定儀  紅外線氣體顯像測漏儀    熱傳導試驗機  溫度收集器  阿斯曼通風乾濕計(量測大氣室外室內溫度和濕度值)  紫外線放電攝像儀  RFID無源無線溫度感測器  溫度指示筆(焊件溫度測試) |\n\n材料規格代號編號原則 ─ 188 ─ 105年 月 日第2次修訂",
+      "keywords": [
+        "熱源內部",
+        "表面",
+        "周遭溫度測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6290",
+      "title": "輻射、放射線偵測儀器",
+      "pages": [
+        53
+      ],
+      "unit": "",
+      "text": "# 6290 輻射、放射線偵測儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  28 | 輻射偵測儀(Radiation Survey Meter，又稱放射線偵檢警報器)  放射劑量筆(Pocket Dosimeter)  化學放射劑量計(Chemical Dosimeter)  熱發光放射劑量計(Thermoluminescence Dosimeter)  液態閃爍計數儀      輻射劑量計讀器  原子核儀器模組(Nuclear Instrument Module) |",
+      "keywords": [
+        "輻射",
+        "放射線偵測儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6291",
+      "title": "光量測定儀器",
+      "pages": [
+        54
+      ],
+      "unit": "",
+      "text": "# 6291 光量測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  20  21 | 照度計(光量子計)(Illuminance Meter, Lux Meter)  輝度計(Irradiance Meter, Luminance Meter)  光通量計(Luminous Flux Meter)  紫外線強度計(紫外線透射檢測儀)(UV Radiometer)  積算光量計(耐候試驗機用)  火花偵測器  不透光率分析儀  光功率計    光衰減計  標準光源產生器  光霧計  雷射光強度計  干涉儀  光透過檢測儀  光量測定儀器-積分球 |\n\n材料規格代號編號原則 ─ 188-1 ─ 2017年 10 月 19 日修訂",
+      "keywords": [
+        "光量測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6292",
+      "title": "聲量測定儀器",
+      "pages": [
+        56
+      ],
+      "unit": "",
+      "text": "# 6292 聲量測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 噪音位準分析儀(Noise Level Analyzer)  噪音劑量器(Noise Does Meter)  噪音計(Noise Meter, Sound Level Meter)  測聲計(Audio Meter)  垂直入射吸音率測試儀  工業用聽診器  頻譜分析儀  音頻分析儀  超音波音壓計  超音波軸承潤滑聽診器 |",
+      "keywords": [
+        "聲量測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6293",
+      "title": "振動、平衡測定儀器",
+      "pages": [
+        56
+      ],
+      "unit": "",
+      "text": "# 6293 振動、平衡測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17 | 振動位準分析儀(Vibration Level Analyzer)  示振器(Vibrograph)  振動計(Vibrometer, Vibration Level Meter)  軸承振動分析儀  振動平衡計(Vibration Balancer)  振動試驗機(Vibration Tester)  動態平衡試驗機  多功能試驗機  震波分析儀  雙頻道振動分析儀  無線振動傳送器  HMI振動資料分析儀  多功能動態振動量測儀  振動記錄器  振動分析儀 |\n\n材料規格代號編號原則 ─ 189 ─ 105年 月 日第3次修訂",
+      "keywords": [
+        "振動",
+        "平衡測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6294",
+      "title": "其他工安、公害測定儀器",
+      "pages": [
+        57
+      ],
+      "unit": "",
+      "text": "# 6294 其他工安、公害測定儀器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30  31  32  33  34  35  36  37  38  39  40  41  42  43  44  45  46  47 | 臭味濃度指示計(Odor Concentration Meter)  漏油探測器(油水界面偵測器)(Oil Water Interface Detector)  臭氣袋  (吹氣式)酒精濃度測定計  ~~風向指示袋~~ (改用3031或3032類編列)  排煙濃度計  風向布管座  電池安全評估試驗機  污泥指數計  (攜帶式)氧氣氣體檢驗器 48=攜帶式氯氣氣體偵測器  (攜帶式)氫氣氣體檢驗器 49=攜帶式氰化氫氣體偵測器  (攜帶式)一氧化碳氣體檢驗器 50=攜帶式單一毒性氣體偵測器  放電式避雷針功能偵測器  (攜帶式)硫化氫氣體檢驗器  輻射建材檢驗器  手提式氣體偵測器(一機可用多種氣體)  搜身金屬探測器  (攜帶式)碳氫氣體檢驗器  (攜帶式)二氧化硫氣體檢驗器  內視鏡（滅火器內部裝藥檢查用）  加熱測驗器（測試定溫式及熱感式探測器）  加煙試驗器（測試偵煙式及熱煙複合式探測器）  煙感度試驗器（偵煙探測器置於煙感箱測試）  流體壓力計（測試空氣管式探測器之流通試驗及接點水高試驗）  火焰感知器試驗器  減光罩（檢測光電式 分離式探測器）  比托計（減測室內消防栓瞄子出水壓力）  泡沫料採集器（檢查泡沫藥劑用）  加瓦斯試驗器  高壓活線作業警報器  個人安全警報器 ( 自動救命警報器 ) 規格代號:PRIMS29  化學劑快速測定試劑組  水質毒性檢測儀  紅外線限高偵測警報系統  震盪感應顯示器  (攜帶式)氨氣(NH3)氣體檢驗器  (攜帶式)有機氣體偵測計  (攜帶式) NF3氣體檢驗器  (攜帶式) VOC氣體測定儀  放流水監測設備  空氣品質監測設施  手持式煙氣分析儀(煙氣成份分析)  ~~面罩密合度測試儀~~(改在9528類)  手握型數位差壓計  熱指數偵測儀(熱中暑指數計) |\n\n材料規格代號編號原則 ─ 189-1 ─ 2023年10月24日修訂",
+      "keywords": [
+        "其他工安",
+        "公害測定儀器"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6295",
+      "title": "實驗室天平",
+      "pages": [
+        58
+      ],
+      "unit": "",
+      "text": "# 6295 實驗室天平\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15 | 扭力天平(Torsion Balance)  電子超微量天平(Electronic Ultramicro Balance)  電子微量天平(Electronic Micro Balance)  電子半微量天平(Electronic Semimicro Balance)  電子化學天平(Electronic Chemical Balance)  電子頂載化學天平(Electronic Toploading Chemical Balance)  電子頂載調劑天平(Electronic Toploading Dispense Balance)  電子格林天平(Electronic Grain Balance)  電子水份天平(Electronic Moisture Balance)  電子分析天平(Electronic Analytical Balance)  電子上皿天平  上皿機械式天平 |",
+      "keywords": [
+        "實驗室天平"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6296",
+      "title": "實驗室用攜帶式流量計",
+      "pages": [
+        58
+      ],
+      "unit": "",
+      "text": "# 6296 實驗室用攜帶式流量計\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11 | 攜帶型浮標式流量計  攜帶型U管式流量計  攜帶型迴轉式流量計  攜帶型溼式氣體流量計  攜帶型錐管式(Taper)流量計  精密膜式流量計  克希荷夫定律實驗儀  電子荷質比測定實驗儀  攜帶型時差式超音波流量計    攜帶型都卜勒式超音波流量計 |\n\n材料規格代號編號原則 ─ 190 ─ 93年4月28日第2次修訂",
+      "keywords": [
+        "實驗室用攜帶式流量計"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6297",
+      "title": "水泥混凝土試驗設備",
+      "pages": [
+        59
+      ],
+      "unit": "",
+      "text": "# 6297 水泥混凝土試驗設備\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 混凝土強度試驗鎚  手動液性限度儀  手動標準壓試驗設備  手動修正壓試驗設備  工地密度儀(砂錐法)  渥太華標準砂  水泥維克針測試器 |\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "水泥混凝土試驗設備"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    },
+    {
+      "code": "6298",
+      "title": "印刷電路板試驗設備",
+      "pages": [
+        59
+      ],
+      "unit": "",
+      "text": "# 6298 印刷電路板試驗設備\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10 | 沾錫能力測試機 |\n\n材料規格代號編號原則 ─ 190-1 ─ 83年８月１日第１次修訂\n\n[本大類共用編碼規則]\n# 6202 恆溫槽及槽用浸入式控溫器\n\n|  |  |\n| --- | --- |\n| 6─7位編號 | 種 類 |\n| 01  02  03  04  05  06  07  08  09  10  11  12  13  14  15  16  17  18  19  20  21  22  23  24  25  26  27  28  29  30 | 電氣水浴器(Electric Water Bath)  循環恆溫水槽(Constant Temperature Circulating Water Bath)  電氣油浴器(Electric Oil Bath)  循環恆溫油槽(Constant Temperature Circulating Oil Bath)  超低溫恆溫循環槽(Refrigerated Bath Circulator)  低溫恆溫循環槽(Low-Temperature Bath Circulator)  浸入式恆溫循環器(Immersion Circulator)  浸入式冷卻器(Immersion Cooler)  黃銅試驗槽  冷凍循環水槽  電著槽  自動電著槽  高低溫循環槽  動黏度恆溫槽  何氏槽(Hull Cell)  柴油氧化穩定性專用乾式恆溫槽(Dry Heating Bath of Oxidation Stability)  游離水專用低溫循環水槽(Low-temperature cooling circulator bath for free water)  電磁攪拌循環式恆溫水槽  乾浴槽 |\n\n材料規格代號編號原則 ─ 161 ─ 93年11月17日第2次修訂",
+      "keywords": [
+        "印刷電路板試驗設備"
+      ],
+      "references": [
+        {
+          "file": "6-id",
+          "id": "general"
+        }
+      ]
+    }
+  ]
+}

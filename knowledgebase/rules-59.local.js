@@ -1,0 +1,3 @@
+// Auto-generated for direct file:// use. Canonical knowledge data remains in JSON.
+window.__KNOWLEDGEBASE_LOCAL__ = window.__KNOWLEDGEBASE_LOCAL__ || {};
+window.__KNOWLEDGEBASE_LOCAL__["59"] = {"schemaVersion":2,"id":"59","title":"其他電機材料","source":"59kd.md","codePrefixes":["59"],"routeKeywords":["示溫帶"],"sectionCount":1,"sections":[{"code":"5901","title":"示溫帶","pages":[3],"unit":"PC2","text":"# 5901 示溫帶\n\n單位: PC2\n\n|  |  |  |\n| --- | --- | --- |\n| 位 數 | 規 格 | 編 填 說 明 |\n| 6─20 | 廠牌型號 | 以型號列作編號(品名規格內須註明廠牌)。 |\n\n<範例>\n\n規格代號: 5901-3R448T\n\n品名規格: 示溫帶 同川 3R448T\n\n─ 338 ─","keywords":["示溫帶","6─20","廠牌型號","以型號列作編號","品名規格內須註明廠牌","品名規格","同川","3R448T"],"references":[{"file":"5-id","id":"general"}]}]};
