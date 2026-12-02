@@ -49,7 +49,7 @@
           <span>記住 API Key</span>
         </label>
         <button class="text-button" id="clearApiKey" type="button">清除已記憶 API Key</button>
-        <p class="help"><a class="text-button" href="https://air.cgu.edu.tw/workspace4/LLMAPI/index.php" target="_blank" rel="noopener noreferrer">如何取得 API KEY</a></p>
+        <p class="help"><a class="text-button" href="https://air.cgu.edu.tw/index.php" target="_blank" rel="noopener noreferrer">如何取得 API KEY</a></p>
       </div>
 
       <div class="field">
@@ -75,6 +75,8 @@
         <span>速度</span>
         <strong>標準（service_tier: default）</strong>
       </div>
+      <button class="ghost" id="testConnection" type="button">測試連線</button>
+      <p class="help" id="connectionTestStatus" role="status"></p>
       <p class="privacy-note">API Key 預設只供目前頁面使用；勾選「記住 API Key」後才儲存在此瀏覽器的 localStorage。取消勾選會移除已儲存的金鑰，但保留目前輸入；「清除已記憶 API Key」會一併清空輸入。API Key、物品描述與必要的編碼規則會送至您設定的 CGU AIR endpoint。</p>
     </section>
 

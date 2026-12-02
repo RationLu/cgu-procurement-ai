@@ -269,7 +269,7 @@
     throw new Error('API 回應格式中找不到 choices[0].message.content。');
   }
 
-  async function chatJson(messages, { phase }) {
+  async function chatJson(messages, { phase, signal }) {
     const { base, apiKey, model } = apiConfig();
     const url = `${base}/chat/completions`;
 
@@ -284,6 +284,7 @@
     async function send(body) {
       const res = await fetch(url, {
         method: 'POST',
+        signal,
         headers: {
           'Content-Type': 'application/json',
           'Authorization': `Bearer ${apiKey}`,
@@ -704,6 +705,26 @@
     }
   }
 
+  async function testConnection() {
+    const button = $('testConnection');
+    const status = $('connectionTestStatus');
+    button.disabled = true;
+    status.textContent = '正在測試連線…';
+    try {
+      await chatJson([
+        { role: 'user', content: '請只回傳 JSON：{"ok":true}' },
+      ], { signal: AbortSignal.timeout(30000) });
+      status.textContent = '連線成功，模型已回應。';
+    } catch (err) {
+      const message = err.name === 'TimeoutError'
+        ? '等候模型回應逾時，請再試一次。'
+        : err.message;
+      status.textContent = `連線測試失敗：${message}`;
+    } finally {
+      button.disabled = false;
+    }
+  }
+
   async function loadModels() {
     try {
       const { base, apiKey } = apiConfig();
@@ -791,6 +812,7 @@
   $('analyze').addEventListener('click', analyze);
   $('rerunCategory').addEventListener('click', rerunSelectedCategory);
   $('loadModels').addEventListener('click', loadModels);
+  $('testConnection').addEventListener('click', testConnection);
   $('copyCode').addEventListener('click', async () => {
     const text = $('specCode').textContent.trim();
     if (!text || text === '尚無法確定' || text === '—') return;
