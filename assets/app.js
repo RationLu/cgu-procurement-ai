@@ -229,8 +229,6 @@
     $('analyze').disabled = busy || !state.ready;
     $('rerunCategory').disabled = busy || !state.ready;
     $('loadModels').disabled = busy;
-    $('localModel').disabled = busy;
-    $('localEndpoint').disabled = busy;
     $('model').disabled = busy;
     $('endpoint').disabled = busy;
     $('analyze').classList.toggle('loading', busy);
@@ -244,22 +242,10 @@
     return { base, headers: { Authorization: `Bearer ${apiKey}` } };
   }
 
-  function localConnection() {
-    const base = $('localEndpoint').value.trim().replace(/\/+$/, '');
-    if (!base) throw new Error('請輸入地端 Endpoint。');
-    return { base, headers: {} };
-  }
-
   function apiConfig() {
-    const localSelect = $('localModel');
-    const localModel = localSelect.value;
-    if (localModel && localSelect.selectedOptions[0].disabled) {
-      throw new Error('請重新讀取並選擇可用的地端模型。');
-    }
-    const model = localModel || $('model').value.trim();
+    const model = $('model').value.trim();
     if (!model) throw new Error('請選擇或輸入模型。');
-    const connection = localModel ? localConnection() : cguConnection();
-    return { ...connection, model, local: Boolean(localModel) };
+    return { ...cguConnection(), model };
   }
 
   function stripCodeFence(text) {
@@ -296,13 +282,14 @@
   }
 
   async function chatJson(messages, { phase, signal }) {
-    const { base, headers, model, local } = apiConfig();
+    const { base, headers, model } = apiConfig();
     const url = `${base}/chat/completions`;
 
     const common = {
       model,
       messages,
-      ...(!local && { reasoning_effort: 'medium', service_tier: 'default' }),
+      reasoning_effort: 'medium',
+      service_tier: 'default',
       response_format: { type: 'json_object' },
     };
 
@@ -335,7 +322,7 @@
     delete noServiceTier.service_tier;
     const compatibilityBody = { ...noServiceTier };
     delete compatibilityBody.reasoning_effort;
-    const attempts = local ? [common, noResponseFormat] : [common, noResponseFormat, noServiceTier, compatibilityBody];
+    const attempts = [common, noResponseFormat, noServiceTier, compatibilityBody];
     let attemptIndex = 0;
     async function request(requestMessages) {
       for (;;) {
@@ -781,48 +768,20 @@
     return [...new Set(data.data.map((model) => String(model?.id || '').trim()).filter(Boolean))];
   }
 
-  async function loadCguModels() {
+  async function loadModels() {
     const status = $('modelStatus');
+    setBusy(true);
     status.textContent = '正在讀取 CGU AIR 模型…';
     try {
       const ids = await readModelIds(cguConnection());
       if (!ids.length) throw new Error('端點未回傳模型清單。');
       $('modelList').innerHTML = ids.map((id) => `<option value="${escapeHtml(id)}"></option>`).join('');
-      $('model').value = ids[ids.length - 1];
+      $('model').value = ids.find((id) => id === 'gpt-oss-120b')
+        || ids.find((id) => id.endsWith('/gpt-oss-120b'))
+        || ids[ids.length - 1];
       status.textContent = `已讀取 ${ids.length} 個模型，預設選擇 ${$('model').value}。`;
     } catch (err) {
       status.textContent = `無法讀取 CGU AIR 模型：${err.message}`;
-    }
-  }
-
-  async function loadLocalModels() {
-    const status = $('localModelStatus');
-    status.textContent = '正在讀取地端模型…';
-    try {
-      const ids = await readModelIds(localConnection());
-      updateLocalModelOptions(ids);
-      status.textContent = ids.length ? `已讀取 ${ids.length} 個地端模型。` : '地端服務尚無可用模型。';
-    } catch (err) {
-      status.textContent = `無法讀取地端模型：${err.message}。請確認地端服務已啟動，並允許此網頁來源存取。`;
-    }
-  }
-
-  function updateLocalModelOptions(ids) {
-    const select = $('localModel');
-    const previous = select.value;
-    select.replaceChildren(new Option('使用 CGU AIR 模型', ''), ...ids.map((id) => new Option(id, id)));
-    if (previous && !ids.includes(previous)) {
-      const unavailable = new Option(`${previous}（目前無法選用）`, previous);
-      unavailable.disabled = true;
-      select.append(unavailable);
-    }
-    select.value = previous;
-  }
-
-  async function loadModels() {
-    setBusy(true);
-    try {
-      await Promise.all([loadCguModels(), loadLocalModels()]);
     } finally {
       setBusy(false);
     }
@@ -891,10 +850,6 @@
   $('analyze').addEventListener('click', analyze);
   $('rerunCategory').addEventListener('click', rerunSelectedCategory);
   $('loadModels').addEventListener('click', loadModels);
-  $('localEndpoint').addEventListener('input', () => {
-    updateLocalModelOptions([]);
-    $('localModelStatus').textContent = '請重新讀取可用模型。';
-  });
   $('testConnection').addEventListener('click', testConnection);
   $('copyCode').addEventListener('click', async () => {
     const text = $('specCode').textContent.trim();
